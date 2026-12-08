@@ -70,19 +70,22 @@
       var tags = (p.tags || []).map(function (t) {
         return '<span class="tag">#' + escapeHtml(t) + '</span>';
       }).join('');
-      return '<article class="post" data-id="' + escapeHtml(p.id || '') + '">' +
+      return '<article class="post" data-id="' + escapeHtml(p.id || '') + '"' +
+        (p.url ? ' data-url="' + escapeHtml(p.url) + '"' : '') + '>' +
         '<div class="post-meta"><span class="chip">' + escapeHtml(p.category || '') + '</span>' +
         '<span>' + escapeHtml(p.date || '') + '</span></div>' +
         '<h3>' + escapeHtml(p.title || '') + '</h3>' +
         '<p class="excerpt">' + escapeHtml(p.excerpt || '') + '</p>' +
         '<div class="tags">' + tags + '</div>' +
         '<div class="post-body">' + body + '</div>' +
-        '<p class="more">展开全文 ↓</p>' +
+        '<p class="more">' + (p.url ? '阅读完整指南 →' : '展开全文 ↓') + '</p>' +
         '</article>';
     }).join('');
 
     Array.prototype.forEach.call(el('postGrid').querySelectorAll('.post'), function (card) {
       card.addEventListener('click', function () {
+        var target = card.getAttribute('data-url');
+        if (target) { window.location.href = target; return; }
         var open = card.classList.toggle('open');
         var more = card.querySelector('.more');
         if (more) more.textContent = open ? '收起 ↑' : '展开全文 ↓';
