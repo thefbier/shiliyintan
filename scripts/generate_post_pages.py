@@ -36,6 +36,12 @@ DEEP_LINKS = {
     'p005': [('/faq/long-term-living', '本站长住判断与短板'),
              ('/faq/rent', '租金与持有成本口径'),
              ('/guide/traffic', '通勤便利度实测')],
+    'p006': [('/faq/turtle-bay', '海龟湾在双月湾：预约与门票口径'),
+             ('/guide/traffic', '沙滩免费、楼巴怎么坐'),
+             ('/posts/p007', '三个海湾横向对比')],
+    'p007': [('/faq/turtle-bay', '海龟湾门票口径（在双月湾）'),
+             ('/guide/stay', '住宿怎么选：三类房源对比'),
+             ('/posts/p006', '周边玩法：赶海与免费景点')],
 }
 
 
@@ -158,7 +164,7 @@ def page(post):
 
 
 def build_sitemap(posts):
-    """统一重建 sitemap：首页 + 3 guide + 6 FAQ + 5 posts = 15"""
+    """统一重建 sitemap：首页 + 3 guide + 6 FAQ + 7 posts = 17"""
     faq = load(FAQ_JSON)
     slug = {'F01': 'bus-ticket', 'F02': 'rent', 'F03': 'hospital',
             'F04': 'hong-kongers', 'F05': 'turtle-bay', 'F06': 'long-term-living'}
