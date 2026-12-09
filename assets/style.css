@@ -281,3 +281,13 @@ h1,h2,h3,p{margin-top:0}
 .faq-item[open] summary::after{content:'–'}
 .faq-body{padding:0 0 14px;color:var(--ink)}
 .faq-src{color:var(--muted);font-size:.82rem;margin:8px 0 0}
+
+/* ===== 技术健壮性补丁（从 hallmark polish 借鉴的 4 项，仅此 4 项） ===== */
+:focus-visible{outline:2px solid var(--sea-700);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+html,body{overflow-x:clip}
+.cta-btn{background:var(--sea-800)}
+.cta-btn:hover{background:var(--sea-700)}
+
