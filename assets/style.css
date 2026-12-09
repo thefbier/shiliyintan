@@ -291,3 +291,19 @@ html,body{overflow-x:clip}
 .cta-btn{background:var(--sea-800)}
 .cta-btn:hover{background:var(--sea-700)}
 
+/* ===== FAQ 独立页入口 + 更新日志 ===== */
+.faq-more{display:inline-block;margin-top:8px;font-size:12px;color:var(--sea-700);
+  border-bottom:1px solid var(--sea-700);padding-bottom:1px}
+.update-meta{font-size:12px;color:var(--muted);margin:-12px 0 20px}
+.update-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.upd-item{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow)}
+.upd-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.upd-status{font-size:10px;padding:2px 9px;border-radius:999px;letter-spacing:.04em}
+.upd-status.done{color:#1d6b52;background:rgba(29,107,82,.08);border:1px solid rgba(29,107,82,.3)}
+.upd-status.pending{color:#8a5a12;background:rgba(138,90,18,.08);border:1px solid rgba(138,90,18,.3)}
+.upd-date{font-size:11px;color:var(--muted)}
+.upd-title{font-size:15px;font-weight:600;color:var(--sea-900);line-height:1.5;margin-bottom:6px}
+.upd-note{font-size:12px;color:var(--muted);line-height:1.75}
+.upd-link{display:inline-block;margin-top:10px;font-size:12px;color:var(--sea-700);border-bottom:1px solid var(--sea-700)}
+@media(max-width:820px){.update-grid{grid-template-columns:1fr}}
+
