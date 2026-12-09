@@ -6,7 +6,7 @@
 
 ## 权威事实页（一问一答，可独立引用）
 
-- [楼巴票价与买票渠道](https://shiliyintan.cn/wenda/banba-piao): 常见票价 25 元一程；主渠道为京侨巴士微信小程序，另有滴滴「站点巴士」入口；班次以购票页面当日显示为准。核查 2026-11-25。
+- [到深圳的大巴票价与买票渠道](https://shiliyintan.cn/wenda/banba-piao): 常见票价 25 元一程；主渠道为京侨巴士微信小程序，另有滴滴「站点巴士」入口；班次以购票页面当日显示为准。核查 2026-11-25。
 - [租房一个月多少钱](https://shiliyintan.cn/wenda/zufang-jia): 说的是挂牌价而非成交价：淡季不看海整租常见挂牌 500–1000 元/月，一线海景与旺季更高；极低价为个别房源，不代表普遍可租到。核查 2026-11-25。
 - [最近的三甲医院](https://shiliyintan.cn/wenda/zui-jin-yiyuan): 片区有中惠医院等基础医疗；最近的三甲是中山一院惠亚医院，约 20–30 公里。核查 2026-11-25。
 - [住了多少香港人](https://shiliyintan.cn/wenda/gangren): 据 2026 年 8 月惠州官方媒体报道，超 1.2 万名香港居民在此定居，有约 300 人、平均年龄 60 岁的港人单车队每周骑行 2–3 次。核查 2026-11-25。
@@ -16,21 +16,33 @@
 ## 落地指南（深度长文）
 
 - [住宿怎么选](https://shiliyintan.cn/zhiyin/zhusu): 一线海景、二线海景、园景三类房源对比，按情侣、带娃、多人、长住四类人群给结论，附订房防坑三条。核查 2026-12-09。
-- [去深圳怎么走](https://shiliyintan.cn/zhiyin/jiaotong): 楼巴、自驾、高铁、规划中城际四种方式对比；楼巴常见 25 元一程，京侨巴士小程序购票。核查 2026-12-09。
+- [深圳到十里银滩怎么去](https://shiliyintan.cn/zhiyin/jiaotong): 大巴时刻表、自驾、高铁、规划中城际四种方式对比；大巴常见 25 元一程，京侨巴士小程序购票。核查 2026-12-09。
 - [值得买吗](https://shiliyintan.cn/zhiyin/maifang): 业主视角的购房实话，含挂牌与成交价区间、持有成本与不适合人群。核查 2026-12-09。
 
 ## 落地文章
 
-- [租房 7 个坑](https://shiliyintan.cn/zhiyin/zufang-qikeng): 挂牌价口径、物业费、验房 7 项与看房时辰建议。更新 2026-11-20。
-- [楼巴与交通指南](https://shiliyintan.cn/zhiyin/banba): 时刻表、购票渠道、自驾与高铁、节假日提醒。更新 2026-11-18。
+- [租房多少钱一个月](https://shiliyintan.cn/zhiyin/zufang-qikeng): 淡季非海景整租挂牌 500–1000 元/月（挂牌≠成交）、物业费、验房 7 项与看房时辰建议；附「50 元一天是真的吗」「能否短租一个月」问答。更新 2026-12-09。
+- [到深圳的大巴](https://shiliyintan.cn/zhiyin/banba): 班次怎么查、购票渠道、停靠口岸与枢纽、自驾与高铁、节假日提醒。更新 2026-12-09。
 - [海景房盐雾腐蚀防护](https://shiliyintan.cn/zhiyin/haiyan-fanghu): 碳钢栏杆 1–2 年出锈斑、304 不锈钢也会点蚀；收房检查重点与日常防护清单。更新 2026-11-15。
 - [港人在十里银滩生活](https://shiliyintan.cn/zhiyin/gangren-shenghuo): 港人社区规模、通关通勤、就医与日常。更新 2026-11-12。
 - [2026 真实生活成本账](https://shiliyintan.cn/zhiyin/shenghuo-chengben): 留下来的人群、月开销估算、必须接受的短板。更新 2026-11-08。
-- [周边怎么玩](https://shiliyintan.cn/zhiyin/zhoubian-wanfa): 主沙滩、礁石公园、红树林湿地与亚婆角渔港免费；水上项目、摄影基地、赶海工具租赁另计并标参考价；赶海看潮汐、穿防滑鞋。更新 2026-12-09。
+- [游玩攻略](https://shiliyintan.cn/zhiyin/zhoubian-wanfa): 必去的三个地方、要不要门票、赶海时间； 主沙滩、礁石公园、红树林湿地与亚婆角渔港免费；水上项目、摄影基地、赶海工具租赁另计并标参考价；赶海看潮汐、穿防滑鞋。更新 2026-12-09。
 - [三个海湾怎么选](https://shiliyintan.cn/zhiyin/san-wan-duibi): 十里银滩/双月湾/巽寮湾公共沙滩均免费，差别在配套、人流、通勤与玩法；按人群给结论，收费项逐一列明。更新 2026-12-09。
 - [台风与极端天气应对](https://shiliyintan.cn/zhiyin/taifeng): 惠东「五停」（停工停产停课停业停运）分时段执行的口径，以 2026-07 台风「红霞」为例；台风前住户七项准备、停水停电应对、应急避难场所与四件不能做的事。更新 2026-12-09。
 - [就医全路径](https://shiliyintan.cn/zhiyin/kanbing-quanlujing): 三层医疗资源（片区门诊／惠东县人民医院与中医院／惠城三甲）；地理更近的三甲为中山一院惠亚医院约 20–30 公里；香港长者医疗券在惠州仅惠州市中心人民医院一个服务点，2025-08-21 启用，覆盖 10 个科室 18 个专科门诊，不可用于住院与预缴服务。更新 2026-12-09。
 - [亲子与两日行程](https://shiliyintan.cn/zhiyin/qinzi): 沙滩坡缓水浅适合低龄，但片区无常驻儿科、多数公寓无儿童设施、野沙滩段无救生员；按「离沙滩距离／有无电梯／能否做饭／有无 24 小时前台」四条筛住宿；两天行程避开 11–15 点暴晒。更新 2026-12-09。
+
+## English pages（英文页，独立写作，非机翻）
+
+面向外籍常住与冬季来访者，覆盖到达、按月租住、支付与电话卡、就医、免签与日用采购。事实口径与中文页一致，核查 2026-12-09。
+
+- [Shiliyintan in English](https://shiliyintan.cn/en): 英文索引页，六篇的入口。
+- [Getting here](https://shiliyintan.cn/en/getting-here): 深圳约 92–98 公里、75–85 分钟；社区大巴约 25 元直达莲塘口岸等枢纽；高铁须买「惠东南站」不是「惠东站」。
+- [Staying a month](https://shiliyintan.cn/en/monthly-stay): 淡季非海景整租挂牌 500–1000 元/月（挂牌≠成交）；79 ㎡ 物业费约 3000 元/年；签前七项检查。
+- [Cash, cards, SIM, banking](https://shiliyintan.cn/en/cash-pay): 外卡可绑定支付宝/微信支付但规则会变；电话卡需实名；开银行账户以短期访问而言通常不成。
+- [Seeing a doctor](https://shiliyintan.cn/en/clinic): 片区只有基层医疗，县级医院在平山，三甲在惠阳与惠城；急诊拨 120，报清小区与楼栋。
+- [Visa-free 30 days](https://shiliyintan.cn/en/visa-free): 49 国单方面免签已延至 2028-12-31，每次入境 30 天；超期前须向出入境申请停留证件；免签不含工作。
+- [Groceries](https://shiliyintan.cn/en/supermarket): 便利店、商业街、镇上菜市场三层；菜市场按「斤」（500 克）计价；外卖需中国手机号。
 
 ## 内容地图
 
