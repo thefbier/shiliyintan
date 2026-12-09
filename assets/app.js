@@ -370,26 +370,34 @@
     }).join('');
   }
 
-  // ===== 事实核查与更新日志 =====
+  // ===== 最近改了啥（事实核查与更新日志） =====
+  // 说明：对外显示口语标签，机器状态保留在 data-status / title，便于复核与抓取。
   function renderUpdates(updates) {
     if (!updates || !el('updateList')) return;
     var items = updates.entries || [];
     el('updateList').innerHTML = items.map(function (u) {
       var status = u.status || '已核查';
-      var cls = u.status === '待复核' ? 'pending' : 'done';
-      return '<article class="upd-item"><div class="upd-top">' +
-        '<span class="upd-status ' + cls + '">' + escapeHtml(status) + '</span>' +
-        '<span class="upd-date">' + escapeHtml(u.date || '') + '</span></div>' +
+      var pending = status === '待复核';
+      var cls = pending ? 'pending' : 'done';
+      var label = u.label || status;
+      var date = u.date || '';
+      var parts = date.split('-');
+      var md = parts.length === 3 ? parts[1] + '.' + parts[2] : date;
+      return '<article class="upd-item" data-status="' + escapeHtml(status) + '">' +
+        '<div class="upd-when"><span class="upd-md">' + escapeHtml(md) + '</span>' +
+        '<span class="upd-yy">' + escapeHtml(parts[0] || '') + '</span></div>' +
+        '<div class="upd-main"><div class="upd-top">' +
+        '<span class="upd-status ' + cls + '" title="核查状态：' + escapeHtml(status) + '">' +
+        escapeHtml(label) + '</span></div>' +
         '<div class="upd-title">' + escapeHtml(u.title || '') + '</div>' +
-        '<div class="upd-note">' + escapeHtml(u.note || '') + '</div>' +
-        (u.url ? '<a class="upd-link" href="' + escapeHtml(u.url) + '">查看该页 →</a>' : '') +
-        '</article>';
+        '<p class="upd-note">' + escapeHtml(u.note || '') + '</p>' +
+        (u.url ? '<a class="upd-link" href="' + escapeHtml(u.url) + '">看看这条 →</a>' : '') +
+        '</div></article>';
     }).join('');
     var m = updates.meta || {};
     if (el('updateHead')) el('updateHead').textContent = updates.headline || m.headline || '';
     if (el('updateMeta')) el('updateMeta').textContent =
-      '最近核查 ' + (updates.lastChecked || m.lastChecked || '') +
-      '　·　下次复核 ' + (updates.nextReview || m.nextReview || '');
+      '每条都写了来路与日子　·　下回再查 ' + (m.nextReview || updates.nextReview || '');
   }
 
   function initNav() {
