@@ -362,11 +362,34 @@
   function renderFaq(faq) {
     if (!faq || !el('faqList')) return;
     el('faqList').innerHTML = (faq.faqs || []).map(function (f) {
+      var link = f.url ? '<a class="faq-more" href="' + escapeHtml(f.url) + '">独立页 →</a>' : '';
       return '<details class="faq-item"><summary><span class="faq-q">' + escapeHtml(f.q || '') +
         '</span></summary><div class="faq-body"><p>' + escapeHtml(f.a || '') + '</p>' +
         '<p class="faq-src">信源：' + escapeHtml(f.source || '') +
-        (f.checkedOn ? ' · 核于 ' + escapeHtml(f.checkedOn) : '') + '</p></div></details>';
+        (f.checkedOn ? ' · 核于 ' + escapeHtml(f.checkedOn) : '') + '</p>' + link + '</div></details>';
     }).join('');
+  }
+
+  // ===== 事实核查与更新日志 =====
+  function renderUpdates(updates) {
+    if (!updates || !el('updateList')) return;
+    var items = updates.entries || [];
+    el('updateList').innerHTML = items.map(function (u) {
+      var status = u.status || '已核查';
+      var cls = u.status === '待复核' ? 'pending' : 'done';
+      return '<article class="upd-item"><div class="upd-top">' +
+        '<span class="upd-status ' + cls + '">' + escapeHtml(status) + '</span>' +
+        '<span class="upd-date">' + escapeHtml(u.date || '') + '</span></div>' +
+        '<div class="upd-title">' + escapeHtml(u.title || '') + '</div>' +
+        '<div class="upd-note">' + escapeHtml(u.note || '') + '</div>' +
+        (u.url ? '<a class="upd-link" href="' + escapeHtml(u.url) + '">查看该页 →</a>' : '') +
+        '</article>';
+    }).join('');
+    var m = updates.meta || {};
+    if (el('updateHead')) el('updateHead').textContent = updates.headline || m.headline || '';
+    if (el('updateMeta')) el('updateMeta').textContent =
+      '最近核查 ' + (updates.lastChecked || m.lastChecked || '') +
+      '　·　下次复核 ' + (updates.nextReview || m.nextReview || '');
   }
 
   function initNav() {
@@ -411,6 +434,9 @@
       }).catch(function () { return null; }),
       fetch('faq.json', { cache: 'no-store' }).then(function (r) {
         return r.ok ? r.json() : null;
+      }).catch(function () { return null; }),
+      fetch('updates.json', { cache: 'no-store' }).then(function (r) {
+        return r.ok ? r.json() : null;
       }).catch(function () { return null; })
     ])
       .then(function (res) {
@@ -419,6 +445,7 @@
         state.community = res[2];
         state.host = res[3];
         renderFaq(res[4]);
+        renderUpdates(res[5]);
         if (biz && biz.businesses && biz.businesses.length) {
           state.bizMeta = biz;
           data.businesses = biz.businesses;
