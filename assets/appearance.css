@@ -60,6 +60,9 @@ html[data-theme="dark"] .host-stand{background:linear-gradient(90deg,var(--sand-
 html[data-theme="dark"] .col-cta{background:var(--sand-deep)}
 html[data-theme="dark"] .ev-online{background:rgba(156,200,219,.14)}
 html[data-theme="dark"] .ex-type{background:rgba(232,164,110,.14);color:var(--accent)}
+/* 更新栏状态标签：暗色下改用亮令牌，避免深字压深底 */
+html[data-theme="dark"] .upd-status.done{color:#8fd8b6;background:rgba(143,216,182,.10);border-color:rgba(143,216,182,.36)}
+html[data-theme="dark"] .upd-status.pending{color:#e5c48a;background:rgba(229,196,138,.10);border-color:rgba(229,196,138,.36)}
 html[data-theme="dark"] .error{background:#2a1a15;border-color:#6d3b26;color:#f0c1a6}
 html[data-theme="dark"] .tbl th,
 html[data-theme="dark"] .related{background:var(--sand-deep)}
