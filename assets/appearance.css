@@ -42,9 +42,11 @@ html body{zoom:var(--zoom,1)}
 html[data-theme="dark"] .hero,
 html[data-theme="dark"] .g-hero{background:var(--hero-bg)}
 html[data-theme="dark"] .section-host{background:linear-gradient(180deg,#0b3b52 0%,#0f4c68 100%)}
-html[data-theme="dark"] .about,
+/* 深色下「关于本站」与页脚必须分两级：关于稍亮、页脚压深，并留一条亮线。 */
+html[data-theme="dark"] .about{background:linear-gradient(180deg,#12455e 0%,#0e3850 100%);
+  border-top:1px solid rgba(214,234,242,.12)}
 html[data-theme="dark"] .site-footer,
-html[data-theme="dark"] .site-foot{background:var(--dark-bg)}
+html[data-theme="dark"] .site-foot{background:#071f2b;border-top:1px solid rgba(214,234,242,.18)}
 html[data-theme="dark"] .site-header{background:rgba(14,21,25,.92)}
 
 /* ── 原本硬编码的浅色底 / 浅色小字，逐项覆盖 ── */

@@ -426,15 +426,26 @@
   function initNav() {
     var toggle = el('navToggle');
     var nav = el('nav');
-    toggle.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
+    if (!toggle || !nav) return;
+    function set(open) {
+      nav.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      set(!nav.classList.contains('open'));
     });
     Array.prototype.forEach.call(nav.querySelectorAll('a'), function (a) {
-      a.addEventListener('click', function () {
-        nav.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
+      a.addEventListener('click', function () { set(false); });
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && !nav.contains(e.target) && !toggle.contains(e.target)) set(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') set(false);
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 820) set(false);
     });
   }
 
