@@ -44,7 +44,9 @@
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><strong>Shiliyintan Life Station</strong><small>shiliyintan.cn/en</small></span>
     </a>
-    <nav class="nav"><a href="/en/">English</a><a href="/">中文</a><a href="/huati">Topics</a><a href="/en/getting-here">Getting here</a><a href="/en/monthly-stay">Staying</a></nav>
+    <nav class="nav" id="nav"><a href="/en/" class="on" aria-current="page">Home</a><a href="/en/getting-here">Getting here</a><a href="/en/monthly-stay">Monthly stay</a><a href="/en/cash-pay">Paying</a><a href="/en/clinic">Doctor</a><a href="/en/visa-free">Visa-free</a><a href="/en/supermarket">Supplies</a><a href="/" lang="zh-CN" hreflang="zh-CN" class="switch">中文</a></nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <script>(function(){var t=document.getElementById("navToggle"),n=document.getElementById("nav");if(!t||!n)return;function set(o){n.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");}t.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});})();</script>
   </div>
 </header>
 <section class="g-hero">
@@ -118,7 +120,8 @@
       <p>The one period where the normal advice stops working — shops, transport and the market all change for about a week.</p>
     </div>
     <p class="small">Dates are targets, not promises. If a page cannot be written accurately on schedule, it is delayed rather than filled with something plausible.</p>
-    <p class="lang">Looking for the Chinese site? <a href="/">shiliyintan.cn</a> · 内容地图 <a href="/huati">/huati</a></p>
+    <p class="lang">This is the English section. The Chinese site — far larger, and written for
+    people who live here — starts at <a href="/">shiliyintan.cn</a>.</p>
     <p class="disclaimer">Shiliyintan (full project name: Country Garden Shiliyintan) is a coastal residential development at Yapojiao, Renshan, Huidong, Huizhou, built by Country Garden. This site is run by residents of the estate on their own initiative. It is unofficial and non-commercial: it has no affiliation, partnership or authorisation from Country Garden, the developer, or the property management company, and it takes no bookings, payments or referral fees.</p>
   </div>
 </main>
