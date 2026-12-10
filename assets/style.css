@@ -1,7 +1,9 @@
 :root{
   --sea-900:#0b3b52;--sea-800:#0f4c68;--sea-700:#14617f;--sea-600:#1d7a9c;
-  --sand:#f6f1e7;--sand-deep:#ece1cc;--ink:#17313c;--muted:#5b7280;
-  --paper:#ffffff;--line:rgba(11,59,82,.12);--accent:#c96f3f;
+  --sand:#ece6d7;--sand-deep:#e2d9c3;--ink:#17313c;--muted:#5b7280;
+  --paper:#fdfbf6;--line:rgba(11,59,82,.13);--accent:#c96f3f;
+  /* hero 统一走 --hero-bg：浅色与深色主题各自定义，不再各自写一份渐变 */
+  --hero-bg:linear-gradient(160deg,#0a3549 0%,#125a75 62%,#176e8c 100%);
   --shadow:0 6px 24px rgba(11,59,82,.07);
 }
 *{box-sizing:border-box}
@@ -35,10 +37,8 @@ h1,h2,h3,p{margin-top:0}
 .nav-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
 .nav-toggle span{display:block;width:22px;height:2px;background:var(--sea-800);margin:4px 0}
 
-.hero{background:linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%);
-  color:#fff;padding:84px 0 72px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-80px;bottom:-120px;width:420px;height:420px;
-  border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.hero{background:var(--hero-bg);
+  color:#fff;padding:78px 0 66px;position:relative;overflow:hidden}
 .hero-inner{position:relative;z-index:1}
 .hero-kicker{font-size:12px;letter-spacing:.14em;color:#bfe0ea;margin-bottom:14px}
 .hero h1{font-size:38px;line-height:1.28;font-weight:600;letter-spacing:-.5px;margin-bottom:16px;max-width:24em}
@@ -57,7 +57,7 @@ h1,h2,h3,p{margin-top:0}
 .stat .l{display:block;font-size:12px;color:var(--muted);margin-top:6px}
 
 .section{padding:72px 0}
-.section-alt{background:#fbf9f4;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-alt{background:#f5f1e7;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:30px;flex-wrap:wrap}
 .section-kicker{font-size:11px;letter-spacing:.16em;color:var(--accent);margin-bottom:6px}
 .section-head h2,.about h2{font-size:27px;font-weight:600;color:var(--sea-900);margin:0}
@@ -122,22 +122,22 @@ h1,h2,h3,p{margin-top:0}
 /* 页脚（2026-12-11）：四栏导航 + 底条。样式集中在这里，各页不再各写一份。 */
 .site-foot{background:var(--sea-900);color:#c9dfe8;border-top:1px solid rgba(255,255,255,.1);
   padding:0;font-size:13px;text-align:left}
-.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 34px;padding:34px 24px 24px}
+.foot-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:18px 30px;padding:24px 24px 14px}
 .foot-brand{grid-column:1/-1}
 .foot-col{min-width:0}
-.foot-name{color:#fff;font-size:15px;font-weight:600;margin:0 0 8px;letter-spacing:.02em}
-.foot-tag{font-size:13px;line-height:1.8;color:#cfe3ea;margin:0 0 8px;max-width:46em}
-.foot-note{font-size:11.5px;line-height:1.8;opacity:.74;margin:0;max-width:58em}
-.foot-h{color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;margin:0 0 10px;opacity:.92}
-.foot-col a{display:block;font-size:12.5px;line-height:2;color:#c9dfe8;text-decoration:none;border:0}
+.foot-name{color:#fff;font-size:15px;font-weight:600;margin:0 0 6px;letter-spacing:.02em}
+.foot-tag{font-size:12.5px;line-height:1.7;color:#cfe3ea;margin:0 0 6px;max-width:42em}
+.foot-note{font-size:11px;line-height:1.72;opacity:.7;margin:0;max-width:56em}
+.foot-h{color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;margin:0 0 8px;opacity:.92}
+.foot-col a{display:block;font-size:12.5px;line-height:1.75;color:#c9dfe8;text-decoration:none;border:0}
 .foot-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
-.foot-line{font-size:12px;line-height:1.95;margin:0;color:#a9c6d2}
+.foot-line{font-size:12px;line-height:1.7;margin:0;color:#a9c6d2}
 .foot-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
-  gap:8px 20px;border-top:1px solid rgba(255,255,255,.12);padding:14px 24px 24px;
+  gap:6px 20px;border-top:1px solid rgba(255,255,255,.12);padding:10px 24px 14px;
   font-size:11.5px;color:#93b3c1}
 .foot-bar a{color:#c9dfe8;border:0}
 .foot-bar a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;gap:20px}}
 @media(max-width:560px){.foot-grid{grid-template-columns:1fr;gap:22px;padding:30px 24px 18px}
   .foot-bar{flex-direction:column;align-items:flex-start;gap:6px}}
 
@@ -459,42 +459,87 @@ html,body{overflow-x:clip}
   .hero .hero-updated,.strip .stat,.post-grid .post{animation:none !important}
 }
 
-/* ===== 首页日出（2026-12-11，第二轮调整） =====
-   目的：让首页 hero 有「海边早晨」的一点点气息，而不是纯色块。
-   约束（用户明确要求不影响 GEO/SEO 与速度）：
-     · 全部是 CSS 渐变与 transform，零图片、零 JS、零额外请求，不产生 LCP 资源；
-     · 只作用于 .hero（首页），子页不受影响；
-     · 只在「系统未要求减少动态效果」时播放，尊重 prefers-reduced-motion；
-     · 文字层级在 z-index:1 之上，光晕不压文案对比度。
-   第一版把日轮画成了浮在海上的一枚圆片，像贴纸。这一版：
-   日轮下沉到波峰之后并被半透明浪层压住，加柔化与水面倒影，
-   日出感来自「光 + 半遮 + 水面反光」，不来自那个圆。 */
+/* ===== 首页日出（2026-12-11，第三轮） =====
+   前两版的问题：hero 右下原有装饰描边大圆，我又加了一枚实心日轮，
+   两个圆叠在一起；日轮边界清楚，像贴纸浮在海上。这一版：
+     · 删掉装饰描边大圆（见 .hero 定义）；
+     · 日轮沉到 hero 底边以下，只露出海平线之上的一小截，且边缘全用
+       径向渐变吃掉，不留可视边界；透明度压到 .5 上下；
+     · 日出感由「一线海平线 + 水面倒影 + 极淡暖光」承担，圆只做光心上半。
+   约束不变：纯 CSS、零图片、零 JS、零额外请求；reduced-motion 下不动。 */
 .hero-sky{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.hero-halo{position:absolute;right:5%;bottom:-160px;width:min(680px,78vw);height:min(680px,78vw);
+.hero-halo{position:absolute;right:4%;bottom:-190px;width:min(620px,74vw);height:min(620px,74vw);
   border-radius:50%;
-  background:radial-gradient(circle,rgba(255,206,150,.26) 0%,rgba(255,186,120,.13) 42%,rgba(255,186,120,0) 70%)}
-.hero-sun{position:absolute;right:15%;bottom:16px;width:116px;height:116px;border-radius:50%;
-  background:radial-gradient(circle at 50% 42%,#fff4dc 0%,#ffdfae 40%,
-    rgba(255,203,140,.55) 70%,rgba(255,203,140,0) 100%);
-  filter:blur(5px);opacity:.92}
-/* 水面反光：日出真正的线索在这里，一条被拉长的暖色倒影 */
-.hero-sky::before{content:"";position:absolute;right:8%;bottom:6px;width:300px;height:62px;
+  background:radial-gradient(circle,rgba(255,214,166,.12) 0%,rgba(255,198,136,.06) 48%,rgba(255,198,136,0) 74%)}
+.hero-sun{position:absolute;right:7%;bottom:74px;width:min(300px,34vw);height:40px;
   border-radius:50%;
-  background:radial-gradient(ellipse at center,rgba(255,216,164,.34) 0%,rgba(255,216,164,0) 72%)}
-/* 海平线：一条极淡的光带 */
+  background:radial-gradient(ellipse at 50% 62%,rgba(255,242,214,.62) 0%,
+    rgba(255,215,164,.30) 44%,rgba(255,204,148,0) 74%);
+  filter:blur(5px);opacity:.9}
+/* 水面反光：一条被拉长的暖色倒影，与日轮同一条竖轴 */
+.hero-sky::before{content:"";position:absolute;right:10%;bottom:2px;width:210px;height:62px;
+  border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(255,214,164,.22) 0%,rgba(255,214,164,0) 74%)}
+/* 海平线：一条极淡的光带，日轮从中露出一截 */
 .hero-sky::after{content:"";position:absolute;left:0;right:0;bottom:96px;height:1px;
-  background:linear-gradient(90deg,rgba(255,231,196,0) 0%,rgba(255,231,196,.38) 34%,
-    rgba(255,238,214,.58) 66%,rgba(255,231,196,0) 100%)}
+  background:linear-gradient(90deg,rgba(255,231,196,0) 0%,rgba(255,231,196,.26) 38%,
+    rgba(255,238,214,.44) 66%,rgba(255,231,196,0) 100%)}
 @media (prefers-reduced-motion: no-preference){
-  .hero-sun{animation:hero-sunrise 2.4s cubic-bezier(.2,.7,.3,1) .12s both,
-    hero-sunbreathe 15s ease-in-out 2.6s infinite}
-  .hero-halo{animation:hero-halofade 3s ease .3s both}
+  .hero-sun{animation:hero-sunrise 3.2s cubic-bezier(.2,.7,.3,1) .15s both,
+    hero-sunbreathe 18s ease-in-out 3.4s infinite}
+  .hero-halo{animation:hero-halofade 3.4s ease .3s both}
 }
-@keyframes hero-sunrise{from{opacity:0;transform:translateY(46px) scale(.94)}to{opacity:.92;transform:none}}
-@keyframes hero-sunbreathe{0%,100%{opacity:.92}50%{opacity:.78}}
+@keyframes hero-sunrise{from{opacity:0;transform:translateY(10px)}to{opacity:.9;transform:none}}
+@keyframes hero-sunbreathe{0%,100%{opacity:.9}50%{opacity:.78}}
 @keyframes hero-halofade{from{opacity:0}to{opacity:1}}
 @media(max-width:700px){
-  .hero-sun{right:8%;bottom:12px;width:84px;height:84px}
-  .hero-sky::before{right:2%;width:220px}
+  .hero-sun{right:2%;bottom:66px;width:200px;height:32px}
+  .hero-sky::before{right:0;width:200px}
   .hero-sky::after{bottom:84px}
 }
+
+/* ===== 栏目级动效（scripts/motion.py 提供图形与动画，2026-12-11） ===== */
+/* ── 落地指南：索引刻线逐条亮起 ── */
+.mo-idx{transform-origin:center bottom;animation:mo-idx 3.6s cubic-bezier(.4,0,.3,1) infinite}
+.mo-idx.i0{animation-delay:0s}.mo-idx.i1{animation-delay:.12s}.mo-idx.i2{animation-delay:.24s}
+.mo-idx.i3{animation-delay:.36s}.mo-idx.i4{animation-delay:.48s}.mo-idx.i5{animation-delay:.6s}
+.mo-idx.i6{animation-delay:.72s}.mo-idx.i7{animation-delay:.84s}.mo-idx.i8{animation-delay:.96s}
+.mo-idx.i9{animation-delay:1.08s}.mo-idx.i10{animation-delay:1.2s}.mo-idx.i11{animation-delay:1.32s}
+.mo-idx.i12{animation-delay:1.44s}
+@keyframes mo-idx{0%,100%{transform:scaleY(.34);opacity:.22}
+  40%{transform:scaleY(1);opacity:.7}60%{transform:scaleY(1);opacity:.62}}
+
+/* ── 按处境找：主线流动，六条支线端点依次亮 ── */
+.mo-flow2{animation:mo-flow 2.4s linear infinite}
+.mo-fork{animation:mo-fork 5.4s ease-in-out infinite}
+.mo-fork.f0{animation-delay:0s}.mo-fork.f1{animation-delay:.18s}.mo-fork.f2{animation-delay:.36s}
+.mo-fork.f3{animation-delay:.54s}.mo-fork.f4{animation-delay:.72s}.mo-fork.f5{animation-delay:.9s}
+@keyframes mo-fork{0%,100%{opacity:.26}34%{opacity:.72}}
+.mo-node{animation:mo-node 5.4s ease-in-out infinite}
+.mo-node.n0{animation-delay:0s}.mo-node.n1{animation-delay:.18s}.mo-node.n2{animation-delay:.36s}
+.mo-node.n3{animation-delay:.54s}.mo-node.n4{animation-delay:.72s}.mo-node.n5{animation-delay:.9s}
+@keyframes mo-node{0%,100%{opacity:.24;transform:scale(.7)}38%{opacity:1;transform:scale(1.4)}}
+
+/* ── 更新日志：时间轴游标扫过，刻度依次响应 ── */
+.mo-cursor{animation:mo-cursor 7s linear infinite}
+@keyframes mo-cursor{0%{transform:translateX(0);opacity:0}
+  6%{opacity:.9}94%{opacity:.9}100%{transform:translateX(632px);opacity:0}}
+.mo-tick{animation:mo-tick 7s linear infinite}
+.mo-tick.t0{animation-delay:.42s}.mo-tick.t1{animation-delay:1.295s}
+.mo-tick.t2{animation-delay:2.17s}.mo-tick.t3{animation-delay:3.045s}
+.mo-tick.t4{animation-delay:3.92s}.mo-tick.t5{animation-delay:4.795s}
+.mo-tick.t6{animation-delay:5.67s}.mo-tick.t7{animation-delay:6.545s}
+@keyframes mo-tick{0%,10%{opacity:.85}20%,100%{opacity:.18}}
+
+/* ── 关于本站：七条纪律逐条写出 ── */
+.mo-rule{animation:mo-rule 5.2s ease-in-out infinite}
+.mo-rule.rl0{animation-delay:0s}.mo-rule.rl1{animation-delay:.4s}.mo-rule.rl2{animation-delay:.8s}
+.mo-rule.rl3{animation-delay:1.2s}.mo-rule.rl4{animation-delay:1.6s}.mo-rule.rl5{animation-delay:2s}
+.mo-rule.rl6{animation-delay:2.4s}
+@keyframes mo-rule{0%,100%{opacity:.16}26%{opacity:.6}74%{opacity:.6}}
+
+/* ── 投稿页：投石入水，一句话泛起涟漪 ── */
+.mo-rip{transform-origin:center;animation:mo-rip 3.9s ease-out infinite}
+.mo-rip.rp0{animation-delay:0s}.mo-rip.rp1{animation-delay:1.3s}.mo-rip.rp2{animation-delay:2.6s}
+@keyframes mo-rip{0%{transform:scale(.34);opacity:.34}
+  16%{opacity:.5}100%{transform:scale(4.6);opacity:0}}

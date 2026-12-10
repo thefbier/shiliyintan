@@ -50,6 +50,7 @@
     safe(renderCommunity);
     safe(renderHost);
     safe(function () { renderConnect(data); });
+    safe(qrFallback);
   }
 
   // 首页只做「精选」：按日期取最近 6 篇，不做筛选。
@@ -360,15 +361,21 @@
     });
 
     // 二维码缺图时降级显示占位说明
+    qrFallback();
+  }
+
+  // 二维码兜底单独成函数：首页投稿区已静态化，renderConnect 会提前返回，
+  // 但群二维码仍在，缺图时的那句说明不能一起丢掉。
+  function qrFallback() {
     var img = el('qrcodeImg');
-    if (img) {
-      img.addEventListener('error', function () {
-        img.style.display = 'none';
-        var ph = document.querySelector('.qr-placeholder');
-        if (ph) ph.style.display = 'block';
-      });
-      if (img.complete && img.naturalWidth === 0) img.dispatchEvent(new Event('error'));
-    }
+    if (!img || img.getAttribute('data-bound')) return;
+    img.setAttribute('data-bound', '1');
+    img.addEventListener('error', function () {
+      img.style.display = 'none';
+      var ph = document.querySelector('.qr-placeholder');
+      if (ph) ph.style.display = 'block';
+    });
+    if (img.complete && img.naturalWidth === 0) img.dispatchEvent(new Event('error'));
   }
 
   // ============ 常见问题 FAQ ============

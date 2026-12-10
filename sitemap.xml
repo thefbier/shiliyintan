@@ -37,6 +37,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://shiliyintan.cn/tougao</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://shiliyintan.cn/zhinan/zhusu</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>

@@ -19,7 +19,7 @@ html[data-theme="dark"]{
   --paper:#18232a; --line:rgba(214,234,242,.14); --accent:#e8a46e;
   --shadow:0 6px 24px rgba(0,0,0,.30);
   /* 深色块令牌：不受上面文字令牌翻转影响 */
-  --hero-bg:linear-gradient(160deg,#0b3b52 0%,#14617f 62%,#1d7a9c 100%);
+  --hero-bg:linear-gradient(160deg,#0a3549 0%,#125a75 62%,#176e8c 100%);
   --dark-bg:#0b3b52; --solid:#125a76;
   --light-wash:#12202a;
   color-scheme:dark;
