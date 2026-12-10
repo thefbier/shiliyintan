@@ -1,15 +1,20 @@
 # Cloudflare Pages 响应头
 #
-# 为什么要写这个文件（2026-12-11）
+# 为什么要写这个（2026-12-11）
 #   默认 /assets/* 带 Cache-Control: public, max-age=14400。
-#   结果是：HTML 是 max-age=0（每次取最新），脚本却可以在浏览器里留 4 小时。
+#   HTML 是 max-age=0（每次取最新），脚本却能在浏览器里留 4 小时。
 #   站上一改版（删掉某个区块），旧脚本仍去找那个 id，页面就在顶部弹出
 #   「Cannot set properties of null (setting 'innerHTML')」。
-#   这里把静态资源改成「每次回源校验」，命中 ETag 时只花一次 304，不会拿旧脚本配新页面。
+#
+# 注意（踩过一次）：平台对静态资源已经下发了 Cache-Control，
+# 再写一条同名的会与默认值"合并"，缓存按第一个 max-age 取值，等于没改。
+# 所以必须先 ! Cache-Control 摘掉默认值，再写自己的（见官方文档 Detach a header）。
 
 /assets/*
+  ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
   X-Content-Type-Options: nosniff
 
 /*.json
+  ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
