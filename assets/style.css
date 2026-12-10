@@ -114,6 +114,11 @@ h1,h2,h3,p{margin-top:0}
 .about-meta p{font-size:13px;color:#b9d3de;margin-bottom:16px}
 .about-meta strong{color:#fff}
 
+.site-foot{background:var(--sea-900);color:#bfd8e2;border-top:1px solid rgba(255,255,255,.1);padding:26px 0;font-size:13px;text-align:center}
+.site-foot p{margin:0 0 6px}
+.site-foot p:last-child{margin-bottom:0}
+.site-foot .foot-note{font-size:12px;opacity:.82;line-height:1.75}
+.site-foot a{color:#e8f2f6}
 .site-footer{background:var(--sea-900);color:#9fbcc9;border-top:1px solid rgba(255,255,255,.1);padding:22px 0}
 .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
 .footer-inner strong{color:#fff}
@@ -325,3 +330,53 @@ html,body{overflow-x:clip}
   .upd-main{padding:14px 16px}
 }
 
+/* ===== 主题微动效（scripts/motion.py 提供图形，此处只放样式） ===== */
+.g-hero,.hero{position:relative;overflow:hidden}
+.motif{position:absolute;left:0;right:0;bottom:0;width:100%;height:88px;
+  pointer-events:none;user-select:none;color:#fff;opacity:.78}
+.motif *{transform-box:fill-box}
+.motif-hero{height:132px;opacity:.82}
+.mo-wave{transform-origin:center}
+.mo-w1{animation:mo-swell 9s ease-in-out infinite}
+.mo-w2{animation:mo-swell 12s ease-in-out infinite reverse}
+.mo-w3{animation:mo-drift 14s ease-in-out infinite}
+@keyframes mo-swell{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes mo-drift{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
+
+.mo-ring1{transform-origin:center;animation:mo-spin 16s linear infinite}
+.mo-ring2{transform-origin:center;animation:mo-spin 26s linear infinite reverse}
+.mo-wind{animation:mo-windshift 7s ease-in-out infinite}
+@keyframes mo-spin{to{transform:rotate(360deg)}}
+@keyframes mo-windshift{0%,100%{transform:translateX(-8px);opacity:.32}
+  50%{transform:translateX(8px);opacity:.55}}
+
+.mo-flow{animation:mo-flow 2.6s linear infinite}
+@keyframes mo-flow{to{stroke-dashoffset:-52}}
+
+.mo-draw{animation:mo-draw 4s cubic-bezier(.7,0,.3,1) infinite}
+@keyframes mo-draw{0%{stroke-dashoffset:1000}55%{stroke-dashoffset:0}
+  80%{stroke-dashoffset:0}100%{stroke-dashoffset:-1000}}
+
+.mo-rain{filter:blur(.5px)}
+.mo-rain.r0{animation:mo-rain 9s ease-in-out infinite}
+.mo-rain.r1{animation:mo-rain 11s ease-in-out infinite .6s}
+.mo-rain.r2{animation:mo-rain 13s ease-in-out infinite 1.2s}
+.mo-rain.r3{animation:mo-rain 10s ease-in-out infinite .3s}
+.mo-rain.r4{animation:mo-rain 12s ease-in-out infinite .9s}
+.mo-rain.r5{animation:mo-rain 14s ease-in-out infinite 1.5s}
+@keyframes mo-rain{0%,100%{transform:translate(0,0);opacity:.55}
+  50%{transform:translate(14px,-8px);opacity:1}}
+
+.mo-bar{transform-origin:center bottom}
+.mo-bars .mo-bar{animation:mo-grow 3.2s ease-in-out infinite}
+.mo-bars .b1{animation-delay:0s}
+.mo-bars .b2{animation-delay:.18s}
+.mo-bars .b3{animation-delay:.36s}
+.mo-bars .b4{animation-delay:.54s}
+.mo-bars .b5{animation-delay:.72s}
+@keyframes mo-grow{0%,100%{transform:scaleY(.42)}50%{transform:scaleY(1)}}
+
+@media (prefers-reduced-motion: reduce){
+  .motif *{animation:none !important}
+  .mo-draw{stroke-dashoffset:0}
+}
