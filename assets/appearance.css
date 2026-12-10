@@ -48,6 +48,7 @@ html[data-theme="dark"] .about{background:linear-gradient(180deg,#12455e 0%,#0e3
 html[data-theme="dark"] .site-footer,
 html[data-theme="dark"] .site-foot{background:#071f2b;border-top:1px solid rgba(214,234,242,.18)}
 html[data-theme="dark"] .site-header{background:rgba(14,21,25,.92)}
+html[data-theme="dark"] .nav.open{background:#101c24;box-shadow:0 12px 28px rgba(0,0,0,.42)}
 
 /* ── 原本硬编码的浅色底 / 浅色小字，逐项覆盖 ── */
 html[data-theme="dark"] .section-alt{background:var(--sand-deep)}
