@@ -459,7 +459,7 @@ html,body{overflow-x:clip}
   .hero .hero-updated,.strip .stat,.post-grid .post{animation:none !important}
 }
 
-/* ===== 首页日出（2026-12-12，第二轮调整） =====
+/* ===== 首页日出（2026-12-11，第二轮调整） =====
    目的：让首页 hero 有「海边早晨」的一点点气息，而不是纯色块。
    约束（用户明确要求不影响 GEO/SEO 与速度）：
      · 全部是 CSS 渐变与 transform，零图片、零 JS、零额外请求，不产生 LCP 资源；
