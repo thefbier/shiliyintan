@@ -28,6 +28,8 @@ h1,h2,h3,p{margin-top:0}
 .nav a{color:var(--sea-800);padding:6px 0;border-bottom:2px solid transparent;transition:.2s;white-space:nowrap}
 .nav a:hover{border-bottom-color:var(--sea-600)}
 .nav a.on{color:var(--sea-900);font-weight:600;border-bottom-color:var(--accent)}
+.grid-more{grid-column:1/-1;text-align:center;color:var(--muted);font-size:14px;padding:16px 0 4px;margin:0}
+.grid-more a{color:var(--sea-700);border-bottom:1px solid var(--line)}
 .nav a.switch{border-left:1px solid var(--line);padding-left:13px;margin-left:1px;color:var(--sea-700)}
 @media (max-width:1150px){.nav{gap:9px;font-size:13px}}
 .nav-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
@@ -254,7 +256,9 @@ h1,h2,h3,p{margin-top:0}
   .nav.open{display:flex}
   .nav a{padding:10px 0;border-bottom:1px solid var(--line)}
   .nav a.on{border-bottom-color:var(--accent)}
-  .nav a.switch{border-left:0;padding-left:0;margin-left:0;margin-top:8px;
+  .grid-more{grid-column:1/-1;text-align:center;color:var(--muted);font-size:14px;padding:16px 0 4px;margin:0}
+.grid-more a{color:var(--sea-700);border-bottom:1px solid var(--line)}
+.nav a.switch{border-left:0;padding-left:0;margin-left:0;margin-top:8px;
     border-top:1px solid var(--line);padding-top:14px;opacity:.9}
   .nav-toggle{display:block;flex-shrink:0}
   .hero{padding:60px 0 52px}

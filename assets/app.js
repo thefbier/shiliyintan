@@ -62,7 +62,8 @@
     var posts = (state.data.posts || []).filter(function (p) {
       return state.activeCategory === '全部' || p.category === state.activeCategory;
     });
-    el('postGrid').innerHTML = posts.map(function (p) {
+    var shown = posts.slice(0, 6);
+    el('postGrid').innerHTML = shown.map(function (p) {
       var body = (p.sections || []).map(function (sec) {
         return '<h4>' + escapeHtml(sec.heading || '') + '</h4><p>' +
           escapeHtml(sec.text || '') + '</p>';
@@ -82,6 +83,11 @@
         '</article>';
     }).join('');
 
+    if (posts.length > shown.length) {
+      el('postGrid').insertAdjacentHTML('beforeend',
+        '<p class="grid-more">首页只放最近的 6 篇，其余 ' +
+        (posts.length - shown.length) + ' 篇按问题查：<a href="/huati">内容地图 →</a></p>');
+    }
     Array.prototype.forEach.call(el('postGrid').querySelectorAll('.post'), function (card) {
       card.addEventListener('click', function () {
         var target = card.getAttribute('data-url');
@@ -97,7 +103,8 @@
     var meta = state.bizMeta || {};
     var intro = meta.meta ? '<div class="biz-intro"><strong>' + escapeHtml(meta.meta.title || '商家目录') +
       '</strong><span>核查 ' + escapeHtml(meta.meta.compiledOn || '') + ' · 全部条目待现场核验</span></div>' : '';
-    var cards = items.map(function (b) {
+    var shown = items.slice(0, 8);
+    var cards = shown.map(function (b) {
       var tags = (b.tags || []).map(function (t) {
         return '<span class="tag">' + escapeHtml(t) + '</span>';
       }).join('');
@@ -114,10 +121,15 @@
         '<div class="tags">' + tags + '</div>' +
         '<div class="biz-meta">' + hours + phone + '</div>' + source + '</article>';
     }).join('');
-    el('bizGrid').innerHTML = intro + cards;
+    var more = items.length > shown.length
+      ? '<p class="grid-more">还有 ' + (items.length - shown.length) +
+        ' 家在现场核验中，核完一家加一家，不先摆上去凑数。</p>'
+      : '';
+    el('bizGrid').innerHTML = intro + cards + more;
   }
 
   function renderListings(items) {
+    if (!el('listGrid')) return;
     el('listGrid').innerHTML = items.map(function (l) {
       return '<article class="listing"><h3>' + escapeHtml(l.title || '') + '</h3>' +
         '<div class="price">' + escapeHtml(l.price || '价格面议') + '</div>' +
@@ -149,6 +161,7 @@
   }
 
   function renderExchange() {
+    if (!el('exchangeGrid')) return;
     var c = state.community;
     if (!c || !el('exchangeGrid')) return;
     var items = state.activeExchange === 'offers' ? (c.offers || []) : (c.requests || []);
@@ -181,6 +194,7 @@
   }
 
   function renderColumns() {
+    if (!el('columnGrid')) return;
     var c = state.community;
     if (!c || !el('columnGrid')) return;
     state.columns = c.columns || [];
@@ -204,6 +218,7 @@
   }
 
   function renderEvents() {
+    if (!el('eventGrid')) return;
     var c = state.community;
     if (!c || !el('eventGrid')) return;
     el('eventGrid').innerHTML = (c.events || []).map(function (e) {

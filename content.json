@@ -2,10 +2,10 @@
   "site": {
     "name": "十里银滩生活站",
     "domain": "shiliyintan.cn",
-    "tagline": "住在这里的人，把能力也留在这里",
-    "description": "这个站有立场，但不只一个人说话。每周一问递出话筒；搭把手让能力与需求互相看见；有话说、社区活动与落地指南持续更新。",
-    "updated": "2026-12-09",
-    "notice": "本站是十里银滩的公共信息簿：非经营性，不代言任何机构。部分条目为待认领的机制示例，真实认领后替换；价格、时刻等以官方当日口径为准。",
+    "tagline": "十里银滩：楼巴、房租、就医，一条条查得到",
+    "description": "住在十里银滩的人整理的信息簿。楼巴票价与买票口径、租房挂牌价、到深圳的四条路、最近的三甲医院、台风与盐雾——每条标来源和核查日期。",
+    "updated": "2026-12-11",
+    "notice": "本站是十里银滩的公共信息簿：非经营性，不代言任何机构。价格、班次、门票以官方当日口径为准；查不到的写「未取得」，不用估计值填空。",
     "contact": {
       "email": "jinge@shiliyintan.cn",
       "promise": "投来即收，48小时内人工核对；采用即上墙并署名（可要求匿名）",
@@ -15,38 +15,42 @@
   },
   "quickLinks": [
     {
-      "label": "每周一问",
-      "href": "#host"
+      "label": "楼巴怎么坐、票怎么买",
+      "href": "/wenda/banche-piao"
     },
     {
-      "label": "搭把手",
-      "href": "#exchange"
+      "label": "房租一个月多少",
+      "href": "/wenda/zufang-jia"
     },
     {
-      "label": "有话说",
-      "href": "#columns"
+      "label": "病了去哪家医院",
+      "href": "/wenda/zui-jin-yiyuan"
     },
     {
-      "label": "社区活动",
-      "href": "#events"
+      "label": "台风来了怎么办",
+      "href": "/zhinan/taifeng"
+    },
+    {
+      "label": "全部条目",
+      "href": "/huati"
     }
   ],
   "stats": [
     {
-      "value": "10",
-      "label": "可交换的能力与需求"
+      "value": "25 元",
+      "label": "楼巴到深圳 · 常见单程票价"
     },
     {
-      "value": "5",
-      "label": "线上线下活动"
+      "value": "3000 元",
+      "label": "79㎡ 两房 · 年物业费"
     },
     {
-      "value": "6万户",
-      "label": "社区业主规模（口径待核）"
+      "value": "20–30 公里",
+      "label": "到最近三甲医院"
     },
     {
-      "value": "300人",
-      "label": "港人单车队（2026-08报道）"
+      "value": "1.2 万人",
+      "label": "在住香港居民（2026-08 报道）"
     }
   ],
   "posts": [
