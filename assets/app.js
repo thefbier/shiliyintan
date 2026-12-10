@@ -85,7 +85,7 @@
       el('postGrid').insertAdjacentHTML('beforeend',
         '<p class="grid-more">首页只放最近 ' + shown.length + ' 篇。' +
         '全部 ' + all.length + ' 篇按主题查：<a href="/zhinan">落地指南 →</a>' +
-        '　不知道先看哪篇，按处境找：<a href="/huati">内容地图 →</a></p>');
+        '　不知道先看哪篇，按处境找：<a href="/chujing">按处境找 →</a></p>');
     }
     Array.prototype.forEach.call(el('postGrid').querySelectorAll('.post'), function (card) {
       card.addEventListener('click', function () {
@@ -382,12 +382,13 @@
   function renderFaq(faq) {
     if (!faq || !el('faqList')) return;
     el('faqList').innerHTML = (faq.faqs || []).map(function (f) {
-      var link = f.url ? '<a class="faq-more" href="' + escapeHtml(f.url) + '">独立页 →</a>' : '';
+      var link = f.url ? '<a class="faq-more" href="' + escapeHtml(f.url) + '">查看这条的完整页与出处</a>' : '';
       return '<details class="faq-item"><summary><span class="faq-q">' + escapeHtml(f.q || '') +
-        '</span></summary><div class="faq-body"><p>' + escapeHtml(f.a || '') + '</p>' +
+        '</span></summary><div class="faq-body"><p>' + escapeHtml(f.short || f.a || '') + '</p>' +
         '<p class="faq-src">信源：' + escapeHtml(f.source || '') +
         (f.checkedOn ? ' · 核于 ' + escapeHtml(f.checkedOn) : '') + '</p>' + link + '</div></details>';
     }).join('');
+    if (el('faqTotal')) el('faqTotal').textContent = String((faq.faqs || []).length);
   }
 
   // ===== 最近改了啥（事实核查与更新日志） =====

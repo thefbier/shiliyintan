@@ -22,9 +22,9 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=45331e66?v=45331e66">
-<link rel="stylesheet" href="/assets/appearance.css?v=45331e66?v=45331e66">
-<script src="/assets/appearance.js?v=45331e66?v=45331e66"></script>
+<link rel="stylesheet" href="/assets/style.css?v=7d0b3af2">
+<link rel="stylesheet" href="/assets/appearance.css?v=7d0b3af2">
+<script src="/assets/appearance.js?v=7d0b3af2"></script>
 <style>
 .g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 92px;position:relative;overflow:hidden}
 .g-hero .g-crumb{font-size:12px;color:rgba(215,236,243,.72);padding:0 0 12px}
@@ -33,7 +33,7 @@
 .g-hero h1{font-size:30px;line-height:1.36;font-weight:600;margin:0 0 12px;max-width:20em}
 .g-hero p{color:#d7ecf3;font-size:15px;margin:0;max-width:34em;line-height:1.8}
 .g-main{background:var(--sand);padding:0 0 60px}
-.g-body{max-width:760px;margin:0 auto;padding:0 24px}
+.g-body{max-width:880px;margin:0 auto;padding:0 24px}
 .kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 6px}
 .kind{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
 .kind b{display:block;color:var(--sea-900);font-size:14.5px;margin-bottom:4px}
@@ -66,6 +66,13 @@
 .tg-btn:hover{background:var(--sea-900);border-color:var(--sea-900)}
 .tg-btn.ghost{color:var(--sea-800);background:transparent;border-color:var(--line);font-weight:500}
 .tg-btn.ghost:hover{border-color:var(--sea-700);background:transparent;color:var(--sea-700)}
+.tg-btn:disabled{opacity:.5;cursor:wait}
+.tg-mode{font-size:12.5px;color:var(--muted);line-height:1.7;margin:0 0 16px;
+  background:var(--sand);border-radius:8px;padding:9px 12px}
+.tg-count{float:right;font-weight:400;color:var(--muted);font-size:11.5px}
+.tg-sign-name{display:none;margin-top:10px}
+.tg-sign-name.on{display:block}
+.tg-form [aria-invalid="true"]{border-color:#a84b2a!important;outline-color:rgba(168,75,42,.25)!important}
 .tg-msg{font-size:13px;line-height:1.7;margin:12px 0 0;min-height:1.7em;color:var(--muted)}
 .tg-msg.err{color:#9a3b1c}
 .tg-msg.ok{color:#1d6b52}
@@ -123,6 +130,7 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
     <form class="tg-form" id="tgForm" method="post" action="/api/tougao" novalidate>
       <h2>写在这儿</h2>
       <p class="tg-lead">带 <span style="color:var(--accent)">*</span> 的必填。其余可以空着。一条只处理一件事，多件请分两次发。</p>
+      <p class="tg-mode" id="tgMode">当前是“整理后发送”：填好点下方按钮，会先给你一段可直接复制到微信的文字，不会自动提交。暂时不用邮箱也能完成。</p>
 
       <div class="fld">
         <span class="lbl">这一条是哪一类 <span style="color:var(--accent)">*</span></span>
@@ -134,15 +142,16 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
       </div>
 
       <div class="fld">
-        <label for="tgPage">哪一页 / 哪件事 <span class="hint">可选，写页面标题或地址都行</span></label>
+        <label for="tgPage" id="tgPageLabel">哪一页 / 哪件事 <span class="hint">可选，写页面标题或地址都行</span></label>
         <input type="text" id="tgPage" name="page" maxlength="120"
                placeholder="例如：楼巴票价与买票，或 /wenda/banche-piao">
       </div>
 
       <div class="fld">
         <label for="tgBody">你要说的 <span style="color:var(--accent)">*</span>
-          <span class="hint">20–1200 字。写清时间、地点、你亲眼看到的，比形容词有用</span></label>
-        <textarea id="tgBody" name="body" maxlength="1200"
+          <span class="tg-count" id="tgCount">0 / 1200</span>
+          <span class="hint" style="display:block;clear:both">20–1200 字。写清时间、地点、你亲眼看到的，比形容词有用</span></label>
+        <textarea id="tgBody" name="body" maxlength="1200" aria-describedby="tgMsg"
           placeholder="例：楼巴票价 12 月 1 日起从 25 元调到 28 元，我在莲塘口岸上车时看到的；购票页里也改了。"></textarea>
       </div>
 
@@ -166,6 +175,10 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
           <label><input type="radio" name="sign" value="匿名" checked><span>匿名</span></label>
           <label><input type="radio" name="sign" value="署名"><span>愿意署名</span></label>
         </div>
+        <div class="tg-sign-name" id="tgSignName">
+          <label for="tgName">怎么称呼你 <span class="hint">只用于核实后的署名，不会公开联系方式</span></label>
+          <input type="text" id="tgName" name="name" maxlength="30" placeholder="例如：双月湾业主·梁女士">
+        </div>
       </div>
 
       <div class="tg-hp" aria-hidden="true">
@@ -173,17 +186,17 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
       </div>
 
       <div class="tg-act">
-        <button type="submit" class="tg-btn" id="tgSend">生成并复制</button>
-        <button type="button" class="tg-btn ghost" id="tgMail">用邮件发</button>
+        <button type="submit" class="tg-btn" id="tgSend">检查并预览</button>
+        <button type="button" class="tg-btn ghost" id="tgMail">用邮件发送（备用）</button>
       </div>
       <p class="tg-msg" id="tgMsg" role="status" aria-live="polite"></p>
 
-      <div class="tg-out" id="tgOut">
-        <label for="tgPreview" class="lbl">这就是要发出去的内容，可以直接复制</label>
+      <div class="tg-out" id="tgOut" tabindex="-1">
+        <label for="tgPreview" class="lbl">内容整理好了，复制后发到微信即可</label>
         <textarea id="tgPreview" readonly></textarea>
         <div class="tg-act">
-          <button type="button" class="tg-btn" id="tgCopy">复制这段</button>
-          <a class="tg-btn ghost" id="tgMail2" href="#">打开邮件客户端</a>
+          <button type="button" class="tg-btn" id="tgCopy">复制这段话</button>
+          <a class="tg-btn ghost" id="tgMail2" href="#">也可以用邮件发送</a>
         </div>
       </div>
     </form>
@@ -214,7 +227,7 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
       <p class="foot-note">项目名碧桂园十里银滩（惠东县稔山镇亚婆角，Country Garden 开发）。本站由住户自发搭建，非官方、非经营性；与开发商及物业无隶属或合作关系，不代收任何费用。</p>
     </div>
     <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/wenda/banche-piao">楼巴票价与买票</a><a href="/wenda/zufang-jia">房租行情</a><a href="/wenda/zui-jin-yiyuan">最近的三甲医院</a><a href="/zhinan/taifeng">台风来了怎么办</a><a href="/zhinan">落地指南 · 全部 13 篇</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（22 条）</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（23 条）</a><a href="/tougao">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">建站 2026-11-25</p><p class="foot-line">最近核查 2026-12-11</p><p class="foot-line">下次复核 2026-12-14</p><p class="foot-line">价格、班次、门票以官方当日口径为准</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 十里银滩生活站 · 住户自建</span><span>非官方 · 不卖房 · 不导流 · 不代收</span><span>纠错：<a href="/tougao">投稿页</a> · <a href="mailto:jinge@shiliyintan.cn">jinge@shiliyintan.cn</a></span></div>
@@ -224,51 +237,68 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
 <script>(function(){
   var form=document.getElementById('tgForm'); if(!form) return;
   var msg=document.getElementById('tgMsg'), out=document.getElementById('tgOut');
-  var prev=document.getElementById('tgPreview');
+  var prev=document.getElementById('tgPreview'), body=document.getElementById('tgBody');
   var way=document.getElementById('tgWay'), ct=document.getElementById('tgContact');
+  var send=document.getElementById('tgSend'), count=document.getElementById('tgCount');
+  var signName=document.getElementById('tgSignName');
   var MAIL='jinge@shiliyintan.cn';
-  var COOL=60*1000;         // 同一标签页 60 秒内只提交一次
-  var DAYMAX=5;             // 同一浏览器 24 小时最多 5 条
-  var KEY='sylt_tg_log';
+  var COOL=60*1000, DAYMAX=5, KEY='sylt_tg_log';
+  var examples={
+    '纠错':{page:'例如：楼巴票价与买票，或 /wenda/banche-piao',
+      body:'例：楼巴票价 12 月 1 日起从 25 元调到 28 元，我在莲塘口岸上车时看到的；购票页里也改了。'},
+    '补信息':{page:'例如：银富市场，或 /zhinan/shenghuo-chengben',
+      body:'例：银富市场东门侧门早上 6 点半开，我本周三次经过都看到有人买菜；市场南门 7 点才开。'},
+    '认领':{page:'例如：周末海岸骑行，或社区二手群',
+      body:'例：我可以组织周末早上海边骑行，每两周一次，每次 10 人左右，路线以慢骑为主，新手也能参加。'}
+  };
 
   function say(t,cls){ msg.textContent=t; msg.className='tg-msg'+(cls?' '+cls:''); }
   function val(name){ var e=form.querySelector('[name="'+name+'"]'); return e?e.value.trim():''; }
   function radio(name){ var e=form.querySelector('[name="'+name+'"]:checked'); return e?e.value:''; }
+  function invalid(e,text){ e.setAttribute('aria-invalid','true'); say(text,'err'); e.focus(); return false; }
+  function online(){ return typeof window.SYLT_TOUGAO==='function'; }
 
-  // 回信方式与输入框联动：选了类型才要填，换类型换提示
-  way.addEventListener('change',function(){
-    var v=way.value;
-    ct.disabled=!v;
-    ct.placeholder=v?(v==='电话'?'电话号码，含区号':v==='邮箱'?'邮箱地址':'微信号'):'选了上面一项，再填这里';
+  function updateKind(){
+    var kind=radio('kind'), ex=examples[kind]||examples['纠错'];
+    document.getElementById('tgPage').placeholder=ex.page;
+    body.placeholder=ex.body;
+  }
+  function updateWay(){
+    var v=way.value; ct.disabled=!v;
+    ct.placeholder=v?(v==='电话'?'电话号码，含区号':v==='邮箱'?'邮箱地址':'微信号'):'不用回，就不用填';
     if(!v) ct.value='';
-  });
-  ct.disabled=true;
+  }
+  function updateSign(){ signName.classList.toggle('on',radio('sign')==='署名'); }
+  function updateCount(){ count.textContent=body.value.length+' / 1200'; }
+
+  [].forEach.call(form.querySelectorAll('[name="kind"]'),function(e){e.addEventListener('change',updateKind);});
+  [].forEach.call(form.querySelectorAll('[name="sign"]'),function(e){e.addEventListener('change',updateSign);});
+  way.addEventListener('change',updateWay);
+  body.addEventListener('input',function(){body.removeAttribute('aria-invalid');updateCount();});
+  ct.addEventListener('input',function(){ct.removeAttribute('aria-invalid');});
+  ct.disabled=true; updateKind(); updateWay(); updateSign(); updateCount();
 
   function compose(){
-    var lines=[];
-    lines.push('【十里银滩·'+radio('kind')+'】'+(val('page')?'关于：'+val('page'):''));
-    lines.push('');
-    lines.push(val('body'));
-    lines.push('');
+    var lines=['【十里银滩·'+radio('kind')+'】'+(val('page')?'关于：'+val('page'):''),'',val('body'),''];
     if(way.value && val('contact')) lines.push('回信方式：'+way.value+' '+val('contact'));
     else lines.push('回信方式：不用回');
-    lines.push('署名：'+radio('sign'));
+    lines.push('署名：'+(radio('sign')==='署名'?(val('name')||'愿意署名，称呼待定'):'匿名'));
     return lines.join('\n').replace(/\n{3,}/g,'\n\n').trim();
   }
 
   function check(){
-    var body=val('body');
-    if(!body){ say('先把你要说的话写进去。','err'); return false; }
-    if(body.length<20){ say('再多写两句，20 字以上我才好核实。','err'); return false; }
-    if(body.length>1200){ say('太长了，1200 字以内。','err'); return false; }
-    if(val('hp_field')){ say('提交被拦下了，换个方式发邮件吧。','err'); return false; }  // 蜜罐
-    if(way.value && !val('contact')){ say('选了'+way.value+'，就把联系方式填上；不想留就把上面改回「不用回」。','err'); return false; }
+    body.removeAttribute('aria-invalid'); ct.removeAttribute('aria-invalid');
+    if(!val('body')) return invalid(body,'还没写内容：请先在“你要说的”里写清楚，再点下面的按钮。');
+    if(body.value.trim().length<20) return invalid(body,'内容还太短：请补充时间、地点或你看到的具体情况，至少写 20 字。');
+    if(body.value.length>1200) return invalid(body,'内容太长了：请压缩到 1200 字以内，一次说清一件事。');
+    if(val('hp_field')){ say('这次提交被拦下了，请刷新页面后重试。','err'); return false; }
+    if(way.value && !val('contact')) return invalid(ct,'你选择了「'+way.value+'回信」，但联系方式还没填。也可以把上方改回「不用回」。');
+    if(radio('sign')==='署名' && !val('name')) return invalid(document.getElementById('tgName'),'你选择了署名，请写一个怎么称呼你；也可以改回「匿名」。');
     var log=[]; try{ log=JSON.parse(localStorage.getItem(KEY)||'[]'); }catch(e){}
-    var now=Date.now();
-    log=log.filter(function(t){ return now-t<86400000; });
-    if(log.length>=DAYMAX){ say('这个浏览器今天已经发过 '+DAYMAX+' 条了。真要急着补，直接发邮件到 '+MAIL+'。','err'); return false; }
+    var now=Date.now(); log=log.filter(function(t){ return now-t<86400000; });
+    if(log.length>=DAYMAX){ say('这个浏览器今天已经整理过 '+DAYMAX+' 条了。急着补充可以直接发邮件到 '+MAIL+'。','err'); return false; }
     var last=+(sessionStorage.getItem('sylt_tg_ts')||0);
-    if(now-last<COOL){ say('刚收到一条，等一分钟再发下一条。','err'); return false; }
+    if(now-last<COOL){ say('刚整理过一条，等一分钟再处理下一条。','err'); return false; }
     return true;
   }
 
@@ -284,46 +314,46 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
     prev.value=text;
     document.getElementById('tgMail2').href='mailto:'+MAIL+'?subject='+
       encodeURIComponent('【十里银滩·'+radio('kind')+'】')+'&body='+encodeURIComponent(text);
-    out.classList.add('on');
-  }
-
-  // 有服务端就直接提交；没有就降级为「生成一段话」
-  function online(){
-    return typeof window.SYLT_TOUGAO==='function';
+    out.classList.add('on'); out.focus({preventScroll:true});
+    out.scrollIntoView({behavior:'smooth',block:'nearest'});
   }
 
   form.addEventListener('submit',function(e){
     e.preventDefault();
     if(!check()) return;
-    var text=compose();
+    var text=compose(), payload={kind:radio('kind'),page:val('page'),body:val('body'),
+      way:way.value,contact:val('contact'),sign:radio('sign'),name:val('name')};
     if(!online()){
       show(text);
-      navigator.clipboard&&navigator.clipboard.writeText(text).then(function(){
-        say('已生成并复制。粘到微信发我，或点下面的「打开邮件客户端」。','ok');
-      },function(){ say('已生成，点下面「复制这段」再发我。','ok'); });
-      stamp();
-      return;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){say('已整理并复制。打开微信，粘贴给「十里银滩生活站」即可。','ok');},
+          function(){say('内容已整理好，点下方「复制这段话」，再发到微信。','ok');});
+      }else say('内容已整理好，点下方「复制这段话」，再发到微信。','ok');
+      stamp(); return;
     }
-    say('正在发送…');
-    window.SYLT_TOUGAO({kind:radio('kind'),page:val('page'),body:val('body'),
-      way:way.value,contact:val('contact'),sign:radio('sign')}).then(function(r){
-      if(r&&r.ok){ say('收到了。核实后我会改页面，并记进更新日志。','ok'); form.reset(); out.classList.remove('on'); }
-      else { say((r&&r.error)||'没发出去，换成邮件发一次？','err'); show(text); }
-    },function(){ say('网络没通，先复制这段用邮件发。','err'); show(text); });
-    stamp();
+    send.disabled=true; say('正在发送…');
+    window.SYLT_TOUGAO(payload).then(function(r){
+      if(r&&r.ok){ say('收到了。核实后我会改页面，并记进更新日志。','ok'); form.reset(); out.classList.remove('on'); updateWay();updateSign();updateKind();updateCount(); }
+      else { say((r&&r.error)||'没发出去，可以先复制内容用微信发送。','err'); show(text); }
+    },function(){ say('网络没通，内容已整理好，可以先复制到微信发送。','err'); show(text); })
+    .then(function(){send.disabled=false;});
   });
 
   document.getElementById('tgMail').addEventListener('click',function(){
     if(!check()) return;
-    var text=compose(); show(text);
-    location.href=document.getElementById('tgMail2').href;
+    var text=compose(); show(text); stamp(); location.href=document.getElementById('tgMail2').href;
   });
 
   document.getElementById('tgCopy').addEventListener('click',function(){
     var t=prev.value||compose();
-    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(function(){ say('复制好了。','ok'); },function(){ prev.select(); }); }
-    else { prev.select(); document.execCommand&&document.execCommand('copy'); say('复制好了。','ok'); }
+    function fallback(){prev.focus();prev.select();try{document.execCommand('copy');say('复制好了，打开微信粘贴即可。','ok');}catch(e){say('请长按或按 Ctrl+A 选中内容复制。','err');}}
+    if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){say('复制好了，打开微信粘贴即可。','ok');},fallback);
+    else fallback();
   });
+  if(online()){
+    send.textContent='发送给站主';
+    document.getElementById('tgMode').textContent='填好点「发送给站主」即可。带 * 的必填，联系方式可留可不留。';
+  }
 })();</script>
 
 <script>document.documentElement.classList.add('js');</script>

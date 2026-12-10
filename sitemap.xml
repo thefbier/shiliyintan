@@ -97,6 +97,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://shiliyintan.cn/wenda/taifeng-tingke</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shiliyintan.cn/wenda/duanzu</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://shiliyintan.cn/zhinan/zufang-qikeng</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
