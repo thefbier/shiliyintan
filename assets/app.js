@@ -45,36 +45,21 @@
       }).join('');
     });
 
-    safe(function () { renderFilters(data.posts || []); });
     safe(renderPosts);
-    safe(function () { renderBusinesses(data.businesses || []); });
     safe(function () { renderListings(data.listings || []); });
     safe(renderCommunity);
     safe(renderHost);
     safe(function () { renderConnect(data); });
   }
 
-  function renderFilters(posts) {
-    var cats = ['全部'];
-    posts.forEach(function (p) { if (p.category && cats.indexOf(p.category) < 0) cats.push(p.category); });
-    el('postFilters').innerHTML = cats.map(function (cat) {
-      return '<button type="button" class="filter' + (cat === state.activeCategory ? ' active' : '') +
-        '" data-cat="' + escapeHtml(cat) + '">' + escapeHtml(cat) + '</button>';
-    }).join('');
-    Array.prototype.forEach.call(el('postFilters').querySelectorAll('.filter'), function (btn) {
-      btn.addEventListener('click', function () {
-        state.activeCategory = btn.getAttribute('data-cat');
-        renderFilters(state.data.posts || []);
-        renderPosts();
-      });
-    });
-  }
-
+  // 首页只做「精选」：按日期取最近 6 篇，不做筛选。
+  // 筛选与全集放在 /zhinan（落地指南），按处境策展放在 /huati（内容地图）。
+  // 三个页面各管一件事，首页不再兼任目录，避免与栏目页重复。
   function renderPosts() {
-    var posts = (state.data.posts || []).filter(function (p) {
-      return state.activeCategory === '全部' || p.category === state.activeCategory;
+    var all = (state.data.posts || []).slice().sort(function (a, b) {
+      return String(b.date || '').localeCompare(String(a.date || ''));
     });
-    var shown = posts.slice(0, 6);
+    var shown = all.slice(0, 6);
     el('postGrid').innerHTML = shown.map(function (p) {
       var body = (p.sections || []).map(function (sec) {
         return '<h4>' + escapeHtml(sec.heading || '') + '</h4><p>' +
@@ -91,14 +76,15 @@
         '<p class="excerpt">' + escapeHtml(p.excerpt || '') + '</p>' +
         '<div class="tags">' + tags + '</div>' +
         '<div class="post-body">' + body + '</div>' +
-        '<p class="more">' + (p.url ? '阅读完整指南 →' : '展开全文 ↓') + '</p>' +
+        '<p class="more">' + (p.url ? '阅读全文 →' : '展开全文 ↓') + '</p>' +
         '</article>';
     }).join('');
 
-    if (posts.length > shown.length) {
+    if (all.length > shown.length) {
       el('postGrid').insertAdjacentHTML('beforeend',
-        '<p class="grid-more">首页只放最近的 6 篇，其余 ' +
-        (posts.length - shown.length) + ' 篇按问题查：<a href="/huati">内容地图 →</a></p>');
+        '<p class="grid-more">首页只放最近 ' + shown.length + ' 篇。' +
+        '全部 ' + all.length + ' 篇按主题查：<a href="/zhinan">落地指南 →</a>' +
+        '　不知道先看哪篇，按处境找：<a href="/huati">内容地图 →</a></p>');
     }
     Array.prototype.forEach.call(el('postGrid').querySelectorAll('.post'), function (card) {
       card.addEventListener('click', function () {

@@ -22,9 +22,9 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=b27afc2a?v=b27afc2a">
-<link rel="stylesheet" href="/assets/appearance.css?v=b27afc2a?v=b27afc2a">
-<script src="/assets/appearance.js?v=b27afc2a?v=b27afc2a"></script>
+<link rel="stylesheet" href="/assets/style.css?v=89cb76e3?v=89cb76e3">
+<link rel="stylesheet" href="/assets/appearance.css?v=89cb76e3?v=89cb76e3">
+<script src="/assets/appearance.js?v=89cb76e3?v=89cb76e3"></script>
 <style>
 .g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:56px 0 96px}
 .g-hero .kicker{font-size:12px;letter-spacing:.12em;color:#bfe0ea;margin-bottom:12px;text-transform:uppercase}
@@ -53,7 +53,7 @@
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><strong>十里银滩生活站</strong><small>shiliyintan.cn</small></span>
     </a>
-    <nav class="nav" id="nav"><a href="/">首页</a><a href="/huati">内容地图</a><a href="/#posts">落地指南</a><a href="/zhinan/zhusu">住宿</a><a href="/zhinan/jiaotong">交通</a><a href="/zhinan/maifang">购房</a><a href="/#faq">常见问题</a><a href="/gengxin" class="on" aria-current="page">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
+    <nav class="nav" id="nav"><a href="/">首页</a><a href="/huati">内容地图</a><a href="/zhinan">落地指南</a><a href="/wenda">常见问题</a><a href="/gengxin" class="on" aria-current="page">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <script>(function(){var t=document.getElementById("navToggle"),n=document.getElementById("nav");if(!t||!n)return;function set(o){n.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");}t.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});})();</script>
   </div>
@@ -78,10 +78,18 @@
       <div><b>核查节奏</b><span>每周一复核高时效条目；每月全量复核</span></div>
       <div><b>最近核查</b><span>2026-12-11</span></div>
       <div><b>下次复核</b><span>2026-12-14</span></div>
-      <div><b>累计条目</b><span>19 条</span></div>
+      <div><b>累计条目</b><span>20 条</span></div>
     </div>
 
     <div class="update-stream">
+      <article class="upd-item" data-status="已核查">
+        <div class="upd-when"><span class="upd-md">12.11</span><span class="upd-yy">2026</span></div>
+        <div class="upd-main"><div class="upd-top"><span class="upd-status done" title="核查状态：已核查">导航与目录收敛</span></div>
+          <div class="upd-title">导航收敛为五个独立栏目，落地指南与常见问题各自成页</div>
+          <p class="upd-note">读者反馈「点不同导航项，栏目名字会变」。查了线上：三套导航并存——现行八项、旧版「全部文章」七项（在 404 页与住宿/交通/购房三页）、英文旧五项；根因是页面统一脚本用「链接里有没有 #」来判断首页、把含 /#posts 的子页误当首页跳过了。更根本的是导航项本身混了两种类型：「落地指南」指 /#posts、「常见问题」指 /#faq，都是首页锚点，在子页点它必然跳回首页，落点栏目就变成「首页」；「住宿/交通/购房」又分别指向一篇文章，与落地指南里同主题文章是两个入口指向同一页，导航与目录分不清。现在：导航只留五个栏目，每项一个独立 URL——首页、内容地图、落地指南(/zhinan)、常见问题(/wenda)、更新日志；住宿、交通、购房改由落地指南顶部的主题筛选条和页脚直达承担。分工写死：首页只放精选，内容地图按处境策展，落地指南按主题全量列出，常见问题摊开六条答案。全站旧锚点链接一并改指新页。</p>
+          <a class="upd-link" href="/zhinan">看看这条 →</a>
+        </div>
+      </article>
       <article class="upd-item" data-status="已核查">
         <div class="upd-when"><span class="upd-md">12.11</span><span class="upd-yy">2026</span></div>
         <div class="upd-main"><div class="upd-top"><span class="upd-status done" title="核查状态：已核查">补了页脚与出口</span></div>
@@ -247,8 +255,8 @@
       <p class="foot-tag">楼巴票价、房租行情、就医路径、台风与盐雾——每条标来源和核查日期，查不到的写「未取得」。</p>
       <p class="foot-note">碧桂园十里银滩 · 惠州市惠东县稔山镇亚婆角的海滨住宅项目，由碧桂园（Country Garden）开发。<br>本站由该小区住户自发搭建，非官方、非经营性；与碧桂园集团、开发商及物业公司均无隶属或合作关系，不代收任何费用。</p>
     </div>
-    <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/wenda/banche-piao">楼巴票价与买票</a><a href="/wenda/zufang-jia">房租行情</a><a href="/wenda/zui-jin-yiyuan">最近的三甲医院</a><a href="/zhinan/taifeng">台风来了怎么办</a><a href="/huati">全部条目 · 内容地图</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（19 条）</a><a href="/#connect">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/wenda/banche-piao">楼巴票价与买票</a><a href="/wenda/zufang-jia">房租行情</a><a href="/wenda/zui-jin-yiyuan">最近的三甲医院</a><a href="/zhinan/taifeng">台风来了怎么办</a><a href="/zhinan">落地指南 · 全部 13 篇</a><a href="/wenda">常见问题 · 6 条</a><a href="/huati">内容地图 · 按处境找</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（20 条）</a><a href="/#connect">投稿 · 纠错</a><a href="/en/">English</a></div>
     <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">最近核查 2026-12-11</p><p class="foot-line">下次复核 2026-12-14</p><p class="foot-line">价格、班次、门票以官方当日口径为准</p><p class="foot-line">看见哪条不对，说一声就改</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 十里银滩生活站 · 住户自建</span><span>非官方 · 不卖房 · 不导流 · 不代收</span><span>纠错：<a href="mailto:jinge@shiliyintan.cn">jinge@shiliyintan.cn</a></span></div>
