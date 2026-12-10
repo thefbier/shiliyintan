@@ -1,4 +1,4 @@
-# 旧路径 301 到新路径（2026-12-09 拼音化改造）
+# 旧路径 301 到新路径（2026-12-09 拼音化改造，2026-12-10 目录改为 zhinan）
 /faq/bus-ticket /wenda/banche-piao 301
 /faq/bus-ticket.html /wenda/banche-piao 301
 /faq/hong-kongers /wenda/gangren 301
@@ -43,22 +43,10 @@
 /wenda/banba.html /wenda/banche 301
 /wenda/banba-piao /wenda/banche-piao 301
 /wenda/banba-piao.html /wenda/banche-piao 301
-/wenda/banche-piao /wenda/banche-piao 301
-/wenda/banche-piao.html /wenda/banche-piao 301
-/wenda/changzhu /wenda/changzhu 301
-/wenda/changzhu.html /wenda/changzhu 301
-/wenda/gangren /wenda/gangren 301
-/wenda/gangren.html /wenda/gangren 301
-/wenda/haiguiwan /wenda/haiguiwan 301
-/wenda/haiguiwan.html /wenda/haiguiwan 301
 /wenda/kanbing-quanlujing /wenda/kanbing 301
 /wenda/kanbing-quanlujing.html /wenda/kanbing 301
 /wenda/zhoubian-wanfa /wenda/gonglue 301
 /wenda/zhoubian-wanfa.html /wenda/gonglue 301
-/wenda/zufang-jia /wenda/zufang-jia 301
-/wenda/zufang-jia.html /wenda/zufang-jia 301
-/wenda/zui-jin-yiyuan /wenda/zui-jin-yiyuan 301
-/wenda/zui-jin-yiyuan.html /wenda/zui-jin-yiyuan 301
 /zhiyin/banba /zhinan/banche 301
 /zhiyin/banba.html /zhinan/banche 301
 /zhiyin/banba-piao /zhinan/banche-piao 301
