@@ -9,6 +9,14 @@
  "entries": [
   {
    "date": "2026-12-11",
+   "status": "待复核",
+   "label": "投稿通道",
+   "title": "投稿改成同域 /api/tougao 直发（照 dressodm 的 Worker+ZeptoMail 方案）",
+   "note": "读者指出「复制这段话」不是在线提交。查了 dressodm.com 线上表单：它用同域 /api/contact，Cloudflare Worker 收 multipart/form-data，再经 Zoho ZeptoMail 发信，密钥放在环境变量里；本地旧快照的 FORM_ENDPOINT 为空，是未部署时的 mailto 兜底。本站按同一架构新增 functions/api/tougao.js，按钮改「提交给站主」，成功才提示收到；失败才展开可复制内容。当前状态：代码已就绪，但 Cloudflare Pages 尚未注入 ZOHO_API_KEY / FROM_EMAIL / TO_EMAIL，接口会返回 server_misconfigured，页面会如实降级，不冒充已发送。密钥一旦注入即可端到端实测。",
+   "url": "/tougao"
+  },
+  {
+   "date": "2026-12-11",
    "status": "已核查",
    "label": "交互与层级",
    "title": "汉堡菜单点页面任意处可收起；深色下关于与页脚分成两级",
