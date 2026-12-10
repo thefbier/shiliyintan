@@ -18,15 +18,16 @@ h1,h2,h3,p{margin-top:0}
 .site-header{position:sticky;top:0;z-index:50;background:rgba(246,241,231,.92);
   backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0;white-space:nowrap}
 .brand-mark{width:26px;height:26px;border-radius:50% 50% 50% 6px;transform:rotate(-45deg);
   background:linear-gradient(135deg,var(--sea-600),var(--sea-800));display:inline-block}
 .brand-text{display:flex;flex-direction:column;line-height:1.15}
 .brand-text strong{font-size:15px;font-weight:600;color:var(--sea-900)}
 .brand-text small{font-size:11px;color:var(--muted);letter-spacing:.04em}
-.nav{display:flex;gap:26px;font-size:14px}
-.nav a{color:var(--sea-800);padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav{display:flex;gap:15px;font-size:13.5px;flex-wrap:nowrap}
+.nav a{color:var(--sea-800);padding:6px 0;border-bottom:2px solid transparent;transition:.2s;white-space:nowrap}
 .nav a:hover{border-bottom-color:var(--sea-600)}
+@media (max-width:1150px){.nav{gap:9px;font-size:13px}}
 .nav-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
 .nav-toggle span{display:block;width:22px;height:2px;background:var(--sea-800);margin:4px 0}
 
