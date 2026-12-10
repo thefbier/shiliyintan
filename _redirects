@@ -17,6 +17,8 @@
 /guide/stay.html /zhinan/zhusu 301
 /guide/traffic /zhinan/jiaotong 301
 /guide/traffic.html /zhinan/jiaotong 301
+/huati /chujing 301
+/huati.html /chujing 301
 /posts/p001 /zhinan/zufang-qikeng 301
 /posts/p001.html /zhinan/zufang-qikeng 301
 /posts/p002 /zhinan/banche 301
@@ -37,8 +39,8 @@
 /posts/p009.html /zhinan/kanbing 301
 /posts/p010 /zhinan/qinzi 301
 /posts/p010.html /zhinan/qinzi 301
-/topics /huati 301
-/topics.html /huati 301
+/topics /chujing 301
+/topics.html /chujing 301
 /wenda/banba /wenda/banche 301
 /wenda/banba.html /wenda/banche 301
 /wenda/banba-piao /wenda/banche-piao 301

@@ -405,7 +405,6 @@
         '<span class="upd-status ' + cls + '" title="核查状态：' + escapeHtml(status) + '">' +
         escapeHtml(label) + '</span></div>' +
         '<div class="upd-title">' + escapeHtml(u.title || '') + '</div>' +
-        '<p class="upd-note">' + escapeHtml(u.note || '') + '</p>' +
         (u.url ? '<a class="upd-link" href="' + escapeHtml(u.url) + '">看看这条 →</a>' : '') +
         '</div></article>';
     }).join('');

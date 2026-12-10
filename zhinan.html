@@ -6,9 +6,9 @@
 <title>落地指南：十里银滩全部文章，按主题查 · 十里银滩生活站</title>
 <meta name="description" content="十里银滩住宿、交通、购房、租房长住、游玩亲子、台风应急、就医七类文章全集。共 13 篇，每篇标核查日期与信源，可搜索、可引用。">
 <link rel="canonical" href="https://shiliyintan.cn/zhinan">
-<link rel="stylesheet" href="/assets/style.css?v=89cb76e3?v=89cb76e3">
-<link rel="stylesheet" href="/assets/appearance.css?v=89cb76e3?v=89cb76e3">
-<script src="/assets/appearance.js?v=89cb76e3?v=89cb76e3"></script>
+<link rel="stylesheet" href="/assets/style.css?v=2cef113d?v=2cef113d">
+<link rel="stylesheet" href="/assets/appearance.css?v=2cef113d?v=2cef113d">
+<script src="/assets/appearance.js?v=2cef113d?v=2cef113d"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "落地指南：十里银滩全部文章，按主题查", "description": "十里银滩的住宿、交通、购房、租房长住、游玩亲子、台风应急、就医七类文章全集，每篇标核查日期与信源。", "url": "https://shiliyintan.cn/zhinan", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "十里银滩生活站", "url": "https://shiliyintan.cn/"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 13, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://shiliyintan.cn/zhinan/qinzi", "name": "带小孩去十里银滩：住哪、两天怎么玩、沙滩收费吗"}, {"@type": "ListItem", "position": 2, "url": "https://shiliyintan.cn/zhinan/kanbing", "name": "十里银滩医院在哪里：最近的三甲、急诊怎么走与医疗券"}, {"@type": "ListItem", "position": 3, "url": "https://shiliyintan.cn/zhinan/taifeng", "name": "十里银滩台风季：几月最多、五停怎么执行、停水停电怎么办"}, {"@type": "ListItem", "position": 4, "url": "https://shiliyintan.cn/zhinan/san-wan-duibi", "name": "十里银滩和双月湾哪个好？三个惠东海湾对比与怎么去"}, {"@type": "ListItem", "position": 5, "url": "https://shiliyintan.cn/zhinan/gonglue", "name": "十里银滩游玩攻略：必去的三个地方、免费景点与赶海"}, {"@type": "ListItem", "position": 6, "url": "https://shiliyintan.cn/zhinan/maifang", "name": "十里银滩值得买吗：一位业主的实话"}, {"@type": "ListItem", "position": 7, "url": "https://shiliyintan.cn/zhinan/jiaotong", "name": "深圳到十里银滩怎么去：四种方式全对比"}, {"@type": "ListItem", "position": 8, "url": "https://shiliyintan.cn/zhinan/zhusu", "name": "十里银滩住宿怎么选：海景民宿与短租指南"}, {"@type": "ListItem", "position": 9, "url": "https://shiliyintan.cn/zhinan/zufang-qikeng", "name": "十里银滩租房多少钱一个月？价格区间与 7 个坑"}, {"@type": "ListItem", "position": 10, "url": "https://shiliyintan.cn/zhinan/banche", "name": "十里银滩到深圳的大巴：时刻表怎么看、票价与口岸怎么走"}, {"@type": "ListItem", "position": 11, "url": "https://shiliyintan.cn/zhinan/haiyan-fanghu", "name": "海景房生锈、腐蚀怎么办：盐雾有多严重与日常防护"}, {"@type": "ListItem", "position": 12, "url": "https://shiliyintan.cn/zhinan/gangren-shenghuo", "name": "香港人在十里银滩：通关、通勤与就医实用信息"}, {"@type": "ListItem", "position": 13, "url": "https://shiliyintan.cn/zhinan/shenghuo-chengben", "name": "十里银滩一个月生活费多少？2026 年生活成本结构"}]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://shiliyintan.cn/"}, {"@type": "ListItem", "position": 2, "name": "落地指南", "item": "https://shiliyintan.cn/zhinan"}]}</script>
 <style>
@@ -20,7 +20,8 @@
 .gd-main{background:var(--sand);padding:0 0 64px}
 .gd-wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 .gd-stats{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:12.5px;color:var(--muted);margin:22px 0 0}
-.gd-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:26px 0 0}
+/* auto-fit：筛到只剩一条时，卡片铺满整行，不留下半格空洞 */
+.gd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin:26px 0 0}
 .gd-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;
   padding:18px 20px;box-shadow:var(--shadow);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
 .gd-card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(11,59,82,.12)}
@@ -40,7 +41,7 @@
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><strong>十里银滩生活站</strong><small>shiliyintan.cn</small></span>
     </a>
-    <nav class="nav" id="nav"><a href="/">首页</a><a href="/huati">内容地图</a><a href="/zhinan" class="on" aria-current="page">落地指南</a><a href="/wenda">常见问题</a><a href="/gengxin">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
+    <nav class="nav" id="nav"><a href="/">首页</a><a href="/chujing">按处境找</a><a href="/zhinan" class="on" aria-current="page">落地指南</a><a href="/wenda">常见问题</a><a href="/gengxin">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <script>(function(){var t=document.getElementById("navToggle"),n=document.getElementById("nav");if(!t||!n)return;function set(o){n.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");}t.addEventListener("click",function(){set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});})();</script>
   </div>
@@ -58,6 +59,7 @@
   <div class="wrap cat-inner">
     <span class="cat-label">按主题筛</span>
     <div class="cat-chips" id="catBar" role="group" aria-label="按主题筛选"><a href="#all" data-cat="all" class="on" aria-pressed="true">全部<span class="cat-n">13</span></a><a href="#suzhu" data-cat="suzhu" aria-pressed="false">住宿<span class="cat-n">1</span></a><a href="#jiaotong" data-cat="jiaotong" aria-pressed="false">交通<span class="cat-n">2</span></a><a href="#goufang" data-cat="goufang" aria-pressed="false">购房<span class="cat-n">2</span></a><a href="#zufang" data-cat="zufang" aria-pressed="false">租房长住<span class="cat-n">3</span></a><a href="#youwan" data-cat="youwan" aria-pressed="false">游玩亲子<span class="cat-n">3</span></a><a href="#yingji" data-cat="yingji" aria-pressed="false">台风应急<span class="cat-n">1</span></a><a href="#jiuyi" data-cat="jiuyi" aria-pressed="false">就医<span class="cat-n">1</span></a></div>
+    <span class="cat-count" id="gdCount">共 13 篇</span>
   </div>
 </div>
 <main class="gd-main">
@@ -142,15 +144,17 @@
         <span class="gd-more">阅读全文 →</span>
       </a>
     </div>
-    <p class="gd-empty" id="gdEmpty">这一类暂时没有条目。换一个主题，或去<a href="/huati">内容地图</a>按处境找。</p>
-    <p class="gd-foot-note">不知道从哪看起？<a href="/huati">内容地图按处境分组</a>：第一次来、想长住、要买房、带小孩、遇台风、要看病。<br>
+    <p class="gd-empty" id="gdEmpty">这一类暂时没有条目。换一个主题，或去<a href="/chujing">按处境找</a>按处境挑。</p>
+    <p class="gd-foot-note">不知道从哪看起？<a href="/chujing">按处境找</a>按你现在的处境分组：第一次来、想长住、要买房、带小孩、遇台风、要看病。<br>
     只想看一句话答案？<a href="/wenda">常见问题</a>共 6 条，每条都有独立页面。信息有错，发到 jinge@shiliyintan.cn，查实就改并记进<a href="/gengxin">更新日志</a>。</p>
   </div>
 </main>
 <script>(function(){
   var bar=document.getElementById('catBar'); if(!bar) return;
-  var cards=[].slice.call(document.querySelectorAll('[data-cat]'));
+  var cards=[].slice.call(document.querySelectorAll('.gd-card[data-cat]'));
+  var chips=[].slice.call(bar.querySelectorAll('a[data-cat]'));
   var empty=document.getElementById('gdEmpty');
+  var count=document.getElementById('gdCount');
   function apply(k){
     var n=0;
     cards.forEach(function(c){
@@ -158,21 +162,22 @@
       c.style.display=hit?'':'none'; if(hit)n++;
     });
     if(empty) empty.style.display=n?'none':'block';
-    [].slice.call(bar.querySelectorAll('a')).forEach(function(a){
-      a.classList.toggle('on', a.getAttribute('data-cat')===k);
-      a.setAttribute('aria-pressed', a.getAttribute('data-cat')===k?'true':'false');
+    if(count) count.textContent=(k==='all'?'共 ':'显示 ')+n+' 篇';
+    chips.forEach(function(a){
+      var on=a.getAttribute('data-cat')===k;
+      a.classList.toggle('on',on);
+      a.setAttribute('aria-pressed',on?'true':'false');
     });
   }
   bar.addEventListener('click',function(e){
-    var a=e.target.closest?e.target.closest('a'):null; if(!a) return;
-    e.preventDefault(); apply(a.getAttribute('data-cat'));
-    var u=location.pathname+location.search+'#'+'';
-    history.replaceState(null,'',a.getAttribute('data-cat')==='all'?location.pathname:location.pathname+'?cat='+a.getAttribute('data-cat'));
+    var a=e.target.closest?e.target.closest('a[data-cat]'):null; if(!a) return;
+    e.preventDefault();
+    var k=a.getAttribute('data-cat'); apply(k);
+    history.replaceState(null,'',location.pathname+location.search+(k==='all'?'':'#'+k));
     bar.scrollTo({left:Math.max(0,a.offsetLeft-60),behavior:'smooth'});
   });
-  var q=(location.search.match(/[?&]cat=([^&]*)/)||[])[1];
-  var valid=bar.querySelector('[data-cat="'+q+'"]');
-  if(valid) apply(q);
+  var q=(location.search.match(/[?&]cat=([^&]*)/)||[])[1]||(location.hash||'').slice(1);
+  if(q&&q!=='all'&&bar.querySelector('a[data-cat="'+q+'"]')) apply(q);
 })();</script>
 <footer class="site-foot">
   <div class="wrap foot-grid">
@@ -181,9 +186,9 @@
       <p class="foot-tag">楼巴票价、房租行情、就医路径、台风与盐雾——每条标来源和核查日期，查不到的写「未取得」。</p>
       <p class="foot-note">碧桂园十里银滩 · 惠州市惠东县稔山镇亚婆角的海滨住宅项目，由碧桂园（Country Garden）开发。<br>本站由该小区住户自发搭建，非官方、非经营性；与碧桂园集团、开发商及物业公司均无隶属或合作关系，不代收任何费用。</p>
     </div>
-    <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/wenda/banche-piao">楼巴票价与买票</a><a href="/wenda/zufang-jia">房租行情</a><a href="/wenda/zui-jin-yiyuan">最近的三甲医院</a><a href="/zhinan/taifeng">台风来了怎么办</a><a href="/zhinan">落地指南 · 全部 13 篇</a><a href="/wenda">常见问题 · 6 条</a><a href="/huati">内容地图 · 按处境找</a></div>
-    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（20 条）</a><a href="/#connect">投稿 · 纠错</a><a href="/en/">English</a></div>
-    <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">最近核查 2026-12-11</p><p class="foot-line">下次复核 2026-12-14</p><p class="foot-line">价格、班次、门票以官方当日口径为准</p><p class="foot-line">看见哪条不对，说一声就改</p></div>
+    <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/wenda/banche-piao">楼巴票价与买票</a><a href="/wenda/zufang-jia">房租行情</a><a href="/wenda/zui-jin-yiyuan">最近的三甲医院</a><a href="/zhinan/taifeng">台风来了怎么办</a><a href="/zhinan">落地指南 · 全部 13 篇</a><a href="/wenda">常见问题 · 6 条</a><a href="/chujing">按处境找 · 不知道从哪看起</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（21 条）</a><a href="/#connect">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">最近核查 2026-12-12</p><p class="foot-line">下次复核 2026-12-14</p><p class="foot-line">价格、班次、门票以官方当日口径为准</p><p class="foot-line">看见哪条不对，说一声就改</p></div>
   </div>
   <div class="wrap foot-bar"><span>© 2026 十里银滩生活站 · 住户自建</span><span>非官方 · 不卖房 · 不导流 · 不代收</span><span>纠错：<a href="mailto:jinge@shiliyintan.cn">jinge@shiliyintan.cn</a></span></div>
 </footer>
