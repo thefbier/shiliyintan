@@ -25,20 +25,11 @@
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top">
+    <a class="brand" href="/">
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><strong id="siteName">十里银滩生活站</strong><small id="siteDomain">shiliyintan.cn</small></span>
     </a>
-    <nav class="nav" id="nav">
-      <a href="#posts">落地指南</a>
-      <a href="/huati">内容地图</a>
-      <a href="#faq">常见问题</a>
-      <a href="#updates">最近改了啥</a>
-      <a href="#businesses">本地商家</a>
-      <a href="#connect">投稿 · 微信群</a>
-      <a href="/guanyu">关于本站</a>
-      <a href="/en/" lang="en" hreflang="en" class="switch">English</a>
-    </nav>
+    <nav class="nav" id="nav"><a href="/" class="on" aria-current="page">首页</a><a href="/huati">内容地图</a><a href="/#posts">落地指南</a><a href="/zhinan/zhusu">住宿</a><a href="/zhinan/jiaotong">交通</a><a href="/zhinan/maifang">购房</a><a href="/#faq">常见问题</a><a href="/gengxin">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -105,14 +96,16 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <p class="section-kicker">WHAT'S NEW · 最近改了啥</p>
-          <h2>这儿记着哪几条改过、为什么改</h2>
+          <p class="section-kicker">WHAT'S NEW · 更新日志</p>
+          <h2>最近改了哪三条</h2>
         </div>
-        <p class="section-intro" id="updateHead"></p>
+        <p class="section-intro">首页只放最近三条；全部记录连同原因与日期，在 <a href="/gengxin">更新日志</a>。</p>
       </div>
       <p class="update-meta" id="updateMeta"></p>
       <div class="update-stream" id="updateList"></div>
-      <p class="update-tip">信息会过期，人会记错。看见哪条不对，<a href="#connect">说一声</a>，查实就改，改了就记在这儿。</p>
+      <p class="update-tip">信息会过期，人会记错。看见哪条不对，<a href="#connect">说一声</a>，查实就改。
+      改了什么、为什么改、改前是什么，全部 <span id="updateCount"></span> 条记在
+      <a href="/gengxin">更新日志</a>。</p>
     </div>
   </section>
 
@@ -156,7 +149,7 @@
       </div>
       <div class="about-meta">
         <p><strong>信息从哪来</strong><br>公开报道、政务发布与住户实地见闻。每条标来源与核查日期，不承诺升值、不渲染崩盘。</p>
-        <p><strong>如何更正</strong><br>发邮件或群里说一声，核实后更新；改了什么，记在<a href="#updates">更新日志</a>。</p>
+        <p><strong>如何更正</strong><br>发邮件或群里说一声，核实后更新；改了什么，记在<a href="/gengxin">更新日志</a>。</p>
         <p><strong>这个站怎么用</strong><br><a href="/guanyu">能查到什么、谁在写、七条纪律、不做什么 →</a></p>
         <p><strong>搭把手 / 有话说 / 社区活动</strong><br>还在筹备，首页先不摆样本。等有真人认领第一条，再开。</p>
       </div>
@@ -164,12 +157,18 @@
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p><strong id="footerName">十里银滩生活站</strong> · <span id="footerDomain">shiliyintan.cn</span></p>
-    <p class="small">数据驱动 · 自动更新 · 以官方当日口径为准</p>
-    <p class="foot-note">碧桂园十里银滩 · 惠州市惠东县稔山镇亚婆角的海滨住宅项目，由碧桂园（Country Garden）开发<br>本站 shiliyintan.cn 由该小区住户自发搭建，非官方、非经营性；与碧桂园集团、开发商及物业公司均无隶属或合作关系，不代收任何费用。</p>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-col foot-brand">
+      <p class="foot-name">十里银滩生活站</p>
+      <p class="foot-tag">楼巴票价、房租行情、就医路径、台风与盐雾——每条标来源和核查日期，查不到的写「未取得」。</p>
+      <p class="foot-note">碧桂园十里银滩 · 惠州市惠东县稔山镇亚婆角的海滨住宅项目，由碧桂园（Country Garden）开发。<br>本站由该小区住户自发搭建，非官方、非经营性；与碧桂园集团、开发商及物业公司均无隶属或合作关系，不代收任何费用。</p>
+    </div>
+    <div class="foot-col"><p class="foot-h">先查这几条</p><a href="/wenda/banche-piao">楼巴票价与买票</a><a href="/wenda/zufang-jia">房租行情</a><a href="/wenda/zui-jin-yiyuan">最近的三甲医院</a><a href="/zhinan/taifeng">台风来了怎么办</a><a href="/huati">全部条目 · 内容地图</a></div>
+    <div class="foot-col"><p class="foot-h">关于这个站</p><a href="/guanyu">关于本站 · 七条纪律</a><a href="/gengxin">更新日志（19 条）</a><a href="/#connect">投稿 · 纠错</a><a href="/en/">English</a></div>
+    <div class="foot-col"><p class="foot-h">核对与更新</p><p class="foot-line">最近核查 2026-12-11</p><p class="foot-line">下次复核 2026-12-14</p><p class="foot-line">价格、班次、门票以官方当日口径为准</p><p class="foot-line">看见哪条不对，说一声就改</p></div>
   </div>
+  <div class="wrap foot-bar"><span>© 2026 十里银滩生活站 · 住户自建</span><span>非官方 · 不卖房 · 不导流 · 不代收</span><span>纠错：<a href="mailto:jinge@shiliyintan.cn">jinge@shiliyintan.cn</a></span></div>
 </footer>
 
 <script src="assets/app.js"></script>

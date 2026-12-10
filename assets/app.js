@@ -11,35 +11,47 @@
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
+  // 单个区块渲染失败只影响它自己：不再因为某个 id 被删掉就整页抛错、
+  // 弹出「数据加载失败」——这是 HTML 与 app.js 版本错位时的典型症状。
+  function safe(fn) {
+    try { fn(); } catch (e) { console.warn('[render]', e); }
+  }
+
   function renderSite(data) {
     var s = data.site || {};
-    el('siteName').textContent = s.name || '十里银滩生活站';
-    el('siteDomain').textContent = s.domain || '';
-    el('heroTagline').textContent = s.tagline || '';
-    el('siteDescription').textContent = s.description || '';
-    el('siteUpdated').textContent = s.updated || '';
-    el('aboutNotice').textContent = s.notice || '';
-    el('footerName').textContent = s.name || '';
-    el('footerDomain').textContent = s.domain || '';
-    document.title = (s.name || '十里银滩生活站') + ' · ' + (s.domain || '');
+    safe(function () {
+      el('siteName').textContent = s.name || '十里银滩生活站';
+      el('siteDomain').textContent = s.domain || '';
+      el('heroTagline').textContent = s.tagline || '';
+      el('siteDescription').textContent = s.description || '';
+      el('siteUpdated').textContent = s.updated || '';
+      if (el('aboutNotice')) el('aboutNotice').textContent = s.notice || '';
+      if (el('footerName')) el('footerName').textContent = s.name || '';
+      if (el('footerDomain')) el('footerDomain').textContent = s.domain || '';
+      if (!document.querySelector('h1')) document.title = (s.name || '十里银滩生活站') + ' · ' + (s.domain || '');
+    });
 
-    el('quickLinks').innerHTML = (data.quickLinks || []).map(function (item) {
-      return '<a href="' + escapeHtml(item.href || '#') + '"><span class="dot"></span>' +
-        escapeHtml(item.label || '') + '</a>';
-    }).join('');
+    safe(function () {
+      el('quickLinks').innerHTML = (data.quickLinks || []).map(function (item) {
+        return '<a href="' + escapeHtml(item.href || '#') + '"><span class="dot"></span>' +
+          escapeHtml(item.label || '') + '</a>';
+      }).join('');
+    });
 
-    el('stats').innerHTML = (data.stats || []).map(function (item) {
-      return '<div class="stat"><span class="v">' + escapeHtml(item.value || '') +
-        '</span><span class="l">' + escapeHtml(item.label || '') + '</span></div>';
-    }).join('');
+    safe(function () {
+      el('stats').innerHTML = (data.stats || []).map(function (item) {
+        return '<div class="stat"><span class="v">' + escapeHtml(item.value || '') +
+          '</span><span class="l">' + escapeHtml(item.label || '') + '</span></div>';
+      }).join('');
+    });
 
-    renderFilters(data.posts || []);
-    renderPosts();
-    renderBusinesses(data.businesses || []);
-    renderListings(data.listings || []);
-    renderCommunity();
-    renderHost();
-    renderConnect(data);
+    safe(function () { renderFilters(data.posts || []); });
+    safe(renderPosts);
+    safe(function () { renderBusinesses(data.businesses || []); });
+    safe(function () { renderListings(data.listings || []); });
+    safe(renderCommunity);
+    safe(renderHost);
+    safe(function () { renderConnect(data); });
   }
 
   function renderFilters(posts) {
@@ -389,7 +401,9 @@
   // 说明：对外显示口语标签，机器状态保留在 data-status / title，便于复核与抓取。
   function renderUpdates(updates) {
     if (!updates || !el('updateList')) return;
-    var items = updates.entries || [];
+    var all = updates.entries || [];
+    // 首页只放最近三条，全量在 /gengxin（静态页，便于搜索与引用）
+    var items = all.slice(0, 3);
     el('updateList').innerHTML = items.map(function (u) {
       var status = u.status || '已核查';
       var pending = status === '待复核';
@@ -409,6 +423,7 @@
         (u.url ? '<a class="upd-link" href="' + escapeHtml(u.url) + '">看看这条 →</a>' : '') +
         '</div></article>';
     }).join('');
+    if (el('updateCount')) el('updateCount').textContent = String(all.length);
     var m = updates.meta || {};
     if (el('updateHead')) el('updateHead').textContent = updates.headline || m.headline || '';
     if (el('updateMeta')) el('updateMeta').textContent =
@@ -434,8 +449,13 @@
     var main = document.querySelector('main');
     var box = document.createElement('div');
     box.className = 'wrap';
-    box.innerHTML = '<div class="error">数据加载失败：' + escapeHtml(message) +
-      '<br>本地预览请通过 HTTP 服务访问（例如 <code>python -m http.server 8000</code>），不要直接双击打开 HTML 文件。</div>';
+    var local = location.protocol === 'file:';
+    console.error('[boot]', message);
+    box.innerHTML = local
+      ? '<div class="error">数据没加载出来：' + escapeHtml(message) +
+        '<br>这是本地双击打开 HTML 文件导致的，改用 HTTP 服务预览（例如 <code>python -m http.server 8000</code>）。</div>'
+      : '<div class="error">内容没加载出来，刷新一下试试。还不行，把这段现象发到 ' +
+        '<a href="mailto:jinge@shiliyintan.cn">jinge@shiliyintan.cn</a>。</div>';
     main.insertBefore(box, main.firstChild);
   }
 
@@ -474,7 +494,7 @@
           data.businesses = biz.businesses;
         }
         state.data = data;
-        renderSite(data);
+        safe(function () { renderSite(data); });
       })
       .catch(function (err) { showError(err.message || String(err)); });
   }

@@ -119,11 +119,28 @@ h1,h2,h3,p{margin-top:0}
 .about-meta p{font-size:13px;color:#b9d3de;margin-bottom:16px}
 .about-meta strong{color:#fff}
 
-.site-foot{background:var(--sea-900);color:#bfd8e2;border-top:1px solid rgba(255,255,255,.1);padding:26px 0;font-size:13px;text-align:center}
-.site-foot p{margin:0 0 6px}
-.site-foot p:last-child{margin-bottom:0}
-.site-foot .foot-note{font-size:12px;opacity:.82;line-height:1.75}
-.site-foot a{color:#e8f2f6}
+/* 页脚（2026-12-11）：四栏导航 + 底条。样式集中在这里，各页不再各写一份。 */
+.site-foot{background:var(--sea-900);color:#c9dfe8;border-top:1px solid rgba(255,255,255,.1);
+  padding:0;font-size:13px;text-align:left}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 34px;padding:34px 24px 24px}
+.foot-brand{grid-column:1/-1}
+.foot-col{min-width:0}
+.foot-name{color:#fff;font-size:15px;font-weight:600;margin:0 0 8px;letter-spacing:.02em}
+.foot-tag{font-size:13px;line-height:1.8;color:#cfe3ea;margin:0 0 8px;max-width:46em}
+.foot-note{font-size:11.5px;line-height:1.8;opacity:.74;margin:0;max-width:58em}
+.foot-h{color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;margin:0 0 10px;opacity:.92}
+.foot-col a{display:block;font-size:12.5px;line-height:2;color:#c9dfe8;text-decoration:none;border:0}
+.foot-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-line{font-size:12px;line-height:1.95;margin:0;color:#a9c6d2}
+.foot-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:8px 20px;border-top:1px solid rgba(255,255,255,.12);padding:14px 24px 24px;
+  font-size:11.5px;color:#93b3c1}
+.foot-bar a{color:#c9dfe8;border:0}
+.foot-bar a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;gap:24px}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr;gap:22px;padding:30px 24px 18px}
+  .foot-bar{flex-direction:column;align-items:flex-start;gap:6px}}
+
 .site-footer{background:var(--sea-900);color:#9fbcc9;border-top:1px solid rgba(255,255,255,.1);padding:22px 0}
 .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
 .footer-inner strong{color:#fff}
