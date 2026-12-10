@@ -541,5 +541,5 @@ html,body{overflow-x:clip}
 /* ── 投稿页：投石入水，一句话泛起涟漪 ── */
 .mo-rip{transform-origin:center;animation:mo-rip 3.9s ease-out infinite}
 .mo-rip.rp0{animation-delay:0s}.mo-rip.rp1{animation-delay:1.3s}.mo-rip.rp2{animation-delay:2.6s}
-@keyframes mo-rip{0%{transform:scale(.34);opacity:.34}
-  16%{opacity:.5}100%{transform:scale(4.6);opacity:0}}
+@keyframes mo-rip{0%{transform:scale(.4);opacity:.3}
+  16%{opacity:.45}100%{transform:scale(3.4);opacity:0}}
