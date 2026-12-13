@@ -2,11 +2,19 @@
  "meta": {
   "purpose": "事实核查与更新日志：让每条信息的核查状态可见，避免建站即终点",
   "cadence": "每周一自动复核高时效条目；每月复核全量；发现错误随时更正",
-  "lastChecked": "2026-12-11",
-  "nextReview": "2026-12-14",
+  "lastChecked": "2026-12-14",
+  "nextReview": "2026-12-21",
   "headline": "改了哪条、为什么改，都摊开写在这儿。每条消息都有来路和日子，欢迎照着挑错。"
  },
  "entries": [
+  {
+   "date": "2026-12-14",
+   "status": "已核查",
+   "label": "投稿通道",
+   "title": "投稿通道真正打通：SendKey 已配置，提交直达微信，不再让用户自己复制",
+   "note": "读者指出「让站主自己填 SendKey 不合适」。已按此执行：用 Cloudflare Pages API 把站主提供的 Server酱 Turbo SendKey 写入 shiliyintan 项目的生产与预览环境，类型为 Secret（SERVERCHAN_SENDKEY）；密钥只存在于 Cloudflare 环境变量，不进代码、仓库与日志。期间发现 Direct Upload 部署不带 Functions，接口一度返回 405；已改回 GitHub 触发构建，Functions 恢复。公网端到端实测 POST /api/tougao 返回 200 {\"ok\":true}，Server酱返回成功码，微信收到推送。免费额度每天 5 条，本站用量远低于此；若 Key 重置，只需在「变量和密钥」更新同一名称，无需改代码。",
+   "url": "/tougao"
+  },
   {
    "date": "2026-12-11",
    "status": "待复核",
