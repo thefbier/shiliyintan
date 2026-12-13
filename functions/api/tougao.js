@@ -2,8 +2,9 @@
 // 免费主通道：Server酱 —— 一个 SendKey 直达微信，免费每天 5 条（本站一个月也用不完）。
 // 备选通道：Zoho ZeptoMail —— 需付费账号，仅在配置了 ZOHO_API_KEY 时启用。
 //
-// 环境变量（Cloudflare Pages > 设置 > 环境变量）：
+// 环境变量（Cloudflare Pages > 设置 > 变量和密钥；亦可由 Cloudflare API 写入）：
 //   SERVERCHAN_SENDKEY  推荐。在 https://sct.ftqq.com 微信扫码获取，免费每天 5 条。
+//                       2026-12-14 已由站主提供并在生产/预览环境配置为 secret_text。
 //                       SCT 开头（Turbo）与 sctp 开头（Server酱³）都支持。
 //   ZOHO_API_KEY        备选。ZeptoMail API Key。
 //   FROM_EMAIL / TO_EMAIL  备选。ZeptoMail 发件/收件地址。
