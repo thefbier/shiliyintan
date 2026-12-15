@@ -62,13 +62,13 @@
   </url>
   <url>
     <loc>https://shiliyintan.cn/wenda/banche-piao</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shiliyintan.cn/wenda/zufang-jia</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://shiliyintan.cn/wenda/haiguiwan</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -165,6 +165,18 @@
   <url>
     <loc>https://shiliyintan.cn/zhinan/qinzi</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shiliyintan.cn/zhinan/tianqi</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shiliyintan.cn/zhinan/wuyefei</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
