@@ -1,4 +1,41 @@
+# 十里银滩生活站 robots.txt
+# 策略（2026-12-16 核查，依据各厂商官方文档）：
+# 本站是住户自建的非商业公共信息簿，目标是被搜索、被 AI 读懂并引用。
+# 因此搜索索引、用户触发抓取、模型训练三类爬虫一律放行，不做任何 Disallow。
+# 注意：有独立 group 的爬虫只认自己的规则、忽略 * 组，故每组都显式写 Allow: /。
+
+# ---- 通用（含 Googlebot / Bingbot 等常规搜索引擎）----
 User-agent: *
+Allow: /
+
+# ---- AI 搜索索引：决定能否出现在 AI 答案的引用里，务必放行 ----
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Applebot
+User-agent: meta-webindexer
+User-agent: Amzn-SearchBot
+User-agent: MistralAI-Index
+User-agent: DuckAssistBot
+Allow: /
+
+# ---- 用户触发的实时抓取：有人问起才来读，放行 ----
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+User-agent: meta-externalfetcher
+Allow: /
+
+# ---- 模型训练：本站非商业、鼓励引用与召回，放行 ----
+# Google-Extended / Applebot-Extended 是控制 token（非独立爬虫）；
+# 这里 Allow 表示不退出 Gemini / Apple 的训练与接地。
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://shiliyintan.cn/sitemap.xml
