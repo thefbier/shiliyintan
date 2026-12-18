@@ -109,3 +109,26 @@ html[data-theme="dark"] .claim-btn{border-color:var(--sea-700);color:var(--sea-7
   #sac-top{right:10px;bottom:10px;padding:10px 12px;font-size:12.5px;opacity:.62}
 }
 @media print{#sac,#sac-top{display:none!important}}
+
+/* BOOTSTRAP:READING:START */
+/* 阅读呼吸感（2026-12-18）：统一正文/答案/列表的留白，消除紧绷感。
+   与主题令牌共存；richtext.py 产出的 .rt 与两站本地结构化类都覆盖。 */
+.rt{{margin:0 0 8px}}
+.rt p,.ans-body p,.answer p,.g-body p{{line-height:1.95;letter-spacing:.01em}}
+.rt p{{margin:0 0 18px}}
+.rt p:last-child{{margin-bottom:0}}
+.rt h3,.ans-body h3,.ans-h{{line-height:1.5;letter-spacing:.01em}}
+.rt h4{{line-height:1.55}}
+.rt ul,.rt ol,.ans-ul{{line-height:1.9}}
+.rt li,.ans-ul li{{line-height:1.9;letter-spacing:.01em}}
+.rt strong,.ans-body strong,.answer strong{{font-weight:650}}
+/* 答案卡：加大内边距，别把几百字挤在一张小卡里 */
+.answer{{padding:26px 30px;line-height:1.95}}
+.ans-body{{line-height:1.9}}
+@media(max-width:640px){{
+  .rt p,.ans-body p,.answer p,.g-body p{{line-height:2.0;letter-spacing:.015em}}
+  .rt p{{margin-bottom:16px}}
+  .rt ul,.rt ol,.ans-ul{{padding-left:22px}}
+  .answer{{padding:22px 20px}}
+}}
+/* BOOTSTRAP:READING:END */
