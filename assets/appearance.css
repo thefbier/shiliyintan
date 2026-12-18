@@ -113,22 +113,27 @@ html[data-theme="dark"] .claim-btn{border-color:var(--sea-700);color:var(--sea-7
 /* BOOTSTRAP:READING:START */
 /* 阅读呼吸感（2026-12-18）：统一正文/答案/列表的留白，消除紧绷感。
    与主题令牌共存；richtext.py 产出的 .rt 与两站本地结构化类都覆盖。 */
-.rt{{margin:0 0 8px}}
-.rt p,.ans-body p,.answer p,.g-body p{{line-height:1.95;letter-spacing:.01em}}
-.rt p{{margin:0 0 18px}}
-.rt p:last-child{{margin-bottom:0}}
-.rt h3,.ans-body h3,.ans-h{{line-height:1.5;letter-spacing:.01em}}
-.rt h4{{line-height:1.55}}
-.rt ul,.rt ol,.ans-ul{{line-height:1.9}}
-.rt li,.ans-ul li{{line-height:1.9;letter-spacing:.01em}}
-.rt strong,.ans-body strong,.answer strong{{font-weight:650}}
+.rt{margin:0 0 8px}
+.rt p,.ans-body p,.answer p,.g-body p{line-height:1.95;letter-spacing:.01em}
+.rt p{margin:0 0 18px}
+.rt p:last-child{margin-bottom:0}
+.rt h3,.ans-body h3,.ans-h{line-height:1.5;letter-spacing:.01em}
+.rt h4{line-height:1.55}
+.rt ul,.rt ol,.ans-ul{line-height:1.9}
+.rt li,.ans-ul li{line-height:1.9;letter-spacing:.01em}
+.rt strong,.ans-body strong,.answer strong{font-weight:650}
 /* 答案卡：加大内边距，别把几百字挤在一张小卡里 */
-.answer{{padding:26px 30px;line-height:1.95}}
-.ans-body{{line-height:1.9}}
-@media(max-width:640px){{
-  .rt p,.ans-body p,.answer p,.g-body p{{line-height:2.0;letter-spacing:.015em}}
-  .rt p{{margin-bottom:16px}}
-  .rt ul,.rt ol,.ans-ul{{padding-left:22px}}
-  .answer{{padding:22px 20px}}
-}}
+.answer{padding:26px 30px;line-height:1.95}
+.ans-body{line-height:1.9}
+@media(max-width:640px){
+  .rt p,.ans-body p,.answer p,.g-body p{line-height:2.0;letter-spacing:.015em}
+  .rt p{margin-bottom:16px}
+  .rt ul,.rt ol,.ans-ul{padding-left:22px}
+  .answer{padding:22px 20px}
+}
+/* 页尾与悬浮控件留白（2026-12-18）：#sac / #sac-top 固定在视口底部约 48px 高，
+   原 .site-foot 无 padding，滚到最底时控件正好压住 .foot-bar 两端文字。
+   给页脚留出空间，让控件落在留白区。屏幕与手机都覆盖。用单花括号（真 CSS）。 */
+.site-foot{padding-bottom:56px}
+@media(max-width:640px){.site-foot{padding-bottom:72px}}
 /* BOOTSTRAP:READING:END */
