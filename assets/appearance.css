@@ -137,3 +137,9 @@ html[data-theme="dark"] .claim-btn{border-color:var(--sea-700);color:var(--sea-7
 .site-foot{padding-bottom:56px}
 @media(max-width:640px){.site-foot{padding-bottom:72px}}
 /* BOOTSTRAP:READING:END */
+
+/* BOOTSTRAP:BRAND:START */
+/* 品牌标记：真 SVG 剪影，覆盖旧 border-radius 方块；由 gen_brand.py 生成。 */
+.brand-mark{width:26px;height:26px;border:0;border-radius:0;transform:none;
+  background:url(/favicon.svg) center/contain no-repeat;display:inline-block}
+/* BOOTSTRAP:BRAND:END */
