@@ -1,8 +1,8 @@
 {
  "meta": {
   "path": "/geo",
-  "checkedOn": "2026-12-22",
-  "nextReview": "2026-12-23",
+  "checkedOn": "2026-12-24",
+  "nextReview": "2026-12-31",
   "method": "本地可复跑脚本 scripts/generate_geo_page.py"
  },
  "summary": {
@@ -16,35 +16,35 @@
    "name": "技术可发现",
    "status": "ok",
    "text": "robots.txt 显式放行 AI 搜索爬虫与训练爬虫，声明 Sitemap；全站为静态 HTML，不依赖 JavaScript 渲染即可读到正文；提供 llms.txt 作为机器可读摘要。",
-   "ev": "robots 声明搜索型爬虫 <code>3/3</code>；sitemap <code>41</code> 条；llms.txt <code>有</code>"
+   "ev": "robots 声明搜索型爬虫 <code>3/3</code>；sitemap <code>40</code> 条；llms.txt <code>有</code>"
   },
   {
    "no": "②",
    "name": "实体可理解",
    "status": "ok",
    "text": "每个内容页部署 JSON-LD，并统一 Organization 的 @id 与 sameAs，与权威仓库建立实体关联；类型与页面正文一致。",
-   "ev": "含结构化数据页面 <code>45/50</code>；含 sameAs <code>25</code> 页；实体锚点 <code>https://shiliyintan.cn/#organization</code>"
+   "ev": "含结构化数据页面 <code>44/49</code>；含 sameAs <code>24</code> 页；实体锚点 <code>https://shiliyintan.cn/#organization</code>"
   },
   {
    "no": "③",
    "name": "事实可引用",
    "status": "ok",
    "text": "高频问答一问一页、结论前置，每条标信源与核查日期；价格、门票、交通口径写清\"挂牌≠成交\"\"以当日官方为准\"，不只挑有利口径。",
-   "ev": "FAQ <code>8</code> 条；带信源 <code>8</code>、带核查日期 <code>8</code>；dateModified 覆盖 <code>34</code> 页"
+   "ev": "FAQ <code>8</code> 条；带信源 <code>8</code>、带核查日期 <code>8</code>；dateModified 覆盖 <code>33</code> 页"
   },
   {
    "no": "④",
    "name": "实体一致性",
    "status": "ok",
    "text": "品牌名全站统一为\"十里银滩生活站\"，中英页互指 hreflang；Organization 通过 sameAs 指向公开仓库，形成外部权威关联。",
-   "ev": "hreflang 覆盖 <code>46/50</code>；sameAs <code>https://github.com/thefbier/shiliyintan</code>"
+   "ev": "hreflang 覆盖 <code>45/49</code>；sameAs <code>https://github.com/thefbier/shiliyintan</code>"
   },
   {
    "no": "⑤",
    "name": "摘录友好化",
    "status": "ok",
    "text": "每题一个稳定短链接（拼音可读、可念），段落短、清单化；答案为独立 URL 而非页内锚点，便于被单独引用。",
-   "ev": "canonical <code>44/50</code>；FAQ 独立页 <code>8</code> 个"
+   "ev": "canonical <code>43/49</code>；FAQ 独立页 <code>8</code> 个"
   },
   {
    "no": "⑥",
@@ -57,8 +57,8 @@
    "no": "⑦",
    "name": "引用可监测",
    "status": "part",
-   "text": "站内自检（本页）+ 更新日志留痕 + 投稿纠错通道已就位；百度 API 每日主动推送已接入并记录接口原样返回，AI 摘要的第三方抽测由每周监测任务执行，报告不在本站展示。",
-   "ev": "本页本地可复跑；更新日志 <code>40</code> 条；百度 API 已推送 <code>10/41</code>（最近 <code>{&quot;remain&quot;:0,&quot;success&quot;:9}</code>）；下次复核 <code>2026-12-23</code>"
+   "text": "更新日志留痕 + 投稿纠错通道已就位；百度 API 每日主动推送已接入并在 /gengxin 公开接口原样返回，AI 摘要的第三方抽测由每周监测任务执行，报告不在本站展示。",
+   "ev": "更新日志 <code>41</code> 条；百度 API 已推送 <code>10/41</code>（最近 <code>{&quot;remain&quot;:0,&quot;success&quot;:9}</code>）；下次复核 <code>2026-12-31</code>"
   }
  ]
 }

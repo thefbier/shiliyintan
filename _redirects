@@ -1,3 +1,7 @@
+# 2026-12-24 撤掉独立 /geo 自评页，统一并入更新日志
+/geo /gengxin 301
+/geo.html /gengxin 301
+
 # 旧路径 301 到新路径（2026-12-09 拼音化改造，2026-12-10 目录改为 zhinan）
 /faq/bus-ticket /wenda/banche-piao 301
 /faq/bus-ticket.html /wenda/banche-piao 301

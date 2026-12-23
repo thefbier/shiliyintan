@@ -37,12 +37,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://shiliyintan.cn/geo</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://shiliyintan.cn/tougao</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
@@ -200,7 +194,7 @@
   </url>
   <url>
     <loc>https://shiliyintan.cn/zhinan/haixian-shichang</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
