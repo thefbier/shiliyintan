@@ -1,6 +1,6 @@
 {
  "meta": {
-  "path": "/geo",
+  "path": "scripts/generate_geo_page.py",
   "checkedOn": "2026-12-24",
   "nextReview": "2026-12-31",
   "method": "本地可复跑脚本 scripts/generate_geo_page.py"
@@ -23,7 +23,7 @@
    "name": "实体可理解",
    "status": "ok",
    "text": "每个内容页部署 JSON-LD，并统一 Organization 的 @id 与 sameAs，与权威仓库建立实体关联；类型与页面正文一致。",
-   "ev": "含结构化数据页面 <code>44/49</code>；含 sameAs <code>24</code> 页；实体锚点 <code>https://shiliyintan.cn/#organization</code>"
+   "ev": "含结构化数据页面 <code>44/49</code>；含 sameAs <code>23</code> 页；实体锚点 <code>https://shiliyintan.cn/#organization</code>"
   },
   {
    "no": "③",
@@ -57,8 +57,8 @@
    "no": "⑦",
    "name": "引用可监测",
    "status": "part",
-   "text": "更新日志留痕 + 投稿纠错通道已就位；百度 API 每日主动推送已接入并在 /gengxin 公开接口原样返回，AI 摘要的第三方抽测由每周监测任务执行，报告不在本站展示。",
-   "ev": "更新日志 <code>41</code> 条；百度 API 已推送 <code>10/41</code>（最近 <code>{&quot;remain&quot;:0,&quot;success&quot;:9}</code>）；下次复核 <code>2026-12-31</code>"
+   "text": "事实更正记录与投稿纠错通道已就位；百度 API 每日主动推送在本机留痕，不在居民页面展示；AI 摘要的第三方抽测由每周监测任务执行，报告不在本站展示。",
+   "ev": "更正记录 <code>35</code> 条；百度 API 已推送 <code>10/40</code>（接口接收成功，非已收录）；下次复核 <code>2026-12-31</code>"
   }
  ]
 }
