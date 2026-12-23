@@ -1,0 +1,149 @@
+{
+  "checkedAt": "2026-12-24",
+  "site": "https://shiliyintan.cn",
+  "total": 28,
+  "passed": 28,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "HTTP 200 /",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /gengxin",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /guanyu",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /tougao",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /chujing",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /zhinan",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /wenda",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /zhinan/haixian-shichang",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /zhinan/tianqi",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /zhinan/fangjia",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /wenda/banche-piao",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /wenda/zufang-jia",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /en/",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /sitemap.xml",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /robots.txt",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /llms.txt",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /push-status.json",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "HTTP 200 /geo-status.json",
+      "ok": true,
+      "detail": "code=200"
+    },
+    {
+      "name": "301 /geo -> /gengxin",
+      "ok": true,
+      "detail": "code=301 location=/gengxin"
+    },
+    {
+      "name": "/gengxin 无运维自证与内部术语",
+      "ok": true,
+      "detail": "hits=[]"
+    },
+    {
+      "name": "海鲜页无过时价与邻市菜价",
+      "ok": true,
+      "detail": "hits=[]"
+    },
+    {
+      "name": "P0/P1 三要素 /",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "P0/P1 三要素 /gengxin",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "P0/P1 三要素 /zhinan/haixian-shichang",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "P0/P1 三要素 /en/",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "IndexNow 根密钥可读",
+      "ok": true,
+      "detail": "code=200 match=True"
+    },
+    {
+      "name": "IndexNow 实时推送 200",
+      "ok": true,
+      "detail": "HTTP 200 "
+    },
+    {
+      "name": "push-status.json 新鲜度",
+      "ok": true,
+      "detail": "lastRun=2026-12-24 06:57 pushed=10"
+    }
+  ]
+}
