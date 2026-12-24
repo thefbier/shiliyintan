@@ -2,8 +2,8 @@
   "checkedAt": "2026-12-24",
   "site": "https://www.shiliyintan.cn",
   "total": 28,
-  "passed": 27,
-  "failed": 1,
+  "passed": 28,
+  "failed": 0,
   "checks": [
     {
       "name": "HTTP 200 /",
@@ -122,8 +122,8 @@
     },
     {
       "name": "P0/P1 三要素 /zhinan/haixian-shichang",
-      "ok": false,
-      "detail": "missing=['name=\"dateUpdate\"']"
+      "ok": true,
+      "detail": "missing=[]"
     },
     {
       "name": "P0/P1 三要素 /en/",
