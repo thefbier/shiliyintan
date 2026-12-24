@@ -23,7 +23,7 @@
    "name": "实体可理解",
    "status": "ok",
    "text": "每个内容页部署 JSON-LD，并统一 Organization 的 @id 与 sameAs，与权威仓库建立实体关联；类型与页面正文一致。",
-   "ev": "含结构化数据页面 <code>46/50</code>；含 sameAs <code>23</code> 页；实体锚点 <code>https://shiliyintan.cn/#organization</code>"
+   "ev": "含结构化数据页面 <code>46/50</code>；含 sameAs <code>23</code> 页；实体锚点 <code>https://www.shiliyintan.cn/#organization</code>"
   },
   {
    "no": "③",
@@ -51,14 +51,14 @@
    "name": "SEO 基础底座",
    "status": "ok",
    "text": "全站 HTTPS，移动适配 viewport，静态页响应快；无 noindex；重复与低质内容通过 301 归并到唯一 URL。",
-   "ev": "HTTPS 主域 <code>https://shiliyintan.cn</code>；noindex <code>0</code> 页"
+   "ev": "HTTPS 主域 <code>https://www.shiliyintan.cn</code>；noindex <code>0</code> 页"
   },
   {
    "no": "⑦",
    "name": "引用可监测",
    "status": "part",
    "text": "事实更正记录与投稿纠错通道已就位；百度 API 每日主动推送在本机留痕，不在居民页面展示；AI 摘要的第三方抽测由每周监测任务执行，报告不在本站展示。",
-   "ev": "更正记录 <code>35</code> 条；百度 API 已推送 <code>10/40</code>（接口接收成功，非已收录）；下次复核 <code>2026-12-31</code>"
+   "ev": "更正记录 <code>37</code> 条；百度 API 已推送 <code>10/41</code>（接口接收成功，非已收录）；下次复核 <code>2026-12-31</code>"
   }
  ]
 }
