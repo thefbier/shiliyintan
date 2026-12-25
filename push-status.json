@@ -6,14 +6,23 @@
     "note": "success 仅代表百度接口接收成功，不代表已收录；收录结果以百度后台「索引量」为准。"
   },
   "summary": {
-    "pushedTotal": 10,
+    "pushedTotal": 20,
     "sitemapTotal": 41,
-    "remaining": 31,
-    "lastRun": "2026-12-24 09:05",
+    "remaining": 21,
+    "lastRun": "2026-12-25 09:01",
     "lastHttpCode": 200,
-    "lastResponse": "{\"remain\":0,\"success\":9}"
+    "lastResponse": "{\"remain\":0,\"success\":10}"
   },
   "runs": [
+    {
+      "action": "push",
+      "httpCode": 200,
+      "response": "{\"remain\":0,\"success\":10}",
+      "submitted": 10,
+      "success": 10,
+      "remain": 0,
+      "at": "2026-12-25 09:01"
+    },
     {
       "action": "push",
       "httpCode": 200,
@@ -45,6 +54,16 @@
     "https://www.shiliyintan.cn/wenda/gangren": "2026-12-24",
     "https://www.shiliyintan.cn/zhinan/banche": "2026-12-24",
     "https://www.shiliyintan.cn/zhinan/zhusu": "2026-12-24",
-    "https://www.shiliyintan.cn/zhinan/kanbing": "2026-12-24"
+    "https://www.shiliyintan.cn/zhinan/kanbing": "2026-12-24",
+    "https://www.shiliyintan.cn/zhinan/haixian-shichang": "2026-12-25",
+    "https://www.shiliyintan.cn/en/visa-free": "2026-12-25",
+    "https://www.shiliyintan.cn/en/supermarket": "2026-12-25",
+    "https://www.shiliyintan.cn/en/monthly-stay": "2026-12-25",
+    "https://www.shiliyintan.cn/en/getting-here": "2026-12-25",
+    "https://www.shiliyintan.cn/en/faq": "2026-12-25",
+    "https://www.shiliyintan.cn/en/clinic": "2026-12-25",
+    "https://www.shiliyintan.cn/en/cash-pay": "2026-12-25",
+    "https://www.shiliyintan.cn/en/": "2026-12-25",
+    "https://www.shiliyintan.cn/zhinan/fangjia": "2026-12-25"
   }
 }
