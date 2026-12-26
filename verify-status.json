@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "site": "https://www.shiliyintan.cn",
   "total": 28,
-  "passed": 28,
-  "failed": 0,
+  "passed": 24,
+  "failed": 4,
   "checks": [
     {
       "name": "HTTP 200 /",
@@ -22,8 +22,8 @@
     },
     {
       "name": "HTTP 200 /tougao",
-      "ok": true,
-      "detail": "code=200"
+      "ok": false,
+      "detail": "code=0"
     },
     {
       "name": "HTTP 200 /chujing",
@@ -57,8 +57,8 @@
     },
     {
       "name": "HTTP 200 /wenda/banche-piao",
-      "ok": true,
-      "detail": "code=200"
+      "ok": false,
+      "detail": "code=0"
     },
     {
       "name": "HTTP 200 /wenda/zufang-jia",
@@ -72,8 +72,8 @@
     },
     {
       "name": "HTTP 200 /sitemap.xml",
-      "ok": true,
-      "detail": "code=200"
+      "ok": false,
+      "detail": "code=0"
     },
     {
       "name": "HTTP 200 /robots.txt",
@@ -137,13 +137,13 @@
     },
     {
       "name": "IndexNow 实时推送 200",
-      "ok": true,
-      "detail": "HTTP 200 "
+      "ok": false,
+      "detail": "HTTP 0 <urlopen error _ssl.c:1015: The handshake operation timed out>"
     },
     {
       "name": "push-status.json 新鲜度",
       "ok": true,
-      "detail": "lastRun=2026-12-25 09:01 pushed=20"
+      "detail": "lastRun=2026-12-26 09:03 pushed=30"
     }
   ]
 }
