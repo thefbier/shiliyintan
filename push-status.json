@@ -6,14 +6,23 @@
     "note": "success 仅代表百度接口接收成功，不代表已收录；收录结果以百度后台「索引量」为准。"
   },
   "summary": {
-    "pushedTotal": 30,
+    "pushedTotal": 40,
     "sitemapTotal": 41,
-    "remaining": 11,
-    "lastRun": "2026-12-26 09:10",
+    "remaining": 1,
+    "lastRun": "2026-12-27 09:03",
     "lastHttpCode": 200,
     "lastResponse": "{\"remain\":0,\"success\":10}"
   },
   "runs": [
+    {
+      "action": "push",
+      "httpCode": 200,
+      "response": "{\"remain\":0,\"success\":10}",
+      "submitted": 10,
+      "success": 10,
+      "remain": 0,
+      "at": "2026-12-27 09:03"
+    },
     {
       "action": "push",
       "httpCode": 200,
@@ -83,6 +92,16 @@
     "https://www.shiliyintan.cn/wenda": "2026-12-26",
     "https://www.shiliyintan.cn/tougao": "2026-12-26",
     "https://www.shiliyintan.cn/guanyu": "2026-12-26",
-    "https://www.shiliyintan.cn/gengxin": "2026-12-26"
+    "https://www.shiliyintan.cn/gengxin": "2026-12-26",
+    "https://www.shiliyintan.cn/chujing": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/taifeng": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/san-wan-duibi": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/qinzi": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/maifang": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/jiaotong": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/gonglue": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/zufang-qikeng": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/haiyan-fanghu": "2026-12-27",
+    "https://www.shiliyintan.cn/zhinan/gangren-shenghuo": "2026-12-27"
   }
 }
