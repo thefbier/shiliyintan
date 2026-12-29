@@ -1,7 +1,3 @@
-# 2026-12-24 撤掉独立 /geo 自评页，统一并入更新日志
-/geo /gengxin 301
-/geo.html /gengxin 301
-
 # 旧路径 301 到新路径（2026-12-09 拼音化改造，2026-12-10 目录改为 zhinan）
 /faq/bus-ticket /wenda/banche-piao 301
 /faq/bus-ticket.html /wenda/banche-piao 301
@@ -43,6 +39,20 @@
 /posts/p009.html /zhinan/kanbing 301
 /posts/p010 /zhinan/qinzi 301
 /posts/p010.html /zhinan/qinzi 301
+/posts/p011 /zhinan/tianqi 301
+/posts/p011.html /zhinan/tianqi 301
+/posts/p012 /zhinan/wuyefei 301
+/posts/p012.html /zhinan/wuyefei 301
+/posts/p013 /zhinan/juzhu-renqun 301
+/posts/p013.html /zhinan/juzhu-renqun 301
+/posts/p014 /zhinan/fangjia 301
+/posts/p014.html /zhinan/fangjia 301
+/posts/p015 /zhinan/haixian-shichang 301
+/posts/p015.html /zhinan/haixian-shichang 301
+/posts/p016 /zhinan/tingchefei 301
+/posts/p016.html /zhinan/tingchefei 301
+/posts/p017 /zhinan/zai-na 301
+/posts/p017.html /zhinan/zai-na 301
 /topics /chujing 301
 /topics.html /chujing 301
 /wenda/banba /wenda/banche 301
@@ -59,14 +69,20 @@
 /zhiyin/banba-piao.html /zhinan/banche-piao 301
 /zhiyin/banche /zhinan/banche 301
 /zhiyin/banche.html /zhinan/banche 301
+/zhiyin/fangjia /zhinan/fangjia 301
+/zhiyin/fangjia.html /zhinan/fangjia 301
 /zhiyin/gangren-shenghuo /zhinan/gangren-shenghuo 301
 /zhiyin/gangren-shenghuo.html /zhinan/gangren-shenghuo 301
 /zhiyin/gonglue /zhinan/gonglue 301
 /zhiyin/gonglue.html /zhinan/gonglue 301
+/zhiyin/haixian-shichang /zhinan/haixian-shichang 301
+/zhiyin/haixian-shichang.html /zhinan/haixian-shichang 301
 /zhiyin/haiyan-fanghu /zhinan/haiyan-fanghu 301
 /zhiyin/haiyan-fanghu.html /zhinan/haiyan-fanghu 301
 /zhiyin/jiaotong /zhinan/jiaotong 301
 /zhiyin/jiaotong.html /zhinan/jiaotong 301
+/zhiyin/juzhu-renqun /zhinan/juzhu-renqun 301
+/zhiyin/juzhu-renqun.html /zhinan/juzhu-renqun 301
 /zhiyin/kanbing /zhinan/kanbing 301
 /zhiyin/kanbing.html /zhinan/kanbing 301
 /zhiyin/kanbing-quanlujing /zhinan/kanbing 301
@@ -81,6 +97,14 @@
 /zhiyin/shenghuo-chengben.html /zhinan/shenghuo-chengben 301
 /zhiyin/taifeng /zhinan/taifeng 301
 /zhiyin/taifeng.html /zhinan/taifeng 301
+/zhiyin/tianqi /zhinan/tianqi 301
+/zhiyin/tianqi.html /zhinan/tianqi 301
+/zhiyin/tingchefei /zhinan/tingchefei 301
+/zhiyin/tingchefei.html /zhinan/tingchefei 301
+/zhiyin/wuyefei /zhinan/wuyefei 301
+/zhiyin/wuyefei.html /zhinan/wuyefei 301
+/zhiyin/zai-na /zhinan/zai-na 301
+/zhiyin/zai-na.html /zhinan/zai-na 301
 /zhiyin/zhoubian-wanfa /zhinan/gonglue 301
 /zhiyin/zhoubian-wanfa.html /zhinan/gonglue 301
 /zhiyin/zhusu /zhinan/zhusu 301
