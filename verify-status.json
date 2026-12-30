@@ -2,8 +2,8 @@
   "checkedAt": "2026-12-30",
   "site": "https://www.shiliyintan.cn",
   "total": 28,
-  "passed": 27,
-  "failed": 1,
+  "passed": 28,
+  "failed": 0,
   "checks": [
     {
       "name": "HTTP 200 /",
@@ -97,8 +97,8 @@
     },
     {
       "name": "301 /geo -> /gengxin",
-      "ok": false,
-      "detail": "code=404 location="
+      "ok": true,
+      "detail": "code=301 location=/gengxin"
     },
     {
       "name": "/gengxin 无运维自证与内部术语",
@@ -143,7 +143,7 @@
     {
       "name": "push-status.json 新鲜度",
       "ok": true,
-      "detail": "lastRun=2026-12-29 10:07 pushed=43"
+      "detail": "lastRun=2026-12-30 02:24 pushed=43"
     }
   ]
 }
