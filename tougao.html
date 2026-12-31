@@ -3,8 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="dateUpdate" content="2026-12-24">
-<meta property="article:modified_time" content="2026-12-24">
 <title>投稿与纠错 · 哪条不对、哪件事你最清楚 · 十里银滩生活站</title>
 <meta name="description" content="给十里银滩生活站纠错、补一条信息，或认领一件事。不注册也能投；想收到回信留一个联系方式即可，不留也照收，只是没法回你。">
 <link rel="canonical" href="https://www.shiliyintan.cn/tougao">
@@ -24,9 +22,9 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=d9481446">
-<link rel="stylesheet" href="/assets/appearance.css?v=d9481446">
-<script src="/assets/appearance.js?v=d9481446"></script>
+<link rel="stylesheet" href="/assets/style.css?v=02b5cdbf">
+<link rel="stylesheet" href="/assets/appearance.css?v=02b5cdbf">
+<script src="/assets/appearance.js?v=02b5cdbf"></script>
 <style>
 .g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:52px 0 92px;position:relative;overflow:hidden}
 .g-hero .g-crumb{font-size:12px;color:rgba(215,236,243,.72);padding:0 0 12px}
@@ -97,6 +95,8 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
   .tg-form{padding:20px 18px}
 }
 </style>
+
+  <link rel="stylesheet" href="/assets/layouts.css?v=02b5cdbf">
   <!-- CLARITY:START -->
   <script type="text/javascript">
   (function(c,l,a,r,s,t) {
@@ -107,14 +107,14 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
   </script>
   <!-- CLARITY:END -->
 </head>
-<body>
+<body class="ly-tougao">
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/">
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><strong>十里银滩生活站</strong><small>shiliyintan.cn</small></span>
     </a>
-    <nav class="nav" id="nav"><a href="/">首页</a><a href="/chujing">按处境找</a><a href="/zhinan">落地指南</a><a href="/wenda">常见问题</a><a href="/gengxin">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
+    <nav class="nav nav-grouped" id="nav"><span class="nav-seg"><a href="/">首页</a></span><span class="nav-seg" role="group" aria-label="查信息" data-label="查信息"><a href="/chujing">按处境找</a><a href="/zhinan">落地指南</a><a href="/wenda">常见问题</a></span><span class="nav-seg" role="group" aria-label="看依据" data-label="看依据"><a href="/gengxin">更新日志</a><a href="/guanyu">关于本站</a></span><span class="nav-seg" role="group" aria-label="参与" data-label="参与"><a href="/tougao" class="on" aria-current="page">纠错投稿</a></span><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <script>(function(){var t=document.getElementById("navToggle"),n=document.getElementById("nav");if(!t||!n)return;function set(o){n.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");}t.addEventListener("click",function(e){e.stopPropagation();set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});document.addEventListener("click",function(e){if(n.classList.contains("open")&&!n.contains(e.target)&&!t.contains(e.target))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});window.addEventListener("resize",function(){if(window.innerWidth>820)set(false);});})();</script>
   </div>
@@ -131,13 +131,8 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
 </section>
 <main class="g-main">
   <div class="g-body">
-
-    <div class="kinds">
-      <div class="kind"><b>这条信息不对</b><span>价格变了、班次改了、地址写错了。说清哪一页哪一句，我核实后改，并记进更新日志。</span></div>
-      <div class="kind"><b>我知道一条该补的</b><span>菜市场几点开、哪家修车实在、台风天哪段路积水。越具体越有用。</span></div>
-      <div class="kind"><b>我想认领一件事</b><span>带一次赶海、组一支骑行队、开一个固定的话题。说清你能出多少时间。</span></div>
-    </div>
-
+    <div class="tg-layout">
+      <div class="tg-main-col">
     <form class="tg-form" id="tgForm" method="post" action="/api/tougao" novalidate>
       <h2>写在这儿</h2>
       <p class="tg-lead">带 <span style="color:var(--accent)">*</span> 的必填。其余可以空着。一条只处理一件事，多件请分两次发。</p>
@@ -211,21 +206,29 @@ html[data-theme="dark"] .seg span{background:var(--sand-deep)}
       </div>
     </form>
 
-    <p class="tg-note">
-      <b>收到之后怎么处理。</b>每条我都会看。纠错类核实后直接改页面，并把改了哪句记进<a href="/gengxin">更新日志</a>；
-      补信息类要先对上来源才收；认领类会先跟你确认时间与人数再上线。
-      不是每条都回，但每条都读。<br>
-      <b>不会发生什么。</b>不公开你的联系方式，不做留言墙，不把你的话当内容卖。
-      同一条重复发会被合并；明显是广告或引流的内容直接删。<br>
-      <b>为什么不做成论坛。</b>这里不是聊天场，是信息簿。公开留言一开，很快会变成广告和吵架，
-      真正想查楼巴班次的人就被挤走了。要聊，去街坊群；要留证据，写在这儿。
-    </p>
-
     <noscript>
       <style>.tg-form{display:none}</style>
       <p class="tg-note">你的浏览器没有开启脚本，表单用不了。直接把要说的事写到
       <a href="mailto:jinge@shiliyintan.cn">jinge@shiliyintan.cn</a>，注明是哪一页、哪句话、你的实际情况即可。</p>
     </noscript>
+      </div>
+      <aside class="tg-side">
+        <div class="kinds">
+          <div class="kind"><b>这条信息不对</b><span>价格变了、班次改了、地址写错了。说清哪一页哪一句，我核实后改，并记进更新日志。</span></div>
+          <div class="kind"><b>我知道一条该补的</b><span>菜市场几点开、哪家修车实在、台风天哪段路积水。越具体越有用。</span></div>
+          <div class="kind"><b>我想认领一件事</b><span>带一次赶海、组一支骑行队、开一个固定的话题。说清你能出多少时间。</span></div>
+        </div>
+        <p class="tg-note">
+          <b>收到之后怎么处理。</b>每条我都会看。纠错类核实后直接改页面，并把改了哪句记进<a href="/gengxin">更新日志</a>；
+          补信息类要先对上来源才收；认领类会先跟你确认时间与人数再上线。
+          不是每条都回，但每条都读。<br>
+          <b>不会发生什么。</b>不公开你的联系方式，不做留言墙，不把你的话当内容卖。
+          同一条重复发会被合并；明显是广告或引流的内容直接删。<br>
+          <b>为什么不做成论坛。</b>这里不是聊天场，是信息簿。公开留言一开，很快会变成广告和吵架，
+          真正想查楼巴班次的人就被挤走了。要聊，去街坊群；要留证据，写在这儿。
+        </p>
+      </aside>
+    </div>
   </div>
 </main>
 

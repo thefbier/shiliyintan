@@ -3,8 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="dateUpdate" content="2026-12-24">
-<meta property="article:modified_time" content="2026-12-24">
 <title>这个站是什么，怎么用 · 十里银滩生活站</title>
 <meta name="description" content="十里银滩生活站是住户自建的社区信息簿：能查到什么、谁在写、七条编辑纪律、不做什么、发现错误怎么改。">
 <link rel="canonical" href="https://www.shiliyintan.cn/guanyu">
@@ -33,9 +31,9 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/assets/style.css?v=d9481446">
-<link rel="stylesheet" href="/assets/appearance.css?v=d9481446">
-<script src="/assets/appearance.js?v=d9481446"></script>
+<link rel="stylesheet" href="/assets/style.css?v=02b5cdbf">
+<link rel="stylesheet" href="/assets/appearance.css?v=02b5cdbf">
+<script src="/assets/appearance.js?v=02b5cdbf"></script>
 <style>
 .g-hero{background:var(--hero-bg,linear-gradient(160deg,var(--sea-900) 0%,var(--sea-700) 62%,var(--sea-600) 100%));color:#fff;padding:56px 0 96px}
 .g-hero .h-crumb{font-size:12px;color:rgba(215,236,243,.68);padding:0 0 12px;margin:0}
@@ -61,6 +59,8 @@
 .go{display:inline-block;margin-top:8px;color:var(--sea-700);border-bottom:1px solid var(--line);font-size:15px}
 .disclaimer{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:30px;line-height:1.75}
 </style>
+
+  <link rel="stylesheet" href="/assets/layouts.css?v=02b5cdbf">
   <!-- CLARITY:START -->
   <script type="text/javascript">
   (function(c,l,a,r,s,t) {
@@ -71,14 +71,14 @@
   </script>
   <!-- CLARITY:END -->
 </head>
-<body>
+<body class="ly-guanyu">
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/">
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><strong>十里银滩生活站</strong><small>shiliyintan.cn</small></span>
     </a>
-    <nav class="nav" id="nav"><a href="/">首页</a><a href="/chujing">按处境找</a><a href="/zhinan">落地指南</a><a href="/wenda">常见问题</a><a href="/gengxin">更新日志</a><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
+    <nav class="nav nav-grouped" id="nav"><span class="nav-seg"><a href="/">首页</a></span><span class="nav-seg" role="group" aria-label="查信息" data-label="查信息"><a href="/chujing">按处境找</a><a href="/zhinan">落地指南</a><a href="/wenda">常见问题</a></span><span class="nav-seg" role="group" aria-label="看依据" data-label="看依据"><a href="/gengxin">更新日志</a><a href="/guanyu" class="on" aria-current="page">关于本站</a></span><span class="nav-seg" role="group" aria-label="参与" data-label="参与"><a href="/tougao">纠错投稿</a></span><a href="/en/" lang="en" hreflang="en" class="switch">English</a></nav>
     <button class="nav-toggle" id="navToggle" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <script>(function(){var t=document.getElementById("navToggle"),n=document.getElementById("nav");if(!t||!n)return;function set(o){n.classList.toggle("open",o);t.setAttribute("aria-expanded",o?"true":"false");}t.addEventListener("click",function(e){e.stopPropagation();set(!n.classList.contains("open"));});n.addEventListener("click",function(e){if(e.target.tagName==="A")set(false);});document.addEventListener("click",function(e){if(n.classList.contains("open")&&!n.contains(e.target)&&!t.contains(e.target))set(false);});document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});window.addEventListener("resize",function(){if(window.innerWidth>820)set(false);});})();</script>
   </div>
@@ -93,24 +93,39 @@
 <svg class="motif" viewBox="0 0 680 110" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="mo-rule rl0" d="M76 14 h 88" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path class="mo-rule rl1" d="M76 28 h 120" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path class="mo-rule rl2" d="M76 42 h 104" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path class="mo-rule rl3" d="M76 56 h 134" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path class="mo-rule rl4" d="M76 70 h 96" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path class="mo-rule rl5" d="M76 84 h 118" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path class="mo-rule rl6" d="M76 98 h 108" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><path d="M62 8 V 104" stroke="currentColor" stroke-width="1" opacity=".2"/></svg>
 </section>
 <main class="g-main">
-  <div class="g-body">
-    <div class="lead">十里银滩生活站不是机构网站，是住在这里的人自己整理的信息簿。
-    它只做一件事：把关于这片海岸的事实写清楚——多少钱、多少公里、几点发车、去哪挂号。
-    不卖东西，不为谁导流，也不代收任何费用。</div>
+  <div class="ab-open">
+    <div class="ab-left">
+      <div class="lead">十里银滩生活站不是机构网站，是住在这里的人自己整理的信息簿。
+      它只做一件事：把关于这片海岸的事实写清楚——多少钱、多少公里、几点发车、去哪挂号。
+      不卖东西，不为谁导流，也不代收任何费用。</div>
 
-    <h2>这里能查到什么</h2>
-    <p>按你眼前的实际问题分，不按栏目分。</p>
-    <p><a class="go" href="/chujing">全部条目：按处境找 →</a></p>
+      <h2>这里能查到什么</h2>
+      <p>按你眼前的实际问题分，不按栏目分。</p>
+      <p><a class="go" href="/chujing">全部条目：按处境找 →</a></p>
 
-    <h2>谁在写</h2>
-    <p>住户。不是编辑部，也没有记者。因为在岸上住过几个冬天，才知道盐雾把阳台栏杆蚀成什么样、
-    楼巴在哪个口岸排队最久、哪个菜市场的海鲜是当天上岸的。</p>
-    <p>每条信息标注来源与核查日期；查不到的写「未取得」，不拿估计值凑数。写错了欢迎指出，
-    核实后更正，并且把改了什么记在<a class="go" href="/gengxin">更新日志</a>里。</p>
+      <h2>谁在写</h2>
+      <p>住户。不是编辑部，也没有记者。因为在岸上住过几个冬天，才知道盐雾把阳台栏杆蚀成什么样、
+      楼巴在哪个口岸排队最久、哪个菜市场的海鲜是当天上岸的。</p>
+      <p>每条信息标注来源与核查日期；查不到的写「未取得」，不拿估计值凑数。写错了欢迎指出，
+      核实后更正，并且把改了什么记在<a class="go" href="/gengxin">更新日志</a>里。</p>
 
-    <h2>七条纪律</h2>
-    <p>约束的是写的人，包括站长自己。</p>
-    <div class="rows">
+      <h2>不做什么</h2>
+      <ul class="notdo">
+      <li>不卖房，不代收任何款项，不做资金撮合。</li>
+      <li>不站队开发商，不喊涨跌口号，不替任何一方写软文。</li>
+      <li>不把住户的私事当内容，不拿别人的难处换流量。</li>
+      <li>目前不接受付费收录与广告位。如果哪天要做，会先在这一页写明从哪天起、收谁的、多少钱。</li>
+      </ul>
+
+      <h2>发现错了怎么办</h2>
+      <p><a class="go" href="/tougao">去投稿页写：哪一页、哪句话、你看到的实际情况 →</a></p>
+      <p>不想填表，也可以发邮件到 jinge@shiliyintan.cn。核实后改，改完记进更新日志。
+      站内没有注册、不留手机号、不收集个人信息。</p>
+    </div>
+    <div class="ab-right">
+      <h2>七条纪律</h2>
+      <p>约束的是写的人，包括站长自己。</p>
+      <div class="rows">
       <div class="row"><b>数字要有出处</b><span>每个数字带来源与核查日期。查不到就写「未取得」，不拿估计值填空。</span></div>
       <div class="row"><b>分母写清楚</b><span>说「三成商户」之前，先说清是三十家里的九家，还是整个社区。</span></div>
       <div class="row"><b>判断留出口</b><span>带观点的页面，结尾都写一句「你怎么看」。不给人接话的判断，不发。</span></div>
@@ -118,21 +133,8 @@
       <div class="row"><b>不写生成过程</b><span>读者要的是结论和证据，不是内容怎么做出来的、谁花了多少力气。</span></div>
       <div class="row"><b>自己也算推断</b><span>本站的判断一律按「待验证」处理，包括站长自己的。错了公开改，留更正记录。</span></div>
       <div class="row"><b>公开方法，不公开私事</b><span>信源、规则、更正记录都公开；住户门牌、电话、私人关系不写。</span></div>
+      </div>
     </div>
-
-    <h2>不做什么</h2>
-    <ul class="notdo">
-      <li>不卖房，不代收任何款项，不做资金撮合。</li>
-      <li>不站队开发商，不喊涨跌口号，不替任何一方写软文。</li>
-      <li>不把住户的私事当内容，不拿别人的难处换流量。</li>
-      <li>目前不接受付费收录与广告位。如果哪天要做，会先在这一页写明从哪天起、收谁的、多少钱。</li>
-    </ul>
-
-    <h2>发现错了怎么办</h2>
-    <p><a class="go" href="/tougao">去投稿页写：哪一页、哪句话、你看到的实际情况 →</a></p>
-    <p>不想填表，也可以发邮件到 jinge@shiliyintan.cn。核实后改，改完记进更新日志。
-    站内没有注册、不留手机号、不收集个人信息。</p>
-
     <p class="disclaimer">碧桂园十里银滩是惠州市惠东县稔山镇亚婆角的海滨住宅项目，由碧桂园开发。本站 shiliyintan.cn 由该小区住户自发搭建，非官方、非经营性；与碧桂园集团、开发商及物业公司均无隶属或合作关系，不代收任何费用。</p>
   </div>
 </main>
