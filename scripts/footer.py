@@ -125,6 +125,7 @@ def en():
         ('/en/clinic', 'Seeing a doctor'),
         ('/en/visa-free', 'Visa-free days'),
         ('/en/supermarket', 'Supermarket'),
+        ('/en/booking', 'Booking & tickets'),
     ])
     about = _links([
         ('/en/', 'English index · what changed'),

@@ -158,6 +158,7 @@ def build_sitemap(root, base='https://www.shiliyintan.cn'):
     entries.append((base + '/gengxin', '2026-12-11', 'weekly', '0.5'))
     entries.append((base + '/tougao', '2026-12-11', 'yearly', '0.4'))
     entries.append((base + '/yuding', '2027-01-01', 'weekly', '0.8'))
+    entries.append((base + '/en/booking', '2027-01-02', 'weekly', '0.7'))
     entries += [(base + url_guide(k), '2026-12-09', 'monthly', '0.8')
                 for k in ('stay', 'traffic', 'buy')]
     entries += [(base + url_faq(x['id']), x.get('checkedOn', '2026-11-25'),

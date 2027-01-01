@@ -1,0 +1,676 @@
+{
+  "meta": {
+    "updated": "2027-01-02",
+    "lang": "en",
+    "note": "English pages are written for a foreign-resident / foreign-visitor journey, not translated from the Chinese pages. Facts are kept consistent with the Chinese source; where a fact is uncertain it is stated as such instead of being filled in.",
+    "policy": "The site is resident-run and not affiliated with the developer (Country Garden / Biguiyuan) or the property management company. No booking, no payment collection, no referral fees.",
+    "checkedOn": "2027-01-02",
+    "depth": "Seven pages, three tiers of detail: quick answer, practical procedure, and the traps. Expanded 2026-12-10 from an outline to operational content; 2026-12-24 added an independent FAQ page and explicit disambiguation from the similarly named beach in Yangjiang. Facts kept in line with the Chinese source.",
+    "revisionPolicy": "These pages are checked and revised on a monthly cycle, with the check date printed at the top of every page. Content that changes with the season — timetables, prices, ferry and park arrangements — is treated as perishable: where a figure cannot be verified on the day, the page says so rather than carrying a stale number. Facts that conflict with the Chinese pages are a bug, and the Chinese page is the source of record."
+  },
+  "pages": [
+    {
+      "slug": "getting-here",
+      "title": "Getting to Shiliyintan from Hong Kong or Shenzhen",
+      "h1": "Getting here: Hong Kong and Shenzhen to Shiliyintan",
+      "desc": "How to reach Shiliyintan (Boluo Peninsula, Huidong, Huizhou) from Hong Kong, Shenzhen city, Shenzhen airport and the high-speed rail network. Distances, coach options and the station-name trap.",
+      "sections": [
+        {
+          "heading": "Where it actually is",
+          "text": "Shiliyintan (十里银滩, \"Ten-Mile Silver Beach\") is a large coastal residential development in Huidong County, Huizhou, Guangdong — on the Ranping Peninsula, facing Daya Bay.. Locals often call the area by the estate clusters inside it, so a taxi driver may know a cluster name better than the whole project name."
+        },
+        {
+          "heading": "From Shenzhen city by road",
+          "text": "Roughly 92–98 km, typically 75–85 minutes in normal traffic. On public holidays the coastal expressway becomes congested and the same trip can take considerably longer. If you are catching a flight, add a wide margin rather than trusting the distance figure."
+        },
+        {
+          "heading": "The community coach",
+          "text": "A community coach service connects the estate with Shenzhen hubs — commonly Liantang Port (莲塘口岸), Huangbeiling and Luohu Qiaoshe. The usual fare is about 25 yuan per trip. Book and check the day's timetable inside the WeChat mini-program 京侨巴士; there is also a station-bus entry inside Didi. Timetables change with season and demand, so this site deliberately does not publish a fixed schedule — a frozen timetable becomes wrong within weeks."
+        },
+        {
+          "heading": "By high-speed rail",
+          "text": "The coastal high-speed line (Xiamen–Shenzhen) has a station named Huidong South (惠东南站). There is also an older Huidong station (惠东站) serving a different line and direction. They are not the same station and not interchangeable — buying the wrong one is the single most common arrival mistake reported by residents. From Huidong South you still need a taxi or local bus for the final leg."
+        },
+        {
+          "heading": "From the airports",
+          "text": "Shenzhen Bao'an (SZX) is the practical choice: roughly two hours by car, or a transfer into the city first. There is no direct coach from the estate to the airport. From Hong Kong International Airport, cross the border first (Liantang or Futian checkpoint), then use the Shenzhen-side coach or a car."
+        },
+        {
+          "heading": "If you do not read Chinese",
+          "text": "Screenshot your destination in Chinese characters before you leave — the estate name, the cluster name and the gate. Drivers and checkpoint staff respond far faster to a screenshot than to a spoken attempt at the pronunciation. Ride-hailing apps work, but the pickup point inside a large estate is easier to agree on with a screenshot of the gate."
+        },
+        {
+          "heading": "Which crossing to use",
+          "text": "Coming from Hong Kong, the crossing matters more than the distance. Liantang (opposite Hong Yuen Wai) sits on the eastern side and feeds straight into the expressway that runs north-east towards Huizhou — the most direct option if you are starting from the New Territories. Futian connects to the Shenzhen metro and is the better choice if you land in central Kowloon and want to move by metro. Shenzhen Bay is on the western side and suits coaches from Hong Kong International Airport, but it puts you on the opposite side of the city from the road you actually want. All three are legitimate; the difference is whether you spend the first hour crossing Shenzhen or heading east."
+        },
+        {
+          "heading": "The last mile: saying where you want to go",
+          "text": "Shiliyintan is large. It is a development made of separately named clusters, and a driver may know a cluster name but not the project name, or the reverse. Give the driver three things: the county and town (Huidong, Renshan), the landmark Yapojiao (亚婆角), and your cluster or building phase. Written Chinese on a phone screen works better than pronunciation — show the characters rather than saying them. If you are arriving by coach, the drop-off is at a fixed point inside the estate, not at your building; expect a short walk or a local ride from there."
+        },
+        {
+          "heading": "Your first afternoon",
+          "text": "Three practical things are worth doing on day one. Confirm where the coach picks up and what the current timetable is, because the schedule changes with season and demand and a timetable saved six months ago may already be wrong. Find the nearest grocery and the nearest clinic on foot while it is still light. And get online — either a Chinese SIM or a working roaming plan — before you need to book anything, because bookings here run through WeChat mini-programs rather than websites with English interfaces."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need a car?",
+          "a": "Not strictly, but it makes life much easier. The estate is large and spread out; the coach gets you to Shenzhen, but local groceries, markets and beaches are more comfortable with a car or a scooter. Without one, plan around the coach timetable and walking distance."
+        },
+        {
+          "q": "Is there a direct bus from Shenzhen airport?",
+          "a": "No direct coach from the estate to Bao'an airport. The usual route is coach or train into Shenzhen city, then the metro or an airport shuttle. Allow extra time for the transfer."
+        },
+        {
+          "q": "How much is the coach?",
+          "a": "About 25 yuan per trip on the community coach to Shenzhen hubs. Fares and stops are set by the operator and can change; confirm in the mini-program on the day."
+        },
+        {
+          "q": "Does the coach run on public holidays?",
+          "a": "Usually yes, with a different timetable and heavier demand. The schedule is published inside the booking mini-program, not on this site — a fixed timetable printed here would be wrong within weeks. Check the day before you travel."
+        },
+        {
+          "q": "Can I get here from Guangzhou?",
+          "a": "Yes. Guangzhou is served by the same coastal high-speed line, so the rail route is Guangzhou South to Huidong South, then a taxi for the final leg. By road it is a longer version of the Shenzhen drive."
+        },
+        {
+          "q": "How far is the beach from where the coach stops?",
+          "a": "The estate is built along the coast and the beach is public and free. Distance from the coach stop depends on which cluster you are staying in — from a few minutes on foot to a short internal ride. Ask your host which cluster is closest to the drop-off point."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/jiaotong",
+          "label": "中文版：深圳到十里银滩怎么去"
+        },
+        {
+          "url": "/en/monthly-stay",
+          "label": "Staying a month: cost and checks"
+        },
+        {
+          "url": "/en/cash-pay",
+          "label": "Cash, cards, SIM and banking"
+        }
+      ],
+      "seoTitle": "Getting to Shiliyintan"
+    },
+    {
+      "slug": "monthly-stay",
+      "title": "Renting by the month in Shiliyintan: cost and checks",
+      "h1": "Staying a month or longer: what it costs and what to check",
+      "desc": "Monthly rental ranges in Shiliyintan, what is included, and the seven checks that matter before you pay a deposit — salt corrosion, seepage, utility pricing and deposit terms.",
+      "sections": [
+        {
+          "heading": "The price range, and what the number means",
+          "text": "Long-term whole-unit rentals are listed by unit type and orientation: roughly 750–1,200 yuan/month for a one-bedroom, 800–1,600 for a two-bedroom and 1,000–3,000 for a three-bedroom (Anjuke / 58 listings sampled Oct 2026–Jan 2027). Most include property management fees and ask for two months deposit plus one month advance on a 6–12 month lease; utilities and parking are extra. These are asking prices, not signed rents — compare like-for-like unit types. Short-stay hotel apartments are priced per night instead: an ordinary 2-star or economy apartment commonly lists at 130–300 yuan/night on weekdays (Ctrip / Trip.com checked 2027-01-02), while sea-view suites, holidays and higher-star hotels cost more."
+        },
+        {
+          "heading": "One month is possible",
+          "text": "Short lets are normal here; much of the winter trade is people escaping the cold for two or three months. Expect a higher monthly rate than an annual lease, and book earlier than you think: the weeks around Chinese New Year are the tightest of the year."
+        },
+        {
+          "heading": "What a month actually costs on top of rent",
+          "text": "Property management fee is separate. Public listings (checked 2026-12-15) cluster at 2.3–2.6 yuan per sqm per month for ordinary flats, with some pages quoting 2.8; villas are quoted at 4.6–5.0. On that basis a 79 sqm flat works out to roughly 182–205 yuan per month, or about 2,180–2,465 yuan a year. Different phases and unit types can differ, so the figure that binds is the one in the management contract and the notice from the property office. Utilities are billed separately and the rate depends on whether the unit is on residential or commercial pricing — this is worth confirming in writing, because the difference is substantial over a long stay. Rent frequently does not cover the owner's holding cost, which is the real basis for negotiating."
+        },
+        {
+          "heading": "The seven checks before you pay",
+          "text": "One: corrosion on window frames, railings and air-conditioner brackets — salt air attacks metal fast here. Two: seepage stains on external walls and around air-conditioners. Three: whether water, electricity and gas are on residential pricing. Four: who pays the management fee, and whether arrears exist. Five: a photographed inventory of furniture and its condition. Six: the deposit and early-termination terms, in writing. Seven: walk the corridor at night and count lit windows — it tells you the real occupancy far better than the listing photos."
+        },
+        {
+          "heading": "How to look at a unit",
+          "text": "View once in the afternoon for light and sea view, once at night for noise and occupancy. Those two viewings filter out most of the gap between the listing and the reality. Pay through a channel that leaves a record; do not transfer a long-term rent to a personal account in one lump sum."
+        },
+        {
+          "heading": "Where the listings actually are",
+          "text": "Most short-term listings here are not on international booking sites. They sit in Chinese channels: second-hand marketplaces, short-video and lifestyle apps, local agent shopfronts in the commercial street, and owner groups on WeChat. That means the listing text will be in Chinese, and the photos will be more reliable than the description. A price quoted per day is a homestay rate, not a monthly rent — the two are different products and do not convert by multiplication. If you cannot read Chinese, plan on having someone confirm the terms with you rather than signing from a translated screenshot."
+        },
+        {
+          "heading": "Deposit, contract, and what the owner pays",
+          "text": "For a short stay, expect a deposit of one month and rent paid in advance for the period you are booking; annual leases here often run on a different structure. The property management fee is normally the owner's cost, but short-stay arrangements sometimes shift it to the tenant — that is exactly the kind of term that gets agreed verbally and then disputed. Get four things in writing: the deposit amount and its return conditions, who pays the management fee, whether utilities are at residential or commercial rates, and what notice either side must give. Pay through a channel that leaves a record."
+        },
+        {
+          "heading": "Setting up utilities",
+          "text": "Water, electricity and gas are metered separately and are not automatically in your name as a short-stay tenant; usually the owner keeps the account and you settle against a meter reading at the start and end. Photograph the meters on the day you move in. Broadband is the item people underestimate: the estate has coverage, but installation may need a Chinese ID and a waiting period, so a short stay is often better served by a mobile data plan than by fixed line."
+        },
+        {
+          "heading": "Daily rate and monthly rate are different products",
+          "text": "A homestay advertised at 50 yuan a day is a room let by the night, usually with shared facilities or in a building aimed at short visitors. A monthly rental is a whole unit with its own kitchen and utilities in your name or metered to you. The daily figure multiplied by thirty does not describe the monthly product, and the monthly figure does not describe the daily one. Decide which product you are actually buying before comparing prices, because comparing across the two is the single most common arithmetic mistake made about this area."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I rent for just one month?",
+          "a": "Yes, short lets are common. Expect a higher monthly rate and tighter availability around Chinese New Year. Confirm the deposit and early-termination terms in writing before paying."
+        },
+        {
+          "q": "Is a two-bedroom apartment around 800–1,600 yuan a month realistic?",
+          "a": "That is the current asking-price band for a long-term whole-unit two-bedroom lease (Anjuke / 58 listings sampled Oct 2026–Jan 2027), not a guaranteed rent. Sea-view units, newer phases and shorter leases run higher, and the signed figure depends on the unit. For a short stay, hotel apartments quote per night — typically 130–300 yuan for an ordinary 2-star or economy apartment, not 500–1,000."
+        },
+        {
+          "q": "Are utilities included?",
+          "a": "Usually not. Confirm whether water and electricity are billed at residential or commercial rates — the difference matters over a month or a season."
+        },
+        {
+          "q": "Do I need a Chinese ID to sign a lease?",
+          "a": "For a formal lease, yes — registration generally requires a Chinese identity document or a residence permit. Short stays are frequently handled more loosely through an agent or the owner directly, which is precisely why the terms need to be in writing and the payment traceable. Do not assume a verbal arrangement will be honoured."
+        },
+        {
+          "q": "What deposit is normal?",
+          "a": "One month is the common figure for a short stay, with rent paid in advance. Any request for a large lump sum covering many months, paid to a personal account, is a reason to slow down."
+        },
+        {
+          "q": "Is heating included?",
+          "a": "There is no central heating in this part of Guangdong; winter comfort comes from air-conditioning in heating mode or a standalone heater. That means winter electricity bills are higher than summer ones, which is worth checking before you agree a utilities arrangement."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/zufang-qikeng",
+          "label": "中文版：十里银滩租房多少钱一个月"
+        },
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here first"
+        },
+        {
+          "url": "/en/supermarket",
+          "label": "Groceries and daily supplies"
+        }
+      ],
+      "seoTitle": "Monthly Rent in Shiliyintan"
+    },
+    {
+      "slug": "cash-pay",
+      "title": "Paying in China as a foreigner: cards, cash, SIM, banking",
+      "h1": "Cash, cards, SIM cards and banking for foreigners",
+      "desc": "What actually works for a foreign visitor in Huizhou: linking a foreign card to Alipay or WeChat Pay, getting a Chinese SIM with real-name registration, and why opening a bank account is the hard one.",
+      "sections": [
+        {
+          "heading": "The short version",
+          "text": "Mobile payment is the default here, cash works in markets and small shops, and a foreign bank card alone will fail in most places. Plan to get one mobile payment app working in your first two days; everything else gets easier after that."
+        },
+        {
+          "heading": "Mobile payment with a foreign card",
+          "text": "Both Alipay and WeChat Pay support linking certain international cards, which lets you pay at the vast majority of merchants. Rules, supported card networks and limits change — check the app's own onboarding flow on the day rather than relying on a blog post, including this one. Small merchants sometimes prefer the scan-your-code direction, sometimes the show-your-code direction; both exist and there is no rule you can memorise."
+        },
+        {
+          "heading": "Cash",
+          "text": "Cash is still accepted at wet markets, small restaurants and local shops, and it is the reliable fallback when an app refuses a foreign card. Keep some small notes. ATMs exist in the towns nearby, but not on every corner inside the estate."
+        },
+        {
+          "heading": "SIM card",
+          "text": "A Chinese SIM requires real-name registration with your passport at a carrier's official shop. A local number is what makes delivery apps, ride-hailing and local accounts work; without one you will keep hitting verification walls. Bring your passport and expect the process to take a little time."
+        },
+        {
+          "heading": "Opening a bank account",
+          "text": "This is the step that most often fails. Requirements vary by branch and by your status — a passport alone is usually not enough, and branches commonly ask for residence or employment documentation. Do not build a plan that depends on opening an account on a short visit. If you need one, ask at a branch in Huizhou city or in Shenzhen, and treat a refusal as normal rather than exceptional."
+        },
+        {
+          "heading": "What this page does not promise",
+          "text": "This site does not sell SIM cards, does not open accounts for anyone, and does not take a fee to arrange any of it. The information is here because residents kept being asked the same questions."
+        },
+        {
+          "heading": "ATMs and cash",
+          "text": "Cash is not dead here, but it is no longer the default. Bank ATMs accepting foreign cards exist in the towns and in the larger commercial areas; your own bank's overseas withdrawal fee and the local operator's fee may both apply, so one larger withdrawal beats several small ones. Cash is still genuinely needed at market stalls, some small shops and occasionally on local transport. Carrying a few hundred yuan is practical; carrying a large amount is not necessary and not wise."
+        },
+        {
+          "heading": "Getting online before you have a SIM",
+          "text": "The awkward gap is the first day: you need the internet to order a car, and you may need a local number to complete some of those orders. Options are an international roaming plan from your home carrier (works immediately, costs more), a travel eSIM installed before you fly, or the estate's wifi if your accommodation provides it. Some apps and services that work on your home network may behave differently on a Chinese connection, so install and log in to what you rely on before you travel rather than after."
+        },
+        {
+          "heading": "Tipping, receipts, and price etiquette",
+          "text": "Tipping is not customary and is not expected in restaurants, taxis or hotels. Prices are generally as marked; the exception is markets, where bargaining on loose produce is normal but on packaged goods is not. If you need a receipt for expenses, ask for a fapiao (发票) at the time of payment — it cannot reliably be obtained later, and it is a different document from the small printed slip."
+        },
+        {
+          "heading": "Small frictions worth knowing",
+          "text": "Three things trip people up. First, shops may be unable to break a 100-yuan note early in the day — keep smaller notes. Second, some payment apps require identity verification that takes a day or two to clear, so set them up before you are standing at a till. Third, a foreign card can be declined for a specific transaction even after working the day before; having a second method configured is the difference between an inconvenience and a wasted afternoon."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I use my Visa or Mastercard directly?",
+          "a": "At large hotels and some chains, sometimes. At markets, small restaurants and local shops, usually not. Link the card inside Alipay or WeChat Pay instead, and keep some cash as a fallback."
+        },
+        {
+          "q": "Do I need a Chinese phone number?",
+          "a": "Practically, yes — delivery, ride-hailing and many local services verify by SMS. A SIM needs real-name registration with your passport at a carrier shop."
+        },
+        {
+          "q": "Can I open a bank account as a tourist?",
+          "a": "It is difficult and branch-dependent; a passport alone is often insufficient. Do not plan a short trip around it."
+        },
+        {
+          "q": "Can I use Apple Pay or Google Pay?",
+          "a": "Not directly as a foreign wallet in most places. The practical route is to add your foreign card to Alipay or WeChat Pay and pay by QR code. Rules for foreign cards change without much notice, so test a small payment soon after arrival rather than discovering a problem at a checkout."
+        },
+        {
+          "q": "Do taxis take cards?",
+          "a": "Assume not. Ride-hailing through the apps is settled in-app, but a street taxi may expect cash or a QR transfer. Keep enough cash for one trip."
+        },
+        {
+          "q": "How much cash should I carry?",
+          "a": "A few hundred yuan covers markets, small shops and a taxi or two. There is no need to carry a large sum — the risk of loss outweighs the convenience."
+        }
+      ],
+      "related": [
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here first"
+        },
+        {
+          "url": "/en/supermarket",
+          "label": "Groceries and daily supplies"
+        },
+        {
+          "url": "/en/clinic",
+          "label": "Seeing a doctor"
+        }
+      ],
+      "seoTitle": "Paying in China: Cards & Cash"
+    },
+    {
+      "slug": "clinic",
+      "title": "Seeing a doctor in Shiliyintan: clinics, hospitals, pharmacy",
+      "h1": "Seeing a doctor: what is here, what is not, and where to go",
+      "desc": "The estate has basic medical care only. County hospital is in Pingshan, tertiary hospitals are in Huiyang and Huicheng. What to bring, how emergency calls work, and the pharmacy basics.",
+      "sections": [
+        {
+          "heading": "What exists inside the area",
+          "text": "Basic care — a community health service point, small clinics and pharmacies. This is the right level for a cold, a minor injury, a dressing change or a routine prescription refill. It is not the right level for anything that needs imaging, surgery or a specialist."
+        },
+        {
+          "heading": "The tier above",
+          "text": "The county-level hospital is in Pingshan (惠东县人民医院, in the county seat). Tertiary (top-tier) hospitals are further out, in Huiyang and Huicheng districts. Residents describe the pattern plainly: for anything serious, you are travelling. Build that into your expectations rather than discovering it during an emergency."
+        },
+        {
+          "heading": "Emergencies",
+          "text": "Dial 120. State the estate name, the cluster and the building — an address that only says \"Shiliyintan\" is not enough inside a development this large. Ambulance response in a remote coastal area takes longer than in the city, so call early rather than driving yourself while unwell."
+        },
+        {
+          "heading": "What to bring",
+          "text": "Your passport. Any medication you take, in its original packaging, or a photo of the box. A written note of allergies and chronic conditions in Chinese, prepared in advance — this is the single most useful thing you can carry, and it costs nothing to prepare."
+        },
+        {
+          "heading": "Language",
+          "text": "Do not assume English at a county or district hospital. Registration, payment and pharmacy are separate counters, and each one is a conversation. Bringing a Chinese-speaking friend, or using a translation app with the text prepared beforehand, changes the experience substantially. This site does not provide interpretation or accompany patients."
+        },
+        {
+          "heading": "Pharmacies",
+          "text": "Common over-the-counter medicines are available locally. Prescription-only medicines require a prescription from a Chinese hospital; a foreign prescription is not automatically accepted. If you take a specific medication regularly, bring enough for your stay plus a margin."
+        },
+        {
+          "heading": "How a visit actually works",
+          "text": "Chinese hospitals run on a registration-first model: you register for a department, pay the registration fee, wait to be seen, then pay separately for tests and for medicine. It is not one bill at the end. Bring your passport — it is the document that gets you registered as a foreign patient — and expect to queue at more than one window. At larger hospitals, registration can be done at a machine or through the hospital's WeChat account, but that usually needs a Chinese ID, so as a visitor plan on the staffed counter."
+        },
+        {
+          "heading": "Insurance, payment and what is not covered",
+          "text": "Payment is expected at the point of service, and reimbursement from a travel insurance policy is a separate process you handle afterwards with receipts. Check before you travel whether your policy requires pre-authorisation for hospital treatment; some do, and skipping it can reduce or void the claim. Keep every receipt and the discharge summary — insurers routinely ask for both. This site does not sell insurance and cannot advise on which policy to buy."
+        },
+        {
+          "heading": "Dental, eye care and prescriptions",
+          "text": "Routine dental care and eye examinations are available in the towns and in the larger neighbouring districts, but not necessarily inside the estate. Pharmacies sell common medicines over the counter; a prescription written abroad is not automatically accepted, and the practical route is to see a local doctor first. Bring your regular medication in its original packaging with the generic name visible — brand names differ, and the generic name is what a local doctor will recognise."
+        },
+        {
+          "heading": "At night and on weekends",
+          "text": "The clinic inside the area keeps limited hours. Outside them, the practical route is the county hospital in Pingshan, which runs an emergency department around the clock, and for anything life-threatening, the 120 ambulance. Weekend specialist clinics are thinner than on weekdays, so a non-urgent appointment is better booked for a weekday morning. If you arrive at night with a child, go straight to a hospital with a paediatric emergency rather than waiting for the local clinic to open."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is there a hospital in Shiliyintan itself?",
+          "a": "No hospital in the sense of a full-service inpatient facility. There is basic community-level care, clinics and pharmacies. The county hospital is in Pingshan, tertiary hospitals are in Huiyang and Huicheng."
+        },
+        {
+          "q": "Does the ambulance speak English?",
+          "a": "Not reliably. Have your address in Chinese characters ready, including cluster and building, and call 120 early."
+        },
+        {
+          "q": "Can I use my foreign prescription?",
+          "a": "Not automatically. Prescription medicines normally require a prescription issued by a Chinese hospital. Bring enough of your regular medication for the stay."
+        },
+        {
+          "q": "Do I need an appointment?",
+          "a": "For a large hospital, booking ahead saves a long wait, but walk-in registration is normally still possible. For the basic clinic inside the area, walk in. If you need a specific specialist, book — some run limited sessions per week."
+        },
+        {
+          "q": "How much does a consultation cost?",
+          "a": "Registration fees at a basic facility are small; specialist consultations and tests cost more, and the total depends entirely on what is ordered. There is no single reliable figure to quote, so budget for tests rather than for the consultation alone."
+        },
+        {
+          "q": "Can I find an English-speaking doctor?",
+          "a": "At the larger hospitals in Huiyang and Huicheng, some departments have staff who can manage English, but it is not guaranteed. The practical workaround is a translation app plus written notes, and bringing someone who speaks Chinese if the matter is serious."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/kanbing",
+          "label": "中文版：十里银滩医院在哪里"
+        },
+        {
+          "url": "/en/cash-pay",
+          "label": "Paying for treatment"
+        },
+        {
+          "url": "/en/visa-free",
+          "label": "How long you can stay"
+        }
+      ],
+      "seoTitle": "Seeing a Doctor in Shiliyintan"
+    },
+    {
+      "slug": "visa-free",
+      "title": "China visa-free entry: 30 days for 49 countries",
+      "h1": "Visa-free 30 days: who qualifies and what happens after",
+      "desc": "China's unilateral visa-free policy covers 49 countries until 31 December 2028, with 30-day stays for tourism, family visits, business and transit. What it excludes, and how to extend legally.",
+      "sections": [
+        {
+          "heading": "The policy as of December 2026",
+          "text": "China's unilateral visa-free arrangement covers 49 countries and has been extended to 31 December 2028. Ordinary passport holders of those countries may enter for up to 30 days per visit for tourism, family visits, business or transit. The list includes most of Europe, plus Russia, the UK, Canada, Australia, Japan and South Korea. Confirm your own nationality against the National Immigration Administration's current list before booking — the list has been expanded repeatedly, and third-party summaries go stale."
+        },
+        {
+          "heading": "What it does not cover",
+          "text": "Thirty days is per entry, not per year, and it does not permit work, study or long-term residence. If you intend to stay longer, or to work remotely while here in a way that raises tax or residence questions, that is outside what this entry permission covers. This site does not give immigration advice."
+        },
+        {
+          "heading": "Staying longer than 30 days",
+          "text": "Apply for an extension or a stay permit at the local public security bureau's exit-entry administration before your permitted stay expires. Applying after expiry turns a routine extension into an overstay. Bring your passport, accommodation proof — a hotel registration or a rental contract plus the landlord's registration — and your return ticket."
+        },
+        {
+          "heading": "Accommodation registration",
+          "text": "Foreign nationals must register their address with local police, usually within 24 hours of arrival. Hotels do this for you. If you are staying in a private rental or a friend's flat, you may need to go to the local police station with the landlord. Ask the landlord directly — this is a normal question here, not an awkward one."
+        },
+        {
+          "heading": "Checking before you travel",
+          "text": "Rules on permitted activities, extensions and registration are enforced at the point of entry and by local police, and they change. Check the National Immigration Administration website and your airline's document requirements shortly before departure. Treat any blog, including this one, as background rather than as authority."
+        },
+        {
+          "heading": "Who is on the list",
+          "text": "The unilateral visa-free scheme covers Ordinary passport holders from 49 countries, including most of Europe, Russia, the United Kingdom, Ireland, Japan, South Korea, Australia, New Zealand and a number of South American countries. The list is revised periodically — countries have been added over the past two years — so the authoritative check is the National Immigration Administration announcement for your nationality and your travel date, not a list reproduced on a travel site. This page states the position as of December 2026 and flags that it can change."
+        },
+        {
+          "heading": "How the 30 days are counted",
+          "text": "The permitted stay is counted from the day after entry, not from the hour you cross. Thirty days is a stay permit, not a visa, and it is granted at the border on arrival for eligible passports travelling for permitted purposes. It does not guarantee entry: an officer can still refuse, and may ask for proof of onward travel, an address in China, or evidence of funds. Having those ready on your phone costs nothing and avoids a long conversation at the counter."
+        },
+        {
+          "heading": "Working remotely while you are here",
+          "text": "Visa-free entry does not include work. The distinction that matters in practice is between working for a Chinese employer or Chinese clients — which requires the appropriate permit — and continuing to work for an employer abroad while you happen to be here, which is a grey area rather than a clearly permitted activity. This site does not give immigration advice and will not tell you it is fine. If remote work is the purpose of your trip, get a proper answer from the immigration authority or a licensed professional before you book."
+        },
+        {
+          "heading": "At the border desk",
+          "text": "Answer what you are asked, briefly and consistently: purpose is tourism or family visit, duration matches your ticket, address is the place you will actually sleep. Do not volunteer that you plan to work remotely. Do have the address in Chinese characters on your phone. If you are staying in a hotel, the hotel registers you; if you are staying in a private home, registration is the occupant's responsibility within 24 hours of arrival, and it is a legal requirement rather than a formality."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need a visa to visit for two weeks?",
+          "a": "If you hold an ordinary passport from one of the 49 covered countries, the unilateral visa-free arrangement allows up to 30 days for tourism, family visits, business or transit. Confirm your nationality against the current official list before booking."
+        },
+        {
+          "q": "Can I extend my stay in China?",
+          "a": "Yes, by applying at the local exit-entry administration before your permitted stay expires. Bring your passport, proof of accommodation and a return ticket. Do not wait until after expiry."
+        },
+        {
+          "q": "Can I work remotely while on visa-free entry?",
+          "a": "A visa-free entry does not permit work. Remote work, tax residence and digital-nomad arrangements are outside what this entry permission covers, and the rules are not settled. This site does not give immigration or tax advice."
+        },
+        {
+          "q": "Do I need proof of onward travel?",
+          "a": "It is not always asked for, but it can be. Have your return or onward ticket accessible, together with the address where you will be staying. Being able to show both quickly is the difference between a short exchange and a long one."
+        },
+        {
+          "q": "Can I leave and re-enter to reset the 30 days?",
+          "a": "There is no published rule permitting repeated re-entry to reset the stay, and border officers assess frequent back-to-back entries. Do not plan a long stay as a series of visa-free entries; use the proper stay permit instead."
+        },
+        {
+          "q": "Does this apply to Hong Kong, Macao and Taiwan residents?",
+          "a": "No. Those residents travel on their own permits under separate arrangements. This page is about foreign passports only."
+        }
+      ],
+      "related": [
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here"
+        },
+        {
+          "url": "/en/monthly-stay",
+          "label": "Staying a month or longer"
+        },
+        {
+          "url": "/en/clinic",
+          "label": "Seeing a doctor"
+        }
+      ],
+      "seoTitle": "China Visa-Free Entry: 30 Days"
+    },
+    {
+      "slug": "supermarket",
+      "title": "Groceries and daily supplies in Shiliyintan",
+      "h1": "Groceries and daily supplies: shops, markets, delivery",
+      "desc": "Where to buy food and household basics around Shiliyintan, how the wet market works, what delivery requires, and the label problem if you do not read Chinese.",
+      "sections": [
+        {
+          "heading": "The three tiers",
+          "text": "Inside the estate: convenience stores and small supermarkets for basics — water, bread, eggs, cleaning supplies, batteries. Nearby: a commercial street with slightly larger shops. A short ride out: the wet market in the nearest town, which is where the price and freshness advantage is. Plan your first shop around the third tier, not the first."
+        },
+        {
+          "heading": "How a wet market works",
+          "text": "Produce, meat, seafood and dry goods are separate stalls, each with its own scale and its own payment. Prices are quoted per jin (斤, 500 g) — not per kilogram. Ask for the price before pointing, and check the scale reads zero with nothing on it; both are normal, unremarkable habits here. Seafood is priced by weight and cleaned on request."
+        },
+        {
+          "heading": "Delivery",
+          "text": "Food delivery and grocery delivery both work, but they need a Chinese phone number and a Chinese app interface. Address entry is the hard part: choose the estate, then the cluster, then the building, and add a landmark in the notes. If the app cannot find your building, the note field is what saves the order."
+        },
+        {
+          "heading": "Reading labels",
+          "text": "Look for 生产日期 (production date) and 保质期 (shelf life) rather than an expiry date printed as such — you often have to calculate. 无糖 means no added sugar, not sugar-free in the strict sense. 进口 does not automatically mean better; it means imported. A translation app pointed at the label is genuinely useful here, and photographing the label before buying an unfamiliar product is worth the extra minute."
+        },
+        {
+          "heading": "What you may not find",
+          "text": "Speciality items from home — particular cheeses, cured meats, specific breads, gluten-free ranges — are unreliable outside Shenzhen. Stock up in the city, or accept substitution. This is a residential coastal area, not an expat neighbourhood with an import supermarket."
+        },
+        {
+          "heading": "Where to buy what",
+          "text": "Three tiers cover most needs. Convenience shops inside the estate handle water, snacks and emergencies at a premium. The commercial streets have small supermarkets for staples and household goods. For real produce and meat, the town market is cheaper and fresher, and it is where the everyday shopping actually happens. Imported goods — particular cheeses, specific cereals, foreign brands — are more reliably found in the larger supermarkets in the neighbouring districts or ordered online than in the estate itself."
+        },
+        {
+          "heading": "Water",
+          "text": "Tap water here is not drunk unboiled; residents buy bottled water or have large bottles delivered. The delivery model is straightforward: you buy a bottle and a deposit, and the shop delivers refills — the number is usually on the bottle or obtained from the shop where you bought it. Boiling tap water for tea and cooking is normal practice. This is not a water-quality warning, it is simply how households here operate."
+        },
+        {
+          "heading": "Hours, holidays and typhoon days",
+          "text": "Shops keep long hours by European standards, often past 21:00. The exception that catches visitors out is Chinese New Year, when small shops close for days and the town market thins out — stock up beforehand rather than on the day. During a typhoon, expect delivery to stop and shops to close as part of the local suspension measures; having two or three days of food and water at home is the practical precaution, not an overreaction."
+        },
+        {
+          "heading": "Two dates on every package",
+          "text": "Chinese packaging carries a production date (生产日期) and a shelf life (保质期), from which the expiry date (有效期至) is calculated. The production date is the one to look for on fresh items, because a short shelf life means a package produced weeks ago is close to its end even though no expiry date is printed prominently. Chilled items are worth checking carefully in summer, when a long power cut during a typhoon can affect stock."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is there a supermarket inside the estate?",
+          "a": "Convenience stores and small supermarkets for basics, plus a commercial street nearby. For a full weekly shop, the wet market in the nearest town gives better price and freshness."
+        },
+        {
+          "q": "Can I pay by card at the market?",
+          "a": "Usually not. Mobile payment or cash. Bring cash as a fallback if your foreign card is not linked."
+        },
+        {
+          "q": "Is delivery available?",
+          "a": "Yes, but it needs a Chinese phone number and Chinese-language apps, and the address must include cluster and building plus a landmark in the notes."
+        },
+        {
+          "q": "Is there Western food available?",
+          "a": "Basic Western items — bread, milk, pasta, some imported goods — are available in the larger supermarkets and online. Restaurants serving Western menus exist at the hotels and in the neighbouring districts. Do not expect a full import selection inside the estate."
+        },
+        {
+          "q": "Is there an import supermarket nearby?",
+          "a": "Not inside the estate. Larger supermarkets in Huiyang and Daya Bay carry more imported stock, and online grocery delivery covers a wider range than any single shop here."
+        },
+        {
+          "q": "Do shops close during Spring Festival?",
+          "a": "Small shops and market stalls commonly close for several days around the holiday. Large supermarkets stay open with reduced hours. Buy what you need a few days before, not on the eve."
+        }
+      ],
+      "related": [
+        {
+          "url": "/en/cash-pay",
+          "label": "Paying for things"
+        },
+        {
+          "url": "/en/monthly-stay",
+          "label": "Staying a month"
+        },
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here"
+        }
+      ],
+      "seoTitle": "Groceries in Shiliyintan"
+    },
+    {
+      "slug": "faq",
+      "title": "Frequently asked questions about Shiliyintan (Huizhou)",
+      "seoTitle": "Shiliyintan FAQ: Location & Stay",
+      "h1": "Frequently asked questions",
+      "desc": "Short answers about which Shiliyintan this is, whether it is an official site, 30-day visa-free entry, getting from Shenzhen, monthly rent and seeing a doctor.",
+      "sections": [
+        {
+          "heading": "Which Shiliyintan?",
+          "text": "This site covers Shiliyintan (Country Garden Shiliyintan) at Yapojiao, Renshan, Huidong County, Huizhou, Guangdong. It is a large coastal residential community on the Ranping Peninsula. It is not the Poly Shili Silver Beach / Shili Yintan on Hailing Island, Yangjiang, which is a separate destination about 200 km to the southwest."
+        },
+        {
+          "heading": "How we keep answers checkable",
+          "text": "Every figure carries a check date and a source type. Where there is no public price monitoring or official timetable, the page says so instead of printing an estimate. Official notices from the Central Meteorological Administration, Guangdong Weather, Huidong County and the National Immigration Administration prevail on the day."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which Shiliyintan does this website cover?",
+          "a": "Shiliyintan (Country Garden Shiliyintan) at Yapojiao, Renshan, Huidong County, Huizhou, Guangdong — the residential community on the Ranping Peninsula. Not the Poly Shili Silver Beach on Hailing Island, Yangjiang."
+        },
+        {
+          "q": "Is this an official website of Country Garden or the property management?",
+          "a": "Official notices come from the developer, the property management company and Huidong County government. For the similarly named beach in Yangjiang, see the first answer on the FAQ page."
+        },
+        {
+          "q": "How long can citizens of visa-free countries stay?",
+          "a": "Under China's unilateral visa-free policy, eligible nationals may stay up to 30 days for tourism, family visits, business or transit. The country list and end date change; check the National Immigration Administration before travel."
+        },
+        {
+          "q": "How do I get here from Shenzhen or Hong Kong?",
+          "a": "Common routes are the coastal bus / shuttle services, high-speed rail to Huidongnan or Huidong station plus a local taxi, or driving. Timetables and fares change; see the Getting here page and confirm on the day."
+        },
+        {
+          "q": "Can I rent for one month?",
+          "a": "Yes, seasonal and monthly rentals exist, mostly through local agencies and owner listings. Listed prices are asking prices, not confirmed transaction prices; check deposit, utilities, property-fee responsibility and cancellation terms before paying."
+        },
+        {
+          "q": "Where do foreigners see a doctor?",
+          "a": "Community clinics handle minor issues; the nearest tertiary hospitals are in Huidong and Shenzhen. Bring your passport, check whether the hospital has a foreigner service desk, and confirm payment methods at reception."
+        }
+      ],
+      "related": [
+        {
+          "url": "/en/",
+          "label": "English home"
+        },
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here"
+        },
+        {
+          "url": "/en/visa-free",
+          "label": "Visa-free entry"
+        }
+      ]
+    },
+    {
+      "slug": "booking",
+      "title": "Booking stays, transport tickets and restaurants",
+      "h1": "Where to book: stays, tickets and dining",
+      "desc": "Official and common channels for booking a night in Shiliyintan, buying coach or train tickets, entering Haiguiwan and finding restaurants — with separate per-night and per-month price bands, sources and check dates.",
+      "seoTitle": "Booking & ticket channels in Shiliyintan",
+      "sections": [
+        {
+          "heading": "Two different price units",
+          "text": "Short-stay hotel apartments are quoted per night; long-term whole-unit rentals are quoted per month. They are not interchangeable. An ordinary 2-star or economy hotel apartment commonly lists at 130–300 yuan per night on weekdays (Ctrip / Trip.com checked 2027-01-02); sea-view suites, public holidays and higher-star hotels cost more — the five-star Phoenix Hotel starts around 407 yuan. Long-term rentals are listed by unit type: roughly 750–1,200 yuan/month for one bedroom, 800–1,600 for two bedrooms and 1,000–3,000 for three bedrooms (Anjuke / 58 listings sampled Oct 2026–Jan 2027; most include property management fees, two months deposit plus one month advance, 6–12 month lease, utilities and parking extra). Listing prices are asking prices, not signed rents."
+        },
+        {
+          "heading": "Getting here: coach and rail",
+          "text": "The community coach (commonly 25 yuan per trip to Luohu Qiaoshe, Huangbeiling or Liantang border checkpoint) is booked in WeChat through the \"Jingqiao Bus\" (京侨巴士) mini programme; Didi also has a \"Station Bus\" entry. A separate coach line runs from Shenzhen Luohu Bus Terminal to Shiliyintan, listed at about 35 yuan per trip on 2026-12-22, booked through the \"Shenzhen Coach\" (深圳汽车客运) mini programme or account (terminal 0755-82327855). Rail tickets use the official 12306 site (https://www.12306.cn/)."
+        },
+        {
+          "heading": "Haiguiwan tickets and holiday car permits",
+          "text": "Haiguiwan is at Shuangyuewan, not Shiliyintan; the beach in front of Shiliyintan itself has no entrance ticket. Haiguiwan adult admission is publicly listed at 30 yuan, or 25 yuan on statutory holidays, booked through the \"Huizhou Haiguiwan\" (惠州海龟湾) WeChat account (ticketing 0752-8569913). On statutory holidays, cars of seven seats or fewer entering the Haiguiwan area need a reservation permit via the \"Huidong Shunxinyou\" (惠东顺心游) mini programme; the official shuttle within the controlled zone is 5 yuan per ride (traffic hotline 0752-8562886)."
+        },
+        {
+          "heading": "Dining and seafood",
+          "text": "Restaurants and seafood markets sit along the commercial streets, Yapojiao market and Renshan town. In map apps, search \"十里银滩 餐饮\" or \"亚婆角 海鲜\". Seafood is priced per jin (500 g), not per kilogram; ask the unit price before weighing and ask the processing fee separately at a cook-shop."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is 500–1,000 yuan a night normal here?",
+          "a": "No. Ordinary 2-star and economy hotel apartments commonly list around 130–300 yuan per night on weekdays; 500–1,000 is typically a large sea-view suite, a holiday date, or a higher-star property. Always check the exact date and room type."
+        },
+        {
+          "q": "Can I pay by card when I arrive?",
+          "a": "Most hotels and larger restaurants accept Alipay or WeChat Pay linked to an international card, but small stalls and market vendors may be cash-only. See the paying page for details."
+        }
+      ],
+      "related": [
+        {
+          "url": "/en/monthly-stay",
+          "label": "Renting by the month"
+        },
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here"
+        },
+        {
+          "url": "/en/supermarket",
+          "label": "Groceries & supplies"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-10",
+      "title": "Every page rewritten from outline to working detail",
+      "note": "The six pages went live the day before as outlines — around 300 words each. That was not enough to answer the questions people actually arrive with, so each page now carries the procedure as well as the answer: how a hospital visit is billed, what a deposit covers, what a border officer asks for. Word count roughly doubled; the answers did not get vaguer."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "A note on what this site will not do",
+      "note": "No bookings, no payment collection, no referral fees, no immigration or medical advice. Where something is uncertain — the visa-free list, the grey area around remote work, whether a foreign card will work in a given shop — the page says it is uncertain instead of choosing a convenient answer."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Six English pages published under shiliyintan.cn/en/",
+      "note": "Arrival, monthly stays, payment and SIM cards, medical care, visa-free entry, groceries. Written for a foreign visitor's sequence of decisions rather than translated from Chinese, because most of the Chinese content assumes you live here."
+    }
+  ],
+  "nextUp": [
+    {
+      "title": "Beaches: which stretches, safety flags, jellyfish and red-tide season",
+      "plannedFor": "2027-01",
+      "why": "The most asked practical question that the site does not yet answer: where to swim, when it is unsafe, and how the warning system actually reaches you."
+    },
+    {
+      "title": "Getting around inside the area without a car",
+      "plannedFor": "2027-01",
+      "why": "Internal buses, ride-hailing, e-bikes and the practical distances between clusters. Arrival gets you to the estate; this gets you around it."
+    },
+    {
+      "title": "A month of living costs, itemised",
+      "plannedFor": "2027-02",
+      "why": "Utilities, water delivery, transport and food, with the seasonal swing stated rather than averaged away."
+    },
+    {
+      "title": "Chinese New Year: what closes and what to plan around",
+      "plannedFor": "2027-02",
+      "why": "The one period where the normal advice stops working — shops, transport and the market all change for about a week."
+    }
+  ]
+}
