@@ -218,7 +218,7 @@ def index_page(pages, updated, updates=None, next_up=None):
     canonical = BASE + '/en/'
     desc = ('Independent English guide to Shiliyintan (Country Garden Silver Beach, '
             'Huidong, Huizhou), distinct from Poly Shili Silver Beach in Yangjiang. '
-            'Arrival, stays, payment and medical care.')
+            'Arrival, stays, prices, fees, weather, typhoons, coastline and local living.')
     cards = '\n'.join(
         '    <div class="qa">\n      <h3><a href="/en/%s">%s</a></h3>\n      <p>%s</p>\n    </div>'
         % (p['slug'], esc(p['title']), esc(p['desc'])) for p in pages)
@@ -252,8 +252,10 @@ def index_page(pages, updated, updates=None, next_up=None):
          'Eligible nationals may stay up to 30 days under China\'s unilateral visa-free policy. '
          'The country list and expiry date change — check the National Immigration Administration before travel.'),
         ('What does this site cover in English?',
-         'Getting from Shenzhen or Hong Kong, monthly rentals, paying in China, seeing a doctor, '
-         'visa-free entry, groceries and short answers in the FAQ — written for a foreign visitor\'s sequence of decisions.'),
+         'The full English fact library: arrival, crossings, monthly rentals, nightly stays, '
+         'property prices and fees, parking, living costs, weather and typhoons, seafood markets, '
+         'coastline and attractions, and healthcare — 24 pages written independently in English '
+         'with the same sources and figures as the Chinese site.'),
     ]
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'en',
               'mainEntity': [{'@type': 'Question', 'name': q,
@@ -275,7 +277,7 @@ def index_page(pages, updated, updates=None, next_up=None):
     html += '''<section class="g-hero">
   <div class="wrap">
     <p class="kicker">English</p>
-    <h1>Shiliyintan in English: what you need in the first week</h1>
+    <h1>Shiliyintan in English: the complete fact library</h1>
     <p class="meta">Checked {upd} · {n} pages · Sources and dates listed on every page</p>
   </div>
 {motif}
@@ -286,10 +288,9 @@ def index_page(pages, updated, updates=None, next_up=None):
     (Country Garden Shiliyintan) at Yapojiao, Renshan, Huidong County, Huizhou, Guangdong
     — the coastal residential community on the Ranping Peninsula. It is
     <b>not</b> the Poly Shili Silver Beach / Shi Li Yin Tan on Hailing Island, Yangjiang.
-    These pages are written in English rather than translated, following a foreign
-    visitor's sequence of decisions. The Chinese site is far more detailed; it covers
-    things that assume you live here year-round.</div>
-    <h2>Common questions</h2>
+    These pages are written in English rather than machine-translated, with the same
+    verifiable sources and figures as the Chinese site. The Chinese section remains
+    larger and carries more phase-level detail for year-round residents.</div>
 {faq}
     <h2>Pages</h2>
 {cards}
@@ -297,8 +298,8 @@ def index_page(pages, updated, updates=None, next_up=None):
 {next_html}
     <h2>Primary sources we check against</h2>
     <p class="disclaimer">Official notices prevail on the day: {sources}.</p>
-    <p class="lang">This is the English section. The Chinese site — far larger, and written for
-    people who live here — starts at <a href="/">shiliyintan.cn</a>.</p>
+    <p class="lang">This is the English fact library. The Chinese section — with more phase-level
+    detail for year-round residents — starts at <a href="/">shiliyintan.cn</a>.</p>
   </div>
 </main>
 '''.format(upd=updated, n=len(pages), cards=cards, note=esc(NOTE),

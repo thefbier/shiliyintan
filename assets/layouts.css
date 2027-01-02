@@ -316,3 +316,15 @@ body.ly-en .lead{border-left:3px solid var(--accent);box-shadow:none;background:
   .tbl,.wx-table,table{font-size:12.5px}
   .tbl th,.tbl td,.wx-table th,.wx-table td,table th,table td{padding:7px 7px}
 }
+
+/* EN FULL LIBRARY:NAV:START — 24 页英文导航在桌面端分行显示，避免单行裁切 */
+@media(min-width:821px){
+  body.ly-en .site-header,body.ly-en .header-inner{height:auto;min-height:68px}
+  body.ly-en .header-inner{flex-wrap:wrap;padding:6px 0 8px;gap:2px 16px}
+  body.ly-en .nav{flex-wrap:wrap;gap:2px 10px;font-size:12px;line-height:1.35}
+  body.ly-en .nav-seg{padding-top:12px}
+  body.ly-en .nav-seg::after{top:1px}
+  body.ly-en .nav a{padding:2px 0;border-bottom-width:1px}
+  body.ly-en .nav-grouped>a.switch{margin-left:auto}
+}
+/* EN FULL LIBRARY:NAV:END */

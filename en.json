@@ -5,7 +5,7 @@
     "note": "English pages are written for a foreign-resident / foreign-visitor journey, not translated from the Chinese pages. Facts are kept consistent with the Chinese source; where a fact is uncertain it is stated as such instead of being filled in.",
     "policy": "The site is resident-run and not affiliated with the developer (Country Garden / Biguiyuan) or the property management company. No booking, no payment collection, no referral fees.",
     "checkedOn": "2027-01-02",
-    "depth": "Seven pages, three tiers of detail: quick answer, practical procedure, and the traps. Expanded 2026-12-10 from an outline to operational content; 2026-12-24 added an independent FAQ page and explicit disambiguation from the similarly named beach in Yangjiang. Facts kept in line with the Chinese source.",
+    "depth": "Full English fact library aligned with the Chinese source: arrival, stays, payment, healthcare, prices, weather, typhoons, property fees, parking, coastline and local living. Written independently in English, never machine-translated; shared numbers are kept consistent with the Chinese pages.",
     "revisionPolicy": "These pages are checked and revised on a monthly cycle, with the check date printed at the top of every page. Content that changes with the season — timetables, prices, ferry and park arrangements — is treated as perishable: where a figure cannot be verified on the day, the page says so rather than carrying a stale number. Facts that conflict with the Chinese pages are a bug, and the Chinese page is the source of record."
   },
   "pages": [
@@ -13,7 +13,7 @@
       "slug": "getting-here",
       "title": "Getting to Shiliyintan from Hong Kong or Shenzhen",
       "h1": "Getting here: Hong Kong and Shenzhen to Shiliyintan",
-      "desc": "How to reach Shiliyintan (Boluo Peninsula, Huidong, Huizhou) from Hong Kong, Shenzhen city, Shenzhen airport and the high-speed rail network. Distances, coach options and the station-name trap.",
+      "desc": "How to reach Shiliyintan (Ranping Peninsula, Huidong, Huizhou) from Hong Kong, Shenzhen city, Shenzhen airport and the high-speed rail network. Distances, coach options and the station-name trap.",
       "sections": [
         {
           "heading": "Where it actually is",
@@ -630,6 +630,922 @@
         {
           "url": "/en/supermarket",
           "label": "Groceries & supplies"
+        }
+      ]
+    },
+    {
+      "slug": "location",
+      "title": "Where is Shiliyintan? Huizhou, Huidong, Renshan, Yapojiao",
+      "h1": "Where is Shiliyintan? Address, distances and the Yangjiang mix-up",
+      "desc": "Shiliyintan (Country Garden Shiliyintan) is at Yapojiao, Renshan Town, Huidong County, Huizhou, Guangdong — not the similarly named beach on Hailing Island in Yangjiang. Administrative address, coordinates and distances to Shenzhen, Guangzhou and Hong Kong.",
+      "seoTitle": "Where is Shiliyintan",
+      "sections": [
+        {
+          "heading": "The exact address",
+          "text": "Shiliyintan — full project name Country Garden Shiliyintan (碧桂园十里银滩) — sits on the coast at Yapojiao, Renshan Town, Huidong County, Huizhou, Guangdong. The administrative chain is Guangdong Province → Huizhou City → Huidong County → Renshan Town → Yapojiao (also written 阿婆角 locally, the same place). It is a large coastal residential and holiday development, not an island and not an administrative district of its own. A map POI checked on 2026-12-29 gives coordinates 22.788461, 114.713643. For deliveries, ride-hailing or emergency services, write the full address: 广东省惠州市惠东县稔山镇亚婆角碧桂园十里银滩 X 期 X 栋 (phase and building number included). The estate is made up of separately named phases and clusters, so \"Shiliyintan\" alone often sends drivers or couriers to the wrong gate."
+        },
+        {
+          "heading": "Two places called Shiliyintan — do not confuse them",
+          "text": "Guangdong has two beaches called Shiliyintan. This site covers the Country Garden development at Yapojiao in Huidong, Huizhou, first launched in 2011, on the Ranping Peninsula west of Xunliao Bay and Shuangyuewan. The other is Poly Shili Silver Beach on the eastern side of Hailing Island in Yangjiang, near the Guangdong Marine Silk Road Museum (Nanhai I shipwreck). They are in different cities, separated by most of the southern Pearl River Delta. Mixing them up produces concrete errors: parking guides quoting Yangjiang rates, house-price averages blending both cities, and maps or hotel bookings that take you to the wrong province-level destination. Prefix \"Huidong\" (惠东) whenever you search, navigate or send a location, and for high-speed rail check that the ticket says Huidong South (惠东南), not Huidong Station (惠东站) — they serve different directions."
+        },
+        {
+          "heading": "Distances by car",
+          "text": "Tencent Maps route planning checked 2026-12-29 puts central Shenzhen (Futian) at roughly 93–104 km and 90–105 minutes by car, mostly via the S30 Huizhou–Shenzhen Coastal Expressway. Allow at least another 30 minutes on public holidays around Dameisha and Xiaojingwan, where the coastal road regularly backs up. Central Guangzhou is about 203–230 km and 2.5–3 hours. These are normal-traffic route estimates, not official survey figures, and exclude stops, congestion and border-crossing time."
+        },
+        {
+          "heading": "Without a car",
+          "text": "The community coach is the everyday link to Shenzhen: common fare 25 yuan per trip, running to Liantang Port, Huangbeiling, Luohu bus station and Qiaoshe North on the timetable effective from 2026-07-10 (first departure 5:50, last 19:10 outbound; 8:40–21:00 inbound). Luohu Coach Terminal also operates a separate scheduled service to Shiliyintan at about 35 yuan per trip, roughly 1 hour 43 minutes, listed on the third-party ticketing platform Chuxing365 on 2026-12-22. For rail, note the two stations: Huidong South (惠东南, on the Xiamen–Shenzhen line, towards Shenzhen) and Huidong Station (惠东, on the Guangzhou–Shanwei line, towards Guangzhou); neither is at the estate, so add a local transfer. See Getting here and the community coach page for current booking channels."
+        },
+        {
+          "heading": "Neighbours on the coast",
+          "text": "Xiaojingwan lies immediately to the west, with Daya Bay and Shenzhen beyond it. To the east along the Ranping Peninsula are Xunliao Bay, Pinghai Old Town, Shuangyuewan and the Huidong Port Sea Turtle Bay. Huidong County government sits in Pingshan Subdistrict to the north-west, where county hospitals and government offices are located — allow half a day for county errands. The landline area code is 0752. Xunliao and Gangkou are tourism-development management committees under Pinghai Town in the county's official structure, not separate cities or districts."
+        },
+        {
+          "heading": "What the location means day to day",
+          "text": "The coastal climate brings typhoons mainly from June to October, peaking in July–September, and salt air that accelerates corrosion on metal fittings. The nearest tertiary (Grade A) hospital is roughly 20–30 km away, so emergency planning matters. Conversely, the beach and coastal greenway are free and open at all hours, and the cheap, large supply of long-term and short-stay housing is a direct result of the estate's scale and distance from Shenzhen's job centres."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which city and county is Shiliyintan in?",
+          "a": "Yapojiao, Renshan Town, Huidong County, Huizhou, Guangdong (广东省惠州市惠东县稔山镇亚婆角). It is not in Yangjiang — that is a different beach with the same name on Hailing Island."
+        },
+        {
+          "q": "Is Shiliyintan the same as Shuangyuewan or Xunliao Bay?",
+          "a": "No. All three are on Huidong's Ranping Peninsula and can be combined into a two-day drive, but they are separate places with different facilities. Shiliyintan is a residential community with a commuter coach to Shenzhen; Shuangyuewan and Xunliao Bay are more visitor-oriented."
+        },
+        {
+          "q": "How far is Shiliyintan from Shenzhen?",
+          "a": "About 93–104 km and 90–105 minutes by car to central Shenzhen in normal traffic (Tencent Maps, 2026-12-29), or 25 yuan by community coach. Public holidays can add 30 minutes or more on the coastal expressway."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/zai-na",
+          "label": "中文版：十里银滩在哪里"
+        },
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here from Shenzhen or Hong Kong"
+        },
+        {
+          "url": "/en/three-bays",
+          "label": "Shiliyintan, Shuangyuewan and Xunliao Bay"
+        }
+      ]
+    },
+    {
+      "slug": "property-prices",
+      "title": "Shiliyintan property prices by phase (2026-12 asking prices)",
+      "h1": "Property prices in Shiliyintan: why one \"average\" hides a threefold spread",
+      "desc": "Published asking prices for Shiliyintan in December 2026, broken down by cluster: ordinary high-rise phases around 3,200–6,900 yuan per square metre, Victoria Peninsula about 9,000, villas 15,000–25,000. Asking prices, not transaction prices; sources and dates stated.",
+      "seoTitle": "Shiliyintan Property Prices",
+      "sections": [
+        {
+          "heading": "Short answer: the range, the unit and the date",
+          "text": "All figures below are public listing or platform-computed averages retrieved on 2026-12-22 from Anjuke, 58.com, Beike and Xingfuli. They are asking-price (挂牌) figures, not signed transaction prices, not appraisals and not offers. One number cannot describe the estate: most ordinary high-rise clusters fall around 3,200–6,900 yuan per square metre, Victoria Peninsula (维港半岛) around 9,000 yuan/㎡, and villas roughly 15,000–25,000 yuan/㎡. Always state the platform, the month and whether the figure is an asking price before quoting an \"average Shiliyintan price\"."
+        },
+        {
+          "heading": "Why four different averages appear for the same estate",
+          "text": "In December 2026, 58.com showed 4,960 yuan/㎡ (its own monthly series from January to December repeated the same 4,960, so it is clearly not updated monthly); Anjuke's community page showed 5,000 yuan/㎡ while another Anjuke entry showed 6,564; Xingfuli's 7–13 December weekly report showed 15,085 yuan/㎡ across 208 listings. That is a threefold spread for one postcode. The reasons are visible in the sources: different sample pools (Xingfuli admits its asking-price average is weak when listing volume is low and its sample includes 11,000–29,000 yuan/㎡ units), listings versus signed deals (Xingfuli's \"transaction\" column showed no data), wide differences between early clusters and premium or villa products, and different cache dates across pages of the same platform."
+        },
+        {
+          "heading": "Asking prices by cluster, December 2026",
+          "text": "3,100–3,400 yuan/㎡: Shanlinhai South 3,168–3,173 and North 3,205 (58.com's series shows a slow full-year decline from 3,573 in January), Haiyuntian 3,278 (Anjuke 3,305), Shuilantian about 3,324 (Anjuke). 4,200–4,900 yuan/㎡: Yinghai 4,233 (Anjuke 4,284), Haiyuewan about 4,221–4,227, Haiyiwand South 4,851 (Anjuke 4,885, +0.72% month on month). 5,800–6,900 yuan/㎡: Weigangwan 5,800 (58.com, flat across the year, completed 2023), Guanshanhai about 6,160–6,930 (58.com 6,267, -5.32% month on month; Anjuke November 6,928, -11.19%), Langqinwan 6,528 (Anjuke, +1.9% month on month, -18.41% year on year). Aiqinhai showed 6,710 on an Anjuke listing page with no data date, so treat it as a lead only. Victoria Peninsula is around 9,000 and villas 15,000–25,000 yuan/㎡."
+        },
+        {
+          "heading": "About the \"180,000 yuan two-bedroom\" stories",
+          "text": "Public platforms did show a 78.51 ㎡ two-bedroom listed at 201,000 yuan in Haiyiwand South (about 2,561 yuan/㎡) in December 2026, so listings close to 180,000–200,000 yuan do exist. That is not the general market. Such prices typically attach to urgent sales, low floors, older fit-outs, non-sea-facing positions or unusual title conditions. No specific 180,000 yuan listing was verified, so the figure is recorded as unverified rather than asserted. Before acting on a very low price, check four things: whether it is genuinely on sale, whether it is the owner's sole qualifying residence (满五唯一), whether there is a mortgage or court freeze, and whether property fees or taxes are in arrears."
+        },
+        {
+          "heading": "How to check a price yourself",
+          "text": "Search by cluster name as well as \"Country Garden Shiliyintan\", because platform averages mix clusters. Compare at least two platforms on the same day, record the screenshot date, and distinguish 挂牌价 (asking price) from 成交价 (signed price) — public portals rarely publish signed prices for this estate. For a purchase decision, the decisive checks are title, mortgage and seizure status, the actual community fee schedule, and what similar units in the same cluster recently sold for, none of which can be settled from a portal average."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the average property price in Shiliyintan?",
+          "a": "In December 2026, asking-price averages varied by platform from 4,960 to 15,085 yuan/㎡ because of different samples and clusters. By cluster, most ordinary high-rise phases are around 3,200–6,900 yuan/㎡, Victoria Peninsula about 9,000, and villas 15,000–25,000 yuan/㎡. These are asking prices, not signed transaction prices."
+        },
+        {
+          "q": "Is a two-bedroom apartment for 180,000 yuan real?",
+          "a": "Listings near 180,000–200,000 yuan have appeared (for example a 78.51 ㎡ two-bedroom at 201,000 yuan in Haiyiwand South), usually tied to urgent sales, low floors or special conditions. No specific 180,000 yuan unit was verified; it is not a general market price."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/fangjia",
+          "label": "中文版：十里银滩房价多少"
+        },
+        {
+          "url": "/en/property-fees",
+          "label": "Property management fees"
+        },
+        {
+          "url": "/en/buying",
+          "label": "Is buying here sensible?"
+        }
+      ]
+    },
+    {
+      "slug": "coach",
+      "title": "Shiliyintan community coach and bus to Shenzhen",
+      "h1": "The community coach: timetable, fare and where it actually goes",
+      "desc": "The community coach (楼巴) is the everyday transport link between Shiliyintan and Shenzhen: common fare 25 yuan per trip, outbound 5:50–19:10 and inbound 8:40–21:00 on the timetable from 2026-07-10, plus the separate Luohu Coach Terminal service at about 35 yuan.",
+      "seoTitle": "Shiliyintan Coach to Shenzhen",
+      "sections": [
+        {
+          "heading": "The timetable in force from 2026-07-10",
+          "text": "Outbound from Shiliyintan to Shenzhen, the first departure is 5:50 and the last 19:10; inbound from 8:40 to 21:00. Common fare is 25 yuan per trip. Destinations include Liantang Port, Huangbeiling metro station and Luohu Qiaoshe, with other Shenzhen drop-offs. Timetables change with season and demand, so check the booking page the day before rather than relying on a saved schedule."
+        },
+        {
+          "heading": "The other scheduled bus: Luohu Coach Terminal",
+          "text": "Separately from the community coach, Luohu Coach Terminal (深圳罗湖汽车客运站) runs a scheduled service to Shiliyintan. A Chuxing365 check on 2026-12-22 showed 35 yuan per trip, seven departures daily from 09:35 to 19:30, about 1 hour 43 minutes. This is a different operator and a different timetable; confirm departure times and fare at the terminal on the day."
+        },
+        {
+          "heading": "Where to buy the ticket",
+          "text": "Tickets for the community coach are sold through the Jingqiao Bus (京侨巴士) WeChat mini-program, with a DiDi \"Station Bus\" (站点巴士) entry also listed, or by rechargeable card. Pick-up points and departures are shown on the booking page on the day. There is no verified English-language booking site or direct web link for the mini-program; do not use unofficial links claiming to sell tickets."
+        },
+        {
+          "heading": "Holiday crowding and the destination trap",
+          "text": "Coaches regularly fill up on public holidays, so book a day ahead. Crucially, services to the border crossings and services to central Shenzhen are not the same route — confirm the terminus before boarding, or you may end up at a port when you wanted a metro station, or the reverse. The drop-off inside the estate is a fixed point, not your building, so allow a short walk or local ride to your cluster."
+        },
+        {
+          "heading": "Driving and rail as alternatives",
+          "text": "Driving to central Shenzhen takes about 1.5–2 hours normally, but 3–4 hours on holidays on the coastal expressway. High-speed rail runs via Huidong South (惠东南, towards Shenzhen) or Huidong Station (惠东, towards Guangzhou), followed by a taxi for the last leg. The planned Shenzhen–Huizhou and Shenzhen–Daya Bay intercity extensions to the Ranping Peninsula are still at planning stage; do not base a purchase decision on an unbuilt line."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is the community coach from Shiliyintan to Shenzhen?",
+          "a": "The common fare is 25 yuan per trip (Jingqiao Bus mini-program). The separate Luohu Coach Terminal service was listed at 35 yuan per trip on 2026-12-22. Check the booking page for the day's price."
+        },
+        {
+          "q": "Does the coach go to Liantang Port?",
+          "a": "Yes. Liantang Port is one of the listed destinations, along with Huangbeiling and Luohu Qiaoshe. Check the terminus on the booking page before boarding, because cross-border and city-centre runs are different services."
+        },
+        {
+          "q": "Can I buy a ticket online in English?",
+          "a": "No verified English-language ticket site was found. Tickets are sold through Chinese WeChat mini-programs (Jingqiao Bus) or on site; set up WeChat Pay before you need to travel."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/banche",
+          "label": "中文版：十里银滩到深圳的大巴"
+        },
+        {
+          "url": "/wenda/banche-piao",
+          "label": "中文版：楼巴票价与买票"
+        },
+        {
+          "url": "/yuding",
+          "label": "中文版：订票、订房与找店入口"
+        }
+      ]
+    },
+    {
+      "slug": "typhoon",
+      "title": "Typhoon season in Shiliyintan: five stops, shelters and practical prep",
+      "h1": "Typhoon season: how the \"five stops\" work and what to do before landfall",
+      "desc": "In Huidong, typhoons mainly affect the coast from June to October, most densely in July–September. How the staged \"five stops\" (work, production, classes, business, transport) are ordered, what to prepare in a high-rise apartment, and where official shelter information is published.",
+      "seoTitle": "Shiliyintan Typhoon Season",
+      "sections": [
+        {
+          "heading": "What \"five stops\" means, and why it comes in stages",
+          "text": "\"Five stops\" (五停) means suspension of work, production, classes, business and transport, issued in stages by the Huidong County Flood, Drought and Wind Disaster Command rather than all at once. During Typhoon Wipha, which made landfall at Pinghai, Huidong in July 2026, the county activated Level I wind response at 09:00 on 25 July and imposed the five stops together: schools stopped immediately; from 12:00 all industries stopped work and markets and malls closed; from 14:00 food deliveries and couriers stopped accepting orders, riders left the road, and all vehicles except emergency, command and rescue vehicles were barred from roads. Under the Huizhou \"five stops\" guidance, when a Level III or higher flood or wind response begins, sector authorities assess whether to apply the stops in advance; coastal bathing beaches, scenic spots, parks and amusement facilities must close once a blue or higher typhoon warning is in force."
+        },
+        {
+          "heading": "Seven things to do before a typhoon arrives",
+          "text": "1) Clear the balcony: bring in plant pots, drying poles, folding tables and chairs and mops. Falling objects from high floors are the main source of typhoon casualties, and they hit someone else. 2) Close windows fully and engage sliding-window restrictors; tape helps reduce glass splintering but is not wind protection — the frame and latch are. 3) Store water in the bath, buckets and bottles, as supply often fails. 4) Keep three days of food and water, common medicines, a torch, a charged power bank and some cash — QR payments fail during an outage. 5) Do not park in the underground garage (first to flood), under trees, billboards or temporary hoardings. 6) Shut the main gas valve and unplug unnecessary appliances. 7) Save the property duty number and power-repair number in your phone contacts, not only in WeChat."
+        },
+        {
+          "heading": "Coping with power and water cuts",
+          "text": "Keep the fridge closed as much as possible during an outage; a closed fridge holds its temperature for several hours. If lifts stop, never climb out through a stairwell window. If you cook with gas, ventilate the room; never use charcoal indoors. Prioritise stored water for drinking and flushing; when water returns, let it run a few minutes before use if it looks cloudy. Mobile base stations may lose power, and SMS often gets through when voice calls fail — send a short text with your status first. If trapped in a lift, press the alarm and call 119; do not force the doors."
+        },
+        {
+          "heading": "Shelters and official information — not WeChat rumours",
+          "text": "The Huidong County Emergency Management Bureau publishes and opens designated shelters before a typhoon; during Typhoon Wipha in July 2026, 34 shelters were opened. The count and locations change with each storm, so use the official notice for that storm, not a forwarded screenshot. Emergency numbers: 110 (police), 119 (fire and rescue), 120 (ambulance). Authoritative channels are the Huidong County government website, Huidong Fabu (惠东发布), the Central Meteorological Observatory and Guangdong Weather. Do not forward \"inside information\" or \"a reservoir is about to release water\" screenshots that have not been confirmed by an official account."
+        },
+        {
+          "heading": "Four things never to do",
+          "text": "Never go to the beach or rocks to watch waves or take photos: storm surge plus large waves sweep people off rocks and rescue is nearly impossible. Never drive through flooded bridges, culverts or low-lying roads — you cannot judge depth and a stalled car traps you. Never stand by glass windows or open them \"for air\". And never go outside when the wind suddenly stops during the typhoon eye: the return wind is often stronger and reverses direction, turning the previously sheltered side into the windward side. Check the official bulletin first."
+        },
+        {
+          "heading": "After the storm: check the apartment",
+          "text": "Inspect four things: window frames and wall joints for water ingress (salt air plus rain enters here first), walls for salt efflorescence or peeling paint, air-conditioner brackets and balcony railings for corrosion or looseness, and door and window hardware for sticking. Do not switch on appliances that got wet — dry them and have an electrician check them. When walking through floodwater, stay away from street lamps, transformer boxes and exposed cables. If a car stalls in water, do not restart the engine: a second ignition usually destroys the engine and may void insurance."
+        }
+      ],
+      "faq": [
+        {
+          "q": "When is typhoon season in Huidong?",
+          "a": "Typically June to October, with July–September the densest period. Huidong's public planning documents describe roughly 3–4 typhoons of force 8–10 (up to 12) affecting the area in a typical year, and 2024 saw four tropical cyclones. \"Season\" is a probability, not a daily event; warnings and orders are set per storm."
+        },
+        {
+          "q": "What does \"five stops\" mean?",
+          "a": "Suspension of work, production, classes, business and transport (停工、停产、停课、停业、停运), issued in stages by the Huidong County flood and wind command according to the warning level. Coastal beaches, parks and attractions must close from a blue typhoon warning upward."
+        },
+        {
+          "q": "Where can I find official shelter locations?",
+          "a": "From the Huidong County Emergency Management Bureau and the Huidong County government website / Huidong Fabu for that specific storm. The number and addresses change each time — 34 shelters were opened during Typhoon Wipha in July 2026 — so do not rely on a list from a previous year."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/taifeng",
+          "label": "中文版：十里银滩台风季"
+        },
+        {
+          "url": "/en/weather",
+          "label": "Weather and the best months to visit"
+        },
+        {
+          "url": "/en/salt-air",
+          "label": "Salt-air corrosion and maintenance"
+        }
+      ]
+    },
+    {
+      "slug": "weather",
+      "title": "Shiliyintan weather and the best months of the year",
+      "h1": "Weather in Shiliyintan: the comfortable months, humid days and typhoon season",
+      "desc": "Climate averages for the Huidong coast: October to early December and late March to April are the most comfortable windows; February–March brings hui Nan Tian humidity; June–October is typhoon season. Monthly temperature and rainfall figures with their source and limits.",
+      "seoTitle": "Shiliyintan Best Months",
+      "sections": [
+        {
+          "heading": "The short answer on timing",
+          "text": "Based on Huidong County planning figures and long-term climate normals from nearby Huiyang station, two windows are most comfortable: mid-October to early December (rainy season over, humidity down, daily averages 20–29℃), and late March to April (warm without extreme heat, though watch for damp days and fog). July and August are the hottest, with Huiyang normals of 32.7–32.9℃ daily high and 25.4–25.5℃ low. June to October is the typhoon-influenced period, densest in July–September. These are climate averages, not a forecast or an official ranking for any single year."
+        },
+        {
+          "heading": "Monthly climate normals",
+          "text": "Huiyang station normals (checked 2026-12-15; monthly average high/low in ℃, rainfall in mm): Jan 19.0/10.7, 34.4; Feb 19.6/12.1, 64.0; Mar 22.2/15.0, 95.8; Apr 26.3/19.5, 186.4; May 29.6/22.8, 227.1; Jun 31.6/24.9, 348.9; Jul 32.9/25.5, 256.1; Aug 32.7/25.4, 280.3; Sep 31.4/24.1, 179.1; Oct 28.9/20.9, 41.2; Nov 25.0/16.3, 27.2; Dec 20.6/11.9, 29.3. Huidong County planning text gives an annual average of 20.9–22.1℃, January mean 13.5℃, July mean 28.3℃, extremes of 3.7℃ and 37.6℃, and long-term annual rainfall around 1,863 mm. Huiyang is adjacent to the Ranping Peninsula and is the nearest station with published monthly normals."
+        },
+        {
+          "heading": "Hui Nan Tian: the damp season in February and March",
+          "text": "Hui Nan Tian (回南天) is not rain. When warm, humid air returns over cold walls, floors and glass, condensation forms indoors. China Meteorological Administration and Guangdong Weather guidance puts it mainly in February and March, with probability above 60% in late February to early March and roughly half of those episodes severe; an episode typically lasts 3–5 days and occasionally over two weeks. By the coast, dampness combines with salt air to corrode door hardware, railings and air-conditioner brackets, so inspect metal fittings around the same time. Close windows morning and evening, ventilate briefly around midday, wipe wet floors promptly and run a dehumidifier or air-conditioner dry mode."
+        },
+        {
+          "heading": "Humidity, sea breeze and why it feels different from the thermometer",
+          "text": "Huidong's long-term average relative humidity is 78%: lower from October to February (about 65–77%), higher from March to September (about 80–86%). That is why 25℃ in March–May feels much heavier than 25℃ in November. Winds are mostly south-easterly in spring and summer, turning north-westerly and north-easterly in late autumn and winter; winter wind off the sea feels colder than the same temperature inland, so older residents need a windproof jacket for early-morning walks. Ultraviolet is strongest from 11:00 to 15:00."
+        },
+        {
+          "heading": "Picking your dates by purpose",
+          "text": "Wintering / snowbird stays: November to March, January mean 13.5℃ with daily lows around 11℃ — no severe cold but damp grey days are common, and availability tightens around Chinese New Year, so book roughly a month ahead. Remote work: October–December and March–April, avoiding July–August heat and typhoon-related power or internet interruptions. Swimming: May–June and September–October balance air and water temperature; July–August is hottest and sits at the peak of typhoon season, so leave room to reschedule."
+        },
+        {
+          "heading": "Forecast versus climate normals",
+          "text": "The seven-day forecast shown on the Chinese weather page is fetched daily from the open Open-Meteo API (CC BY 4.0, no key) at the nearshore coordinates, with the grid point, altitude and Beijing-time retrieval stamp recorded. It is a numerical model output, not a site measurement and not an official warning. The 12-month normals above are long-term averages for choosing a season, not a prediction of any particular day. For warnings, typhoon tracks and attraction openings, use the Central Meteorological Observatory, Guangdong Weather, Huidong County Meteorological Bureau and Huidong Fabu on the day."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are the best months to visit Shiliyintan?",
+          "a": "Mid-October to early December and late March to April are the most comfortable on climate averages. May–June and September–October are good for swimming; July–August is hottest and is peak typhoon season."
+        },
+        {
+          "q": "When is the humid \"hui Nan Tian\" season?",
+          "a": "Mainly February and March, with probability above 60% in late February to early March. Episodes usually last 3–5 days. Near the coast, humidity plus salt air speeds up corrosion on metal fittings."
+        },
+        {
+          "q": "Is winter warm enough to stay through January?",
+          "a": "January mean temperature is about 13.5℃ (daily high around 19–20℃, low 11–13℃) — milder than northern China but damp and chilly on overcast days, with a cold sea wind. It suits wintering, not tropical-beach expectations."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/tianqi",
+          "label": "中文版：十里银滩天气与最佳月份"
+        },
+        {
+          "url": "/en/typhoon",
+          "label": "Typhoon season and the five stops"
+        },
+        {
+          "url": "/en/location",
+          "label": "Where is Shiliyintan"
+        }
+      ]
+    },
+    {
+      "slug": "cost-of-living",
+      "title": "Cost of living in Shiliyintan: a month itemised",
+      "h1": "What a month actually costs in Shiliyintan",
+      "desc": "An itemised monthly budget for a 79 ㎡ two-bedroom: off-season long-term rent commonly listed at 500–1,000 yuan/month, property management fees 2,180–2,465 yuan/year, utilities at residential rates, and local food costs. Plus the trade-offs that money cannot fix.",
+      "seoTitle": "Shiliyintan Cost of Living",
+      "sections": [
+        {
+          "heading": "The main items for a 79 ㎡ two-bedroom",
+          "text": "Using a 79 ㎡ two-bedroom as the working example: off-season whole-unit long-term rent is commonly listed at 500–1,000 yuan/month, varying with the development, location, floor area, layout, floor and fit-out rather than sea views alone; some sea-view units are listed in the same band, while larger or newer units and peak season can reach 1,000–3,000 yuan/month. Property management fees are about 2,180–2,465 yuan a year at the published 2.3–2.6 yuan/㎡·month rate (79㎡). Utilities and internet are billed at residential or commercial rates depending on the unit — confirm in writing before signing. Groceries from local markets are slightly above inland prices but normal for Guangdong. Overall day-to-day cost is substantially below Shenzhen."
+        },
+        {
+          "heading": "Two price systems: per night versus per month",
+          "text": "Keep nightly and monthly numbers separate. An ordinary two-star or economy hotel apartment commonly lists at 130–300 yuan per night on weekdays (Ctrip / Trip.com checked 2027-01-02), while a long-term whole-unit lease is commonly listed at 500–1,000 yuan per month in the off season. The two are 4–10 times apart in monthly equivalent; never convert one into the other. Lease terms usually include property management fees, two months deposit plus one month advance on a 6–12 month lease, with utilities and parking extra and an agency fee often equal to half a month's rent. Asking prices are not signed rents, and a monthly lease normally costs more per month than an annual one."
+        },
+        {
+          "heading": "The costs people forget",
+          "text": "Salt air is a continuing expense: balcony metalwork, window seals, air-conditioner brackets and exterior walls need washing and periodic replacement. Property fees are charged on the built area and are not reduced automatically for an empty unit — Guangdong has no provincial vacancy discount policy, so any reduction must be written into the contract. The nearest Grade A tertiary hospital is 20–30 km away, so budget for transport and for a medical plan that includes Shenzhen or Huizhou city. Holiday traffic on the coastal expressway adds time and fuel."
+        },
+        {
+          "heading": "Who is actually staying long-term",
+          "text": "Alongside winter retirees, the past two years have brought remote workers and financially independent long-stay residents, according to resident reports — not a formal census. The common pattern is income earned elsewhere (remote work, pensions or savings) combined with low local housing cost. Local employment is limited: the area is mostly residential and holiday apartments with few office or commercial jobs. Huizhou's statutory monthly minimum wage from 2026-09-01 is 2,040 yuan, which is a legal floor, not a typical take-home wage; no sampled income data for the Shiliyintan area was obtained."
+        },
+        {
+          "heading": "A sensible way to test it",
+          "text": "Rent short-term for a full month before committing to a year. Use that month to test internet speed in the actual apartment (coverage varies by cluster and no per-cluster measurement data was obtained), check the walk to groceries and clinics, run the commute once, and see how you cope with humidity or a typhoon warning. The low rent only works if the other parts of your life fit."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is rent per month in Shiliyintan?",
+          "a": "Off-season whole-unit long-term rentals are commonly listed at 500–1,000 yuan/month, depending on development, location, size, layout and condition rather than sea views alone. Larger, newer or peak-season units can reach 1,000–3,000 yuan/month. These are asking prices, not signed rents."
+        },
+        {
+          "q": "What are property management fees?",
+          "a": "Ordinary residential units are commonly listed at 2.3–2.6 yuan per square metre per month (some information pages say 2.8; villas about 4.6–5.0). For a 79 ㎡ unit that is roughly 2,180–2,465 yuan a year. Check your own contract and the lobby notice board for the actual rate."
+        },
+        {
+          "q": "Can you live cheaply there without a local job?",
+          "a": "Yes, if your income comes from elsewhere — remote work, a pension or savings. Local jobs are limited, and low rent does not solve income, school access or proximity to a top-tier hospital. Rent short-term for a month before signing a long lease."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/shenghuo-chengben",
+          "label": "中文版：十里银滩一个月生活费多少"
+        },
+        {
+          "url": "/en/monthly-stay",
+          "label": "Renting by the month: cost and checks"
+        },
+        {
+          "url": "/en/property-fees",
+          "label": "Property management fees"
+        }
+      ]
+    },
+    {
+      "slug": "things-to-do",
+      "title": "Things to do in Shiliyintan: free beaches, reef park and mangroves",
+      "h1": "What to do in Shiliyintan: free coastline, tidal pools and optional extras",
+      "desc": "The main beach, coastal greenway, reef park, mangrove wetland and Yapojiao fishing harbour are all free. How tidal pooling works, what water sports cost as published examples, and how to avoid confusing this Shiliyintan with Yangjiang.",
+      "seoTitle": "Things to Do Shiliyintan",
+      "sections": [
+        {
+          "heading": "What is free and what costs extra",
+          "text": "Free and open all day: the main Shiliyintan beach and coastal greenway, the reef park (礁石公园), the mangrove wetland park (红树林湿地公园), Yapojiao fishing harbour (亚婆角渔港) and Qingquan Ancient Temple (清泉古寺). Optional paid activities are separate: motorboats, banana boats and sailing (published reference around 198 yuan per person for a sailing experience), the Weigangwan photography base (published reference around 30 yuan), and tidal-pooling tool rental (around 30 yuan per set, or bring your own). These are public travel-reference prices that float with the date; posted on-site prices prevail."
+        },
+        {
+          "heading": "Tidal pooling and the reef park: timing matters more than gear",
+          "text": "The reef park at the eastern end of the beach is a volcanic-rock formation. At low tide you can look for clams, snails and small crabs, and it is a popular photo spot. The key is the tide table: go only during low tide, wear non-slip shoes, and do not run on wet rock. Avoid it after rain or in heavy surf. Basic tools can be brought or rented on site (around 30 yuan per set)."
+        },
+        {
+          "heading": "Mangrove wetland and the fishing harbour",
+          "text": "The mangrove wetland park is free and suits birdwatching and an unhurried walk with children. Yapojiao fishing harbour is also free: fishing boats come in early in the morning and the daytime gives a glimpse of working harbour life; a seafood meal in the area has a published reference of about 60–100 yuan per person, varying by season and species. These two plus the main beach make a half-day route with no admission tickets."
+        },
+        {
+          "heading": "Water sports and photo spots: ask the price before you get on board",
+          "text": "Motorboats, banana boats and sailing are run by local operators. Compare on site, confirm life-saving equipment and whether insurance is included, and agree the price and duration before boarding. These are optional — walking the beach and watching the sunset costs nothing. Published or on-site prices are for the day in question."
+        },
+        {
+          "heading": "Sea Turtle Bay is not here",
+          "text": "Sea Turtle Bay (海龟湾, Huidong Port Sea Turtle National Nature Reserve) is at Shuangyuewan, not Shiliyintan, and needs a separate trip plus, at peak times, an entry reservation code through the Huidong Shunxinyou mini-program. Its published ticket band has been 25–30 yuan across years; the scenic area's notice on the day prevails. Also note that Guangdong has two \"Shiliyintan\" beaches — search and navigate with \"Huidong / Yapojiao\" (惠东 / 亚婆角) to avoid ending up in Yangjiang."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the beach at Shiliyintan free?",
+          "a": "Yes. The main beach and coastal greenway are free and open all day. Paid items are optional extras such as water sports, photography bases and tool rental, plus nearby attractions like Sea Turtle Bay at Shuangyuewan."
+        },
+        {
+          "q": "Where is the reef park and when should I go?",
+          "a": "At the eastern end of the main beach. Go at low tide only, check the tide table first, wear non-slip shoes, and skip it after rain or in heavy surf."
+        },
+        {
+          "q": "Is Sea Turtle Bay in Shiliyintan?",
+          "a": "No. It is in Shuangyuewan, within Huidong County, and requires a separate trip. Holiday visits may need a reservation code via the Huidong Shunxinyou mini-program; the ticket is around 25–30 yuan depending on the date and official notice."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/gonglue",
+          "label": "中文版：十里银滩游玩攻略"
+        },
+        {
+          "url": "/wenda/haiguiwan",
+          "label": "中文版：海龟湾门票与预约"
+        },
+        {
+          "url": "/en/three-bays",
+          "label": "Comparing the three Huidong bays"
+        }
+      ]
+    },
+    {
+      "slug": "three-bays",
+      "title": "Shiliyintan vs Shuangyuewan vs Xunliao Bay",
+      "h1": "Three Huidong bays compared: Shiliyintan, Shuangyuewan and Xunliao Bay",
+      "desc": "All three public beaches on the Ranping Peninsula are free. The real differences are facilities, crowds, access and what the place is for: living and commuting, budget sea views, or a serviced family resort.",
+      "seoTitle": "Huidong Three Bays",
+      "sections": [
+        {
+          "heading": "What they share",
+          "text": "All three public beaches are free with no main entrance ticket; paid items are island boats, water sports and a few individual attractions. They are on the same Ranping Peninsula stretch of Huidong coast, roughly half an hour to an hour apart by car, so two days can cover all three. The comparison is about facilities, crowds, commuting and activities, not admission fees."
+        },
+        {
+          "heading": "Shiliyintan: a residential community with a 13 km beach",
+          "text": "Fine sand and a gently shelving shallow beach backed directly by a large residential estate. That produces the widest supply of long-stay and short-stay housing at low prices, plus a community coach to Shenzhen border crossings at a common 25 yuan per trip. It suits long-term residents, winter snowbirds and people who commute to Shenzhen. Weak points: everyday commercial life is fairly quiet outside peak season, and the coastal expressway jams on holidays."
+        },
+        {
+          "heading": "Shuangyuewan: views and budget stays, with a major closure",
+          "text": "The left bay is calmer and the right bay has stronger surf; accommodation is comparatively cheap, suiting budget travellers and sea-view photography. Important update: the Daxingshan viewpoint, formerly free and famous for panoramic views of both bays, has been closed for construction since 2026-08-25, expected until 2027-12-30, under a 2026-08-11 notice from the Gangkou Coastal Tourism Resort Management Committee; no early reopening notice was found as of 2026-12-22. The beaches themselves remain free, and Sea Turtle Bay is here (published ticket band 25–30 yuan; reservation code required at peak times). Also note that Yangwu Beach and Heipaijiao in Huangbu Town were closed to visitors from 2026-12-07 due to G228 and Ranping ring-road construction, per the Huangbu Town government notice — do not plan a trip there."
+        },
+        {
+          "heading": "Xunliao Bay: earliest developed, most complete facilities",
+          "text": "Xunliao Bay was developed first and has the most complete family and group facilities, with many boat and sailing operators (published reference from 98 yuan per person for a sailing experience). Tianhou Palace and Mozishi Park are free. Peak-season congestion is noticeable, and trips to islands such as Delta Island need a separate boat ticket (published reference 100–120 yuan per person including speedboat and admission, varying by platform)."
+        },
+        {
+          "heading": "Which one to choose",
+          "text": "Long-term stay, Shenzhen commuting and low housing cost → Shiliyintan. Panoramic bay views on a tight budget → Shuangyuewan (with the Daxingshan viewpoint closed, focus on the beach and Sea Turtle Bay). Family resort with water sports and mature services → Xunliao Bay. All three are on the same peninsula and can be linked in a two-day self-drive trip. It is a difference of use case, not a ranking. All prices are published travel-platform reference starting prices and float by date; official and on-site notices on the day prevail."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which bay is best for a family holiday?",
+          "a": "Xunliao Bay has the most complete family facilities and water-sport operators but gets crowded in peak season. Shiliyintan has the gentlest shallow beach and the cheapest housing, suits families who are happy to self-cater and supervise their own children, and has no on-site paediatric clinic."
+        },
+        {
+          "q": "Is the Daxingshan viewpoint at Shuangyuewan open?",
+          "a": "No. It has been closed for construction since 2026-08-25, expected until 2027-12-30, under the 2026-08-11 management-committee notice; no early reopening notice was found as of 2026-12-22. The Shuangyuewan beaches and Sea Turtle Bay remain accessible."
+        },
+        {
+          "q": "Do I need a ticket for the beaches?",
+          "a": "No. All three public beaches are free. You pay only for optional activities, island boats, or specific attractions such as Sea Turtle Bay."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/san-wan-duibi",
+          "label": "中文版：三个惠东海湾对比"
+        },
+        {
+          "url": "/en/things-to-do",
+          "label": "Things to do in Shiliyintan"
+        },
+        {
+          "url": "/en/location",
+          "label": "Where is Shiliyintan"
+        }
+      ]
+    },
+    {
+      "slug": "property-fees",
+      "title": "Property management fees in Shiliyintan",
+      "h1": "Property management fees: rates, how they are calculated and where to check",
+      "desc": "Ordinary residential property fees in Shiliyintan are commonly listed at 2.3–2.6 yuan per square metre per month, villas around 4.6–5.0. Worked examples for a 79 ㎡ apartment, the pricing rules in Huizhou, and how to verify your own building's charge.",
+      "seoTitle": "Shiliyintan Property Fees",
+      "sections": [
+        {
+          "heading": "The published range",
+          "text": "Across Anjuke listing descriptions, the CIH / Zhongzhiyun October 2026 community report, Anjuke's Victoria Peninsula page and Baike, ordinary residential property management fees cluster at 2.3–2.6 yuan per square metre per month: 2.3 yuan appears in Anjuke descriptions and the Zhongzhiyun report, 2.6 yuan more often in Phase 5 Weigangwan, Van Gogh's Sea and Victoria Peninsula residential pages, with individual pages quoting 2.8. Villas (Victoria Peninsula) are published at 4.6–5.0 yuan/㎡·month. One older cluster page showing 0.9 yuan/㎡·month departs sharply from every other source with no supporting basis found, so it is not treated as a current rate. These are platform and public-reference figures (B/C grade), not the property company's official tariff sheet; check your own contract and payment notice. Verified 2026-12-15."
+        },
+        {
+          "heading": "How to calculate it",
+          "text": "Monthly fee = chargeable floor area (㎡) × unit rate (yuan/㎡·month); annual fee = monthly × 12. At 2.3–2.6 yuan (and 2.8 as an upper published case): a 79 ㎡ two-bedroom is about 182–205 yuan/month or 2,180–2,465 yuan/year (221 yuan/month or 2,654 yuan/year at 2.8); 100 ㎡ is 230–260 yuan/month or 2,760–3,120 yuan/year; 120 ㎡ is 276–312 yuan/month or 3,312–3,744 yuan/year; a 200 ㎡ villa at 4.6 yuan is about 920 yuan/month or 11,040 yuan/year. Chargeable area is normally the registered construction area; whether shared areas are included follows the contract. An earlier 3,000 yuan/year estimate for 79 ㎡ did not match the 2.3–2.6 yuan rate and was corrected."
+        },
+        {
+          "heading": "Why neighbours quote different numbers",
+          "text": "Huizhou does not set one county-wide residential property fee. In its reply to Municipal People's Congress suggestion 20210142, the Huizhou Development and Reform Bureau stated that from 2018-05-01 price control was lifted on pre-sale residential property services (except subsidised housing), leaving the rate to contract between the property company and owners. Only subsidised housing remains government-priced — Huidong's published list gives 0.45 yuan/㎡·month for low-rise and 0.8 yuan/㎡·month for high-rise, with up to 30% variation. Hong Kong Consumer Council's Huizhou housing guide (updated August 2026) gives a 1.6–3.5 yuan/㎡·month reference for ordinary residential property services, also marked as indicative. So 2.3, 2.6 and 2.8 can all be real for different phases, product types or contract years."
+        },
+        {
+          "heading": "What is included and what may be billed separately",
+          "text": "The fee covers cleaning of common areas, landscaping, security, operation and maintenance of shared facilities (lifts, pumps, fire systems, CCTV) and management staff, subject to the service grade in the contract. Common disputes concern \"extra\" items: lift running costs, shared utilities, secondary water supply, rubbish collection, renovation waste and access-card production. These vary by contract. Ask for an invoice or formal receipt and check whether a charge is a property fee or a utility collected on behalf of a supplier."
+        },
+        {
+          "heading": "Vacant units and how to verify the actual rate",
+          "text": "In a 2025-10-15 official reply, the Huizhou Development and Reform Bureau confirmed there is no Guangdong provincial policy reducing property fees for vacant or long-unoccupied homes: under the Civil Code, owners pay as agreed once services are provided, and any discount must come from the contract itself. The widely circulated \"automatic 30% discount for empty units\" has no provincial basis. To check your building: read the purchase or preliminary property-service contract, look at the tariff notice board in the lobby or service centre, compare your payment notice and receipt, and check any owners' committee resolution. Country Garden Services' national hotline is 400-968-8888 and the Country Garden Group supervision line is 400-891-9338; a single unified 24-hour phone number for each Shiliyintan cluster was not obtained, so take the number from your lobby notice board. Price complaints go to 12315 or 12345."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much are property fees in Shiliyintan?",
+          "a": "Ordinary residential units are commonly published at 2.3–2.6 yuan per square metre per month (some pages say 2.8); villas about 4.6–5.0 yuan/㎡·month. For a 79 ㎡ apartment that is roughly 2,180–2,465 yuan per year. Your own contract and lobby notice board are authoritative."
+        },
+        {
+          "q": "Do I still pay property fees if the apartment is empty?",
+          "a": "Yes, unless your contract says otherwise. In a 2025-10-15 reply, the Huizhou Development and Reform Bureau stated that Guangdong has no provincial vacancy-reduction policy; the Civil Code requires payment as agreed once services are provided."
+        },
+        {
+          "q": "Why do two sources quote 2.3 and 2.8 yuan?",
+          "a": "Huizhou property fees are set by contract rather than a single county tariff, so rates differ by phase, product type and contract year. Check which phase and service grade a figure refers to."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/wuyefei",
+          "label": "中文版：十里银滩物业费多少"
+        },
+        {
+          "url": "/en/cost-of-living",
+          "label": "Monthly cost of living"
+        },
+        {
+          "url": "/en/parking",
+          "label": "Parking fees and rules"
+        }
+      ]
+    },
+    {
+      "slug": "parking",
+      "title": "Parking in Shiliyintan: monthly cards, visitor rates and rules",
+      "h1": "Parking fees in Shiliyintan: what is published, what is not",
+      "desc": "Platform and agency sources put resident underground parking near 180 yuan/month and visitor short-stay around 5 yuan/hour with a roughly 15 yuan daily cap. These are not an official tariff sheet — the property company's posted rate prevails.",
+      "seoTitle": "Shiliyintan Parking Fees",
+      "sections": [
+        {
+          "heading": "What can and cannot be verified",
+          "text": "Almost all online figures for Shiliyintan parking come from Anjuke community fields, agency Q&A and rental descriptions (B/C grade), not from a published property-company tariff. As of 2026-12-29, no online official price list from the property management and no published tariff for the beach-side car parks was obtained; both are recorded as unverified rather than guessed."
+        },
+        {
+          "heading": "Resident monthly cards",
+          "text": "Multiple agency answers and a rental description updated 2026-08-26 put underground garage parking at about 180 yuan/month. Anjuke's Haiyuewan community field lists surface parking at 150 yuan/month. These are different categories — surface versus underground, possibly different phases and whether a space-management fee is included — so neither is a uniform estate tariff. Residents or tenants apply through the property service centre or their building steward; whether the card is limited to one vehicle or includes management fees was not obtained in writing. Do not pay an agent personally to \"arrange\" a cheaper card: money handed to an individual is a private arrangement and may not appear in the property company's accounts. Pay the property office and take a receipt."
+        },
+        {
+          "heading": "Visitors and short-stay parking",
+          "text": "Agency answers cluster around 5 yuan per hour with a roughly 15 yuan cap in 24 hours, with one answer mentioning the first 30 minutes free and another describing a flat 5 yuan daytime / 15 yuan overnight charge — different algorithms, not one official tariff. A 2017 answer quoted 10 yuan per 24 hours, so rates have changed. Check the entrance notice board or ask the gatehouse on arrival, especially how the 24-hour period is counted and whether it resets at midnight."
+        },
+        {
+          "heading": "Where to park when driving in",
+          "text": "Three separate things are often confused: the beach is free, estate parking is charged, and scenic-area car parks charge their posted rates. Map POIs checked 2026-12-29 show a \"Seaside Car Park\" and a \"Visitor Underground Car Park\" inside the area, both operating, with no public online tariff — read the board at the entrance. For Sea Turtle Bay at Shuangyuewan, a joint Huidong notice dated 2026-04-20 set holiday traffic measures: vehicles of seven seats or fewer entering the Sea Turtle Bay area needed a reservation code through the Huidong Shunxinyou mini-program during the 2026 May Day holiday; five car parks in the Yujia Xiaozhen area were free and two paid reservation car parks (numbers 7 and 8) were provided, with shuttle services. Rules are set per holiday, so check the current notice."
+        },
+        {
+          "heading": "Pricing rules and complaints",
+          "text": "Under Guangdong's 2022 parking-fee guidance (粤发改规〔2022〕10号, effective 2022-12-01 for five years), residential compound, mall, hotel and office car parks are market-priced, not government-priced, but operators must display a clear tariff board showing the operator, items, rates and calculation method, and record entry time and plate number. Government-priced public car parks must waive the first 15 minutes (local rules may extend this). Before paying, check the board; keep the board photo and payment receipt if you suspect overcharging; call 12345 or 12315 for price complaints, or the housing authority for service complaints. Never block fire lanes, pavements or green space."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is resident parking per month?",
+          "a": "Agency and listing sources commonly quote about 180 yuan/month for underground parking and 150 yuan/month for surface parking in one community field. These are not an official estate-wide tariff — confirm the current rate at the property service centre."
+        },
+        {
+          "q": "How much is visitor parking?",
+          "a": "Platform and agency answers suggest around 5 yuan/hour with a roughly 15 yuan daily cap, sometimes with 30 minutes free. No official posted tariff was found online; read the sign at the entrance."
+        },
+        {
+          "q": "Is parking free at the beach?",
+          "a": "The beach itself is free to enter, but the \"Seaside Car Park\" and \"Visitor Underground Car Park\" shown on maps have no published online tariff. Check the entrance notice board on arrival."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/tingchefei",
+          "label": "中文版：十里银滩停车费多少"
+        },
+        {
+          "url": "/en/property-fees",
+          "label": "Property management fees"
+        },
+        {
+          "url": "/yuding",
+          "label": "中文版：订票、订房与找店入口"
+        }
+      ]
+    },
+    {
+      "slug": "salt-air",
+      "title": "Salt-air corrosion in Shiliyintan: what fails and how to maintain it",
+      "h1": "Living by the sea: salt-air corrosion and a maintenance checklist",
+      "desc": "Coastal salt mist corrodes metal fittings and coatings: agencies report rust on ordinary carbon-steel railings within 1–2 years, and even 304 stainless steel can pit. What to inspect before renting or buying, and a practical upkeep routine.",
+      "seoTitle": "Salt-Air Corrosion Guide",
+      "sections": [
+        {
+          "heading": "Why seafront flats age faster",
+          "text": "Salt mist carried inland from the coast continuously attacks metal and coatings. According to agency feedback cited in the Chinese source, ordinary carbon-steel balcony railings can show rust spots within 1–2 years and suffer structural damage within 3–5 years, and even 304 stainless steel can develop pitting. Some ten-year-old buildings already have darkened, mouldy exterior facades that look noticeably older than their age. This is a maintenance reality of living on this coast, not a defect unique to one phase."
+        },
+        {
+          "heading": "What to inspect before renting or buying",
+          "text": "Check railing welds and screws for rust, window-frame sealant for cracks, air-conditioner outdoor-unit brackets for corrosion, balcony walls for salt efflorescence (white powdery deposits), and exterior walls for water-stain trails. These five items determine a large share of your future maintenance spending. A fresh coat of paint can hide recent repairs, so ask for the maintenance record where available and look closely at the lower corners of balconies and the underside of brackets."
+        },
+        {
+          "heading": "A simple upkeep routine",
+          "text": "Rinse balcony metalwork and outdoor units with fresh water once a month. Inspect and replace window and door sealant every 2–3 years. For replacements, prefer 316 stainless steel or properly coated metal over 304 or plain carbon steel. When the flat is unoccupied, keep gentle ventilation rather than sealing it damp — stagnant humid salt air accelerates corrosion, especially during the February–March hui Nan Tian damp season. Dry and cover outdoor furniture and electronics during typhoon season."
+        },
+        {
+          "heading": "Check again after a storm",
+          "text": "After heavy wind and rain, inspect window-to-wall joints for water ingress, walls for peeling or efflorescence, brackets and railings for looseness, and door and window hardware for sticking. Do not power on wet electrical equipment before it has dried and been checked by an electrician. If a car has stalled in floodwater, do not restart the engine."
+        },
+        {
+          "heading": "Factor it into the budget",
+          "text": "Low rent is only part of the cost of living here. Salt-air upkeep, dehumidification, sealant replacement and eventual metalwork repairs recur every year. Combine this with the property management fee and the 20–30 km distance to the nearest tertiary hospital before deciding whether a long lease is right for you."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How fast do balcony railings rust in Shiliyintan?",
+          "a": "Agency feedback cited in the Chinese guide reports rust spots on ordinary carbon-steel railings in 1–2 years and structural problems in 3–5 years; 304 stainless steel can also pit. 316 stainless steel or coated metal is more resistant."
+        },
+        {
+          "q": "What should I check before signing a lease?",
+          "a": "Railing welds and screws, window sealant, air-conditioner brackets, balcony efflorescence and exterior water stains. These predict your maintenance bill far better than the interior decoration."
+        },
+        {
+          "q": "Does the damp season make corrosion worse?",
+          "a": "Yes. Hui Nan Tian in February–March brings condensation onto cold metal and glass, and combined with salt mist it speeds up corrosion of hardware, railings and brackets. Inspect and rinse around that period."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/haiyan-fanghu",
+          "label": "中文版：海景房生锈、腐蚀怎么办"
+        },
+        {
+          "url": "/en/typhoon",
+          "label": "Typhoon season and after-storm checks"
+        },
+        {
+          "url": "/en/cost-of-living",
+          "label": "Monthly cost of living"
+        }
+      ]
+    },
+    {
+      "slug": "seafood-market",
+      "title": "Seafood markets in Shiliyintan and how to buy by the jin",
+      "h1": "Where to buy seafood, how prices are quoted and what to watch for",
+      "desc": "Three places to buy seafood around Shiliyintan — Yintan Seafood Market, Yinfu Market and Yapojiao Fishing Harbour — plus the Seafood Street for eating. Prices are quoted per jin (500 g), and cooking fees are charged separately.",
+      "seoTitle": "Shiliyintan Seafood Markets",
+      "sections": [
+        {
+          "heading": "Three places to buy, one street to eat",
+          "text": "Yintan Seafood Comprehensive Market (银滩海鲜综合市场, also called the Phase 3 seafood market) sits at the north-east corner of the estate on Shihua Avenue East, surrounded by cooking shops and local restaurants — the most visited by newcomers. Yinfu Market (银富市场) at Yanzaobei, Yapojiao, Renshan Town, is mapped as a wet/farmers market open 06:00–21:30 with Yinfu Food Street beside it; it serves local residents first, so prices are generally more grounded than at tourist-facing stalls, though freshness drops in the afternoon. Yapojiao Fishing Harbour on the western side is where boats land early in the morning and first-hand catch can sometimes be bought and taken to a nearby restaurant to cook — landing times follow tides and weather, and no official schedule was obtained. Seafood Street (海鲜街), between Phase 1 and Phase 3 along the coastal greenway, is mainly restaurants, stalls and barbecue: sit down and order, or buy elsewhere and bring it to be cooked."
+        },
+        {
+          "heading": "The unit is a jin, not a kilogram",
+          "text": "Local seafood is quoted by the jin (斤) = 500 grams. Ask the unit price per jin first, confirm whether it is live or chilled, then watch it being weighed and drain water from the bag before paying. If the market has a fair-scale (公平秤), re-weigh there. Cooking is charged separately: nearby restaurants typically offer plain boiling, steaming, ginger-and-scallion stir-fry or salt-and-pepper preparation, priced per dish, per method or per jin at each shop's own rates — there is no unified public price list. Read the wall menu and confirm whether vegetables, stove use or service is included before ordering. Carry some cash for early-morning harbour stalls that may not accept QR payment."
+        },
+        {
+          "heading": "Published restaurant spend per person",
+          "text": "Dianping public pages checked 2026-12-24 show local seafood restaurants mostly in the roughly 53–105 yuan per person range: examples include 53 yuan at a Xiaojingwan-side Hakka/seafood venue, 79 yuan at two beachfront or harbour seafood restaurants, 90 yuan at Yunhaiwan Seafood Villa, 93–98 yuan at Jingzhuge, and 105 yuan at Bihai Yucun on Seafood Street. These are platform per-person references, not recommendations or fixed prices, and some listed venues sit on the Xiaojingwan side rather than inside Shiliyintan. Buying at a market and paying a cooking fee is usually cheaper than ordering directly at a restaurant. Seafood eaten at the harbour area has a published reference of about 60–100 yuan per person."
+        },
+        {
+          "heading": "How to choose a place without chasing shop names",
+          "text": "Look for clear posted prices per jin and per cooking method, a visible kitchen where you can watch your food being prepared, and a sensible share of local customers. Be cautious of touts at the beach entrance, verbal quotes with no written order, and \"cheap day tour\" or \"free photo\" tricks. If you bring your own seafood, ask first whether the restaurant accepts outside food and what cooking or stove fee applies. Shellfish and rich broths deserve caution if you have a sensitive stomach, gout or shellfish allergy."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Where is the main seafood market?",
+          "a": "Yintan Seafood Comprehensive Market (Phase 3 seafood market) at the north-east corner of the estate on Shihua Avenue East. Yinfu Market at Yapojiao is a more locally oriented wet market, and Yapojiao Fishing Harbour is where boats land early in the morning."
+        },
+        {
+          "q": "How is seafood priced?",
+          "a": "By the jin (斤) = 500 g, not per kilogram. Ask the price first, confirm live versus chilled, watch the weighing, drain water from the bag, and expect cooking fees to be charged separately by the restaurant."
+        },
+        {
+          "q": "How much does a seafood meal cost?",
+          "a": "Dianping public pages checked 2026-12-24 put local seafood restaurants roughly in the 53–105 yuan per person range. Market purchase plus a cooking fee is usually cheaper. All figures float with season and species."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/haixian-shichang",
+          "label": "中文版：十里银滩海鲜市场在哪"
+        },
+        {
+          "url": "/en/supermarket",
+          "label": "Groceries and daily supplies"
+        },
+        {
+          "url": "/en/things-to-do",
+          "label": "Things to do in Shiliyintan"
+        }
+      ]
+    },
+    {
+      "slug": "short-stay",
+      "title": "Short-stay accommodation and families in Shiliyintan",
+      "h1": "Choosing a short stay: hotel apartments, families and a two-day plan",
+      "desc": "Ordinary 2-star and economy hotel apartments commonly list at 130–300 yuan per night on weekdays (Ctrip / Trip.com checked 2027-01-02); star hotels cost more. Four screening criteria for families, and what the shallow beach does and does not offer.",
+      "seoTitle": "Shiliyintan Short Stays",
+      "sections": [
+        {
+          "heading": "Nightly prices, stated honestly",
+          "text": "Ordinary two-star and economy hotel apartments commonly list at 130–300 yuan per night on weekdays (Ctrip / Trip.com checked 2027-01-02: examples include 169, 189, 190, 216, 269 and 297 yuan starting rates). Sea-view large-room types, suites, holidays and higher-star hotels cost more — the five-star Phoenix Hotel starts around 407 yuan, and lists above 500 or 1,000 yuan a night are typically large sea-view suites, holiday dates or higher-star properties, not the normal rate for an ordinary apartment. The same room type can vary several-fold by date; a listing's starting price is not the price on the day you search."
+        },
+        {
+          "heading": "Three types of accommodation",
+          "text": "Star hotels have children's pools, indoor pools and play facilities and can sometimes lend a stroller, at the highest prices (published reference around 400 yuan upward, clearly higher on holidays). Apartments and homestays are cheaper, usually have a kitchen and washing machine, but typically have no children's facilities and no 24-hour front desk. Villas suit two families sharing, subject to cleaning fees and deposit terms. Screen on four criteria rather than shop names: walking distance to the beach (over 10 minutes is tiring with children), whether there is a lift, whether you can cook, and whether there is a 24-hour front desk. Check deposit, cleaning fee and cancellation terms in writing before paying."
+        },
+        {
+          "heading": "Is the beach suitable for young children?",
+          "text": "The main beach has a gentle slope, a wide shallow area and fine sand — good for paddling and building sandcastles. The limits are real: there is no resident paediatric clinic in the area, with the nearest paediatric services at Huiya Hospital or Huidong County People's Hospital, so a night-time fever needs a car and a plan; most apartments and homestays have no play area, cot or 24-hour desk; and beach stretches not managed by a hotel have no professional lifeguards. It suits families willing to watch their own children and drive, not a \"everything included, parents relax\" resort expectation."
+        },
+        {
+          "heading": "A two-day plan that avoids the worst of the sun",
+          "text": "Day 1: arrive and check in, go to the beach after 16:30 (avoiding the strongest UV from 11:00 to 15:00), paddle and collect shells, shower before dark, eat in the commercial street and sleep early. Day 2: walk the reef park or mangrove wetland between 07:30 and 09:30 while it is cool and shaded, rest back at the apartment at 10:00, nap after lunch, then head home depending on energy. One main activity per day is the rule. A third day can be spent at Sea Turtle Bay in Shuangyuewan — a separate trip requiring a reservation code at peak times."
+        },
+        {
+          "heading": "Safety and a realistic budget",
+          "text": "Check the tide and surf before going in; rip currents at low tide are more dangerous than wave height, and if you cannot judge, do not enter. Keep an adult within arm's reach at all times. Wear non-slip reef shoes in the rocky area — oyster shells are sharp and bare feet cut easily. A rough two-day budget for a family of three is about 1,500–2,500 yuan including 130–300 yuan/night accommodation, meals at 50–80 yuan per person, local transport and optional activities; the main beach, reef park and mangroves are free. All figures float by date and season — see Booking stays for neutral official channels."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much is a hotel apartment per night?",
+          "a": "An ordinary 2-star or economy hotel apartment commonly lists at 130–300 yuan per night on weekdays (Ctrip / Trip.com 2027-01-02). Sea-view suites, public holidays and higher-star hotels cost more; 500–1,000 yuan a night is not the normal apartment rate."
+        },
+        {
+          "q": "Is Shiliyintan good for young children?",
+          "a": "The beach is shallow and gentle, but there is no resident paediatric clinic, most apartments lack cots and children's facilities, and many beach sections have no lifeguards. It suits hands-on, self-driving families."
+        },
+        {
+          "q": "What should I check before booking an apartment?",
+          "a": "Walking distance to the beach, lift access, whether cooking is allowed, 24-hour front desk, and the deposit, cleaning fee and cancellation terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/zhusu",
+          "label": "中文版：十里银滩住宿怎么选"
+        },
+        {
+          "url": "/zhinan/qinzi",
+          "label": "中文版：带小孩去十里银滩"
+        },
+        {
+          "url": "/en/booking",
+          "label": "Booking stays and tickets"
+        }
+      ]
+    },
+    {
+      "slug": "buying",
+      "title": "Buying property in Shiliyintan: costs, resale and honest limits",
+      "h1": "Is buying in Shiliyintan sensible? The arithmetic and the limits",
+      "desc": "A resident assessment of buying in Shiliyintan: cluster-level asking prices, property fees, salt-air maintenance, limited local employment, school-entry rules and the gap between asking and signed prices. Facts and trade-offs, not sales advice.",
+      "seoTitle": "Buying in Shiliyintan",
+      "sections": [
+        {
+          "heading": "Start with what the numbers actually say",
+          "text": "December 2026 public asking prices vary widely by cluster: most ordinary high-rise phases around 3,200–6,900 yuan per square metre, Victoria Peninsula about 9,000, and villas 15,000–25,000 yuan/㎡. These are listing prices, not signed transactions — public platforms rarely publish completed sale prices here, and one portal's \"average\" can be three times another's because of sample differences. Any purchase decision must start from comparable signed sales in the same cluster, not a portal average. See Property prices for the cluster breakdown and dates."
+        },
+        {
+          "heading": "Ongoing costs after the purchase",
+          "text": "Property management fees are commonly published at 2.3–2.6 yuan/㎡·month for ordinary residential units (about 2,180–2,465 yuan a year for a 79 ㎡ two-bedroom) and 4.6–5.0 for villas. Parking runs roughly 180 yuan/month underground and 150 yuan/month for surface parking in one community listing, with no official tariff sheet published online. Coastal salt mist corrodes railings, window sealant and air-conditioner brackets, so maintenance is a recurring line item, not an occasional surprise. Holiday traffic on the coastal expressway can turn a 90-minute Shenzhen drive into three or four hours."
+        },
+        {
+          "heading": "The income, school and medical questions",
+          "text": "The area is primarily residential and holiday apartments with limited local commercial or office employment; most long-stay residents earn from elsewhere. Huizhou's statutory monthly minimum wage from 2026-09-01 is 2,040 yuan — a legal floor, not a typical wage, and no sampled local income data was obtained. For families, Huidong County's 2026 compulsory-education admission rules require non-local-registration children to go through points-based admission, with residence permits and social-insurance contributions required for non-Huidong households; policies change annually and the official notice for the year governs. The nearest Grade A tertiary hospital is roughly 20–30 km away, so emergency and specialist care require planning."
+        },
+        {
+          "heading": "Who this actually suits",
+          "text": "A low housing cost solves one item, not the whole life. It can work for someone with transferable income (remote work, pension or savings) who wants a mild winter climate, accepts a quiet commercial scene and is willing to maintain a seafront property. It does not solve the need for a local job, a strong school district or a top-tier hospital within walking distance. Wintering for three months and retiring here year-round are different decisions; test with a month-long short-term stay first."
+        },
+        {
+          "heading": "Checks before committing money",
+          "text": "Verify title, mortgage, seizure and tax status; read the preliminary property-service contract for the actual fee and included items; check the building's maintenance condition and facade; confirm utility billing (residential versus commercial); and compare recent signed prices for the same cluster and layout. Any promise about unbuilt rail lines or future development belongs in the \"not a basis for purchase\" column until officially open."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is it cheap to buy in Shiliyintan?",
+          "a": "Relative to Shenzhen, yes: most ordinary high-rise clusters were listed around 3,200–6,900 yuan/㎡ in December 2026, with some urgent-sale listings near 2,500 yuan/㎡. But these are asking prices, not signed deals, and fees, maintenance, transport and medical distance are separate costs."
+        },
+        {
+          "q": "Can children attend local public schools?",
+          "a": "Non-local-registration children apply through Huidong County's points-based admission system, with residence permits and social-insurance contribution requirements for non-Huidong households. Rules change each year; check the current Huidong County government admission notice."
+        },
+        {
+          "q": "Should I buy without visiting?",
+          "a": "No. Rent short-term for a month, check internet speed in the actual building, test the commute, and see how you handle humidity, salt-air maintenance and typhoon season before committing."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/maifang",
+          "label": "中文版：十里银滩值得买吗"
+        },
+        {
+          "url": "/en/property-prices",
+          "label": "Property prices by phase"
+        },
+        {
+          "url": "/en/who-should-live-here",
+          "label": "Who actually suits living here"
+        }
+      ]
+    },
+    {
+      "slug": "who-should-live-here",
+      "title": "Who suits living in Shiliyintan: singles, families, retirees, remote workers",
+      "h1": "Four different budgets for living in Shiliyintan",
+      "desc": "Low rent helps one item of the household budget, not all of it. A practical look at singles, families with children, wintering retirees and remote workers — income, schools, medical access, internet and salt-air upkeep.",
+      "seoTitle": "Who Should Live Here",
+      "sections": [
+        {
+          "heading": "The one thing cheap housing does not solve",
+          "text": "Off-season whole-unit long-term rent is commonly listed at 500–1000 yuan/month (asking price, not signed rent; larger, newer or peak-season units higher). That lowers housing cost substantially, but it does not create local income, a strong school district or a tertiary hospital nearby. If you can accept those three limits, the low housing cost is real; if you need a stable local job, strong schools and walkable specialist care, cheap rent does not compensate. Four groups face different arithmetic."
+        },
+        {
+          "heading": "Singles and unmarried residents",
+          "text": "One person in a 79 ㎡ two-bedroom pays roughly 2,180–2,465 yuan a year in property fees at the published 2.3–2.6 yuan/㎡·month rate; utility rates (residential versus commercial) vary by unit and should be confirmed in writing before signing. The upside is no shared-flat friction and low housing cost; the downside is thin resilience — there is no resident paediatric or tertiary emergency service, the nearest Grade A hospital is over 20 km away, and one hospitalisation or typhoon repair can wipe out a year of rent savings. Set aside an emergency fund and map your medical route before moving."
+        },
+        {
+          "heading": "Families with children: school entry is the hard constraint",
+          "text": "Under Huidong County's 2026 compulsory-education admission plan, children without local town registration must apply for public school entry through points-based admission, allocated by score until places fill. For non-Huidong household registration, guardians must hold Huidong residence permits and pay Huidong social insurance (with different requirements depending on whether they are Huizhou-registered). Points cover social-insurance duration (24 points for five continuous years in the past five), registration status, housing, tax and awards, with a 2026-05-31 cut-off. So the real cost of a long-term family move includes residence permits, continuous social insurance, lease registration and tax invoices — not just rent. Check the official notice every year."
+        },
+        {
+          "heading": "Wintering retirees and year-round retirement",
+          "text": "Climate is the clearest asset: January mean temperature is about 13.5℃ with daily highs around 19–20℃ and lows 11–13℃, much milder than northern winters, though overcast damp days feel chilly. The other half of the account: February–March hui Nan Tian humidity, June–October typhoons, and salt-air corrosion as a lasting maintenance cost. Map both chronic follow-up care and emergency routes in advance — when calling 120, state the county, town, phase and building clearly. Three months of wintering is not the same decision as year-round retirement."
+        },
+        {
+          "heading": "Remote workers: what you must test yourself",
+          "text": "If income comes from outside and you only travel to Shenzhen occasionally, the transport options help: the community coach is commonly 25 yuan per trip via the Jingqiao Bus mini-program, with rail and border-crossing alternatives. Two things must be tested personally: internet — coverage and real bandwidth vary by cluster and no per-cluster measurements were obtained — and equipment wear, since sea salt shortens the life of computers, cameras and metal stands, adding dehumidifier and protection costs. Rent one month first, run your own speed test in the apartment, and check quietness and how often you really need to commute."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who is Shiliyintan best suited to?",
+          "a": "People with portable income — remote workers, pensioners or savings — who want low housing costs and a mild winter, accept a quiet local commercial scene and 20–30 km to the nearest tertiary hospital, and are willing to maintain a seafront flat. It is less suitable if you need a local job or strong local schools."
+        },
+        {
+          "q": "Is it affordable for a young family?",
+          "a": "Housing is cheap, but school entry is points-based with residence-permit and social-insurance requirements, the nearest Grade A hospital is 20–30 km away, and there is no resident paediatric clinic. Budget for those before the rent."
+        },
+        {
+          "q": "Can a remote worker rely on the internet?",
+          "a": "No per-cluster bandwidth data was obtained. Coverage varies noticeably between clusters, so test your own connection in the actual apartment during a one-month short-term stay before signing a yearly lease."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/juzhu-renqun",
+          "label": "中文版：谁适合住十里银滩"
+        },
+        {
+          "url": "/en/cost-of-living",
+          "label": "Monthly cost of living"
+        },
+        {
+          "url": "/en/buying",
+          "label": "Buying in Shiliyintan"
+        }
+      ]
+    },
+    {
+      "slug": "hong-kong",
+      "title": "Hong Kong residents in Shiliyintan: crossings, commute and healthcare",
+      "h1": "For Hong Kong residents: crossings, the Hong Kong community and medical care",
+      "desc": "A practical guide for Hong Kong residents considering Shiliyintan: the Liantang, Futian and Shenzhen Bay crossings, the 25-yuan community coach to Liantang Port, the established Hong Kong resident community and hospital distances.",
+      "seoTitle": "Hong Kong to Shiliyintan",
+      "sections": [
+        {
+          "heading": "An established Hong Kong community",
+          "text": "According to Huizhou official media reporting in August 2026, more than 12,000 Hong Kong residents have settled in Shiliyintan in recent years. Hong Kong owners run WeChat groups for mutual information and organise mahjong, travel, cycling, hiking and climbing. That means an existing support network and services familiar to Hong Kong residents, though day-to-day administration still runs through mainland apps, WeChat Pay and Chinese-language forms."
+        },
+        {
+          "heading": "Which crossing to use",
+          "text": "For the Ranping Peninsula, Liantang Port (opposite Hong Yuen Wai) is on the eastern side and feeds directly into the expressway towards Huizhou — the most direct road option if you start in the New Territories and are heading to Shiliyintan. Futian connects to the Shenzhen metro and suits arrivals in central Kowloon who want to move by rail first. Shenzhen Bay sits on the western side and suits coaches from Hong Kong International Airport, but sends you across Shenzhen before turning east. The community coach serves Liantang Port, Huangbeiling and Luohu Qiaoshe at a common 25 yuan per trip (timetable effective 2026-07-10; book via the Jingqiao Bus mini-program). Check the terminus before boarding, as port and city-centre runs differ."
+        },
+        {
+          "heading": "Entry rules and documents",
+          "text": "Eligible foreign nationals can enter China visa-free for up to 30 days under the unilateral visa-free policy, and the country list and validity dates change — check the National Immigration Administration before travel. For Hong Kong residents, entry between Hong Kong and the mainland follows the Home Return Permit (回乡证) and port procedures rather than the visa-free policy for foreign nationals; check the Immigration Department and mainland immigration notices for current arrangements. Keep your mainland mobile payment and a working data plan set up before you need to book a coach or pay a deposit."
+        },
+        {
+          "heading": "Healthcare and the medical voucher question",
+          "text": "Basic medical facilities in the area include Zhonghui Hospital, but the nearest Grade A tertiary hospital is roughly 20–30 km away. For specialist care or emergencies, plan the route to Shenzhen or central Huizhou in advance and state your exact phase and building when calling 120. Hong Kong's Elderly Health Care Voucher Scheme applies to participating private practitioners in Hong Kong, not to mainland hospitals in Huidong — do not assume a Hong Kong voucher or Hong Kong insurance will settle a mainland bill without checking the scheme's current rules and your insurer's coverage."
+        },
+        {
+          "heading": "Four daily-life details worth knowing",
+          "text": "Write the full address — 广东省惠州市惠东县稔山镇亚婆角碧桂园十里银滩 X 期 X 栋 — for deliveries and ride-hailing; \"Shiliyintan\" alone risks going to the Yangjiang beach of the same name. Groceries are available at local markets such as Yinfu Market within walking distance of parts of the estate. Property management fees and parking are set by contract and local notices, not one uniform tariff. And the coastal climate brings typhoons from June to October plus salt-air corrosion, both of which affect a seafront apartment's upkeep."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is there a large Hong Kong community in Shiliyintan?",
+          "a": "Yes. Huizhou official media reported in August 2026 that more than 12,000 Hong Kong residents have settled there, with active owner WeChat groups and social activities."
+        },
+        {
+          "q": "How do I get from Liantang Port to Shiliyintan?",
+          "a": "The community coach runs to Liantang Port at a common 25 yuan per trip on the timetable effective 2026-07-10. Book through the Jingqiao Bus WeChat mini-program and confirm the exact terminus before boarding; driving from Liantang is also the most direct road route."
+        },
+        {
+          "q": "Are Hong Kong medical vouchers usable at local hospitals?",
+          "a": "No — the Elderly Health Care Voucher Scheme covers participating Hong Kong private practitioners, not Huidong hospitals. Check your insurer and the scheme's current rules before relying on any Hong Kong coverage for mainland treatment; the nearest Grade A tertiary hospital is 20–30 km away."
+        }
+      ],
+      "related": [
+        {
+          "url": "/zhinan/gangren-shenghuo",
+          "label": "中文版：香港人在十里银滩"
+        },
+        {
+          "url": "/en/getting-here",
+          "label": "Getting here from Shenzhen or Hong Kong"
+        },
+        {
+          "url": "/en/clinic",
+          "label": "Seeing a doctor and hospitals"
         }
       ]
     }
