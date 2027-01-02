@@ -43,6 +43,18 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://www.shiliyintan.cn/yuding</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.shiliyintan.cn/en/booking</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.shiliyintan.cn/zhinan/zhusu</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -212,49 +224,55 @@
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/getting-here</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/monthly-stay</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/cash-pay</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/clinic</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/visa-free</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/supermarket</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.shiliyintan.cn/en/faq</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.shiliyintan.cn/en/booking</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
