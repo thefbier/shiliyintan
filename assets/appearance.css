@@ -143,5 +143,3 @@ html[data-theme="dark"] .claim-btn{border-color:var(--sea-700);color:var(--sea-7
 .brand-mark{width:26px;height:26px;border:0;border-radius:0;transform:none;
   background:url(/favicon.svg) center/contain no-repeat;display:inline-block}
 /* BOOTSTRAP:BRAND:END */
-/* 移动端禁用 body zoom：非标准 zoom 会让 sticky 头与汉堡按钮的点击坐标错位，导致菜单收不回去 */
-@media(max-width:820px){html body{zoom:1}}
